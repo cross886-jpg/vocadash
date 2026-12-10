@@ -268,7 +268,7 @@ def build_english_runtime_data():
   if (typeof window !== 'undefined') {{
     window.courseData_en = courseData_en;
     if (window.COURSES) {{
-      window.COURSES['en_main'] = courseData_en;
+      try {{ window.COURSES['en_main'] = courseData_en; }} catch (_) {{ /* getter-only registry */ }}
     }}
   }}
 

@@ -304,8 +304,33 @@
     scrollActiveCardIntoView(targetLang, true);
   }
 
+  // 언어 팩(data_es.js / data_en.js)이 아직 로드되지 않았으면 먼저 동적 로드한 뒤 콜백 실행
+  function runWithLanguageData(lang, callback) {
+    if (typeof window.ensureCourseData === 'function' &&
+      typeof window.isCourseDataLoaded === 'function' &&
+      !window.isCourseDataLoaded(lang)) {
+      window.ensureCourseData(lang)
+        .then(callback)
+        .catch((err) => console.warn('[Language] 언어 팩 로드 실패:', err));
+      return;
+    }
+    callback();
+  }
+
   function setLanguage(targetLang, explicitCourseId) {
     const lang = (targetLang === 'es' || targetLang === 'es-ES') ? 'es' : 'en';
+    if (typeof window.ensureCourseData === 'function' &&
+      typeof window.isCourseDataLoaded === 'function' &&
+      !window.isCourseDataLoaded(lang)) {
+      // 선택한 언어는 즉시 저장해 두고, 데이터 팩이 준비되면 전환을 이어서 수행한다.
+      try {
+        localStorage.setItem('vocadash_language', lang);
+        localStorage.setItem('vocadash_selected_lang', lang);
+      } catch (_) { }
+      runWithLanguageData(lang, () => setLanguage(lang, explicitCourseId));
+      return;
+    }
+
     window.currentActiveCourse = lang;
     window.currentLanguage = lang;
     try {
@@ -466,16 +491,19 @@
 
         setLanguage(finalLang, finalCourseId);
 
-        if (typeof window.switchCourse === 'function') {
-          window.switchCourse(finalCourseId);
-        } else {
-          window.currentCourseId = finalCourseId;
-          window.activeCourseId = (finalCourseId === 'es_soccer' || finalCourseId === 'pack_football') ? 'pack_football' : 'main';
-        }
+        // 언어 팩이 비동기로 로드되는 중이면 로드 완료 후 코스 전환을 이어서 실행
+        runWithLanguageData(finalLang, () => {
+          if (typeof window.switchCourse === 'function') {
+            window.switchCourse(finalCourseId);
+          } else {
+            window.currentCourseId = finalCourseId;
+            window.activeCourseId = (finalCourseId === 'es_soccer' || finalCourseId === 'pack_football') ? 'pack_football' : 'main';
+          }
 
-        if (typeof window.renderCourseDrawer === 'function') {
-          window.renderCourseDrawer(finalCourseId);
-        }
+          if (typeof window.renderCourseDrawer === 'function') {
+            window.renderCourseDrawer(finalCourseId);
+          }
+        });
 
         closeLanguageModal();
       });

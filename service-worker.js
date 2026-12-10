@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vocadash-cache-v5';
+const CACHE_NAME = 'vocadash-cache-v6';
 const MATERIAL_SYMBOLS_URL = 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200';
 
 const PRECACHE_URLS = [
@@ -32,9 +32,8 @@ const PRECACHE_URLS = [
   './assets/profiles/profile-explorer.webp',
   './js/errorBoundary.js',
   './js/data/languagesRegistry.js',
-  './js/data/data_es.js',
+  './js/data/courseDataLoader.js',
   './js/data_football.js',
-  './js/data/data_en.js',
   './js/dataLoader.js',
   './js/data/courseSections.js',
   './js/courseConfig.js',

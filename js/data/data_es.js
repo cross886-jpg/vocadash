@@ -101693,7 +101693,7 @@
     window.courseData_es = courseData_es;
     window.courseData = courseData_es; // 기본 하위 호환 보장
     if (window.COURSES) {
-      window.COURSES['es_main'] = courseData_es;
+      try { window.COURSES['es_main'] = courseData_es; } catch (_) { /* getter-only registry */ }
     }
   }
 

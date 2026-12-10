@@ -180,7 +180,11 @@
     let sourceUnits = null;
     let sourceCourse = null;
     if (typeof window !== 'undefined') {
-      sourceCourse = window.courseData_es || window.courseData || (window.COURSES && window.COURSES['es_main']);
+      // 스페인어 팩 우선, 없으면(영어 전용 초기 로딩) 영어 팩으로 인덱싱한다.
+      sourceCourse = window.courseData_es || (window.COURSES && window.COURSES['es_main']) || window.courseData;
+      if (!sourceCourse || !Array.isArray(sourceCourse.units)) {
+        sourceCourse = window.courseData_en || (window.COURSES && window.COURSES['en_main']);
+      }
       if (sourceCourse && Array.isArray(sourceCourse.units)) {
         sourceUnits = sourceCourse.units;
       }
@@ -195,6 +199,8 @@
         // 무시
       }
     }
+
+    const courseLang = (sourceCourse && (sourceCourse.code === 'en' || sourceCourse.id === 'en_main' || sourceCourse.courseId === 'en_main')) ? 'en' : 'es';
 
     if (!Array.isArray(sourceUnits)) return;
 
@@ -211,7 +217,7 @@
       // 정규화된 단어 객체 배열 보장
       const formattedWords = u.words.map((w, idx) => {
         const wordObj = {
-          id: w.id || `es_u${uNum}_${idx + 1}`,
+          id: w.id || `${courseLang}_u${uNum}_${idx + 1}`,
           rank: w.rank || (idx + 1),
           word: w.word || w.term || '',
           term: w.term || w.word || '',
@@ -225,7 +231,7 @@
           level: w.level || (uNum <= 2 ? 'A1' : (uNum <= 4 ? 'A2' : 'B1')),
           unitId: aliasKey,
           unitNumber: uNum,
-          lang: 'es'
+          lang: courseLang
         };
         allWords.push(wordObj);
         if (!byLevel[wordObj.level]) byLevel[wordObj.level] = [];
@@ -296,7 +302,9 @@
 
   // 브라우저 및 Node 환경에서 즉시 1회 초기화 (커리큘럼 유닛 우선 동기화 후 필요 시에만 CSV 로드)
   syncCurriculumUnits();
-  if (!VOCA_DATA.isLoaded && (typeof fetch === 'function' || typeof require !== 'undefined')) {
+  // 스페인어 5,000 CSV(약 1.2MB)는 스페인어 팩이 있는 경우에만 자동 로드한다.
+  const spanishPackReady = typeof window === 'undefined' || !!window.courseData_es;
+  if (!VOCA_DATA.isLoaded && spanishPackReady && (typeof fetch === 'function' || typeof require !== 'undefined')) {
     loadSpanish5000();
   }
 
