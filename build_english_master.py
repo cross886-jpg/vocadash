@@ -88,12 +88,12 @@ def build_english_runtime_data():
             raw_example_en = row[col_idx["Example_EN"]].strip()
             raw_example_ko = row[col_idx["Example_KO"]].strip()
 
-            meaning = raw_meaning.replace(",", " ")
+            meaning = raw_meaning
             phonetic_str = raw_pronunciation.strip()
             if phonetic_str and not phonetic_str.startswith('['):
                 phonetic_str = f"[{phonetic_str}]"
-            example_en = raw_example_en.replace(",", " ")
-            example_ko = raw_example_ko.replace(",", " ")
+            example_en = raw_example_en
+            example_ko = raw_example_ko
 
             # 유닛 번호 산출 (unit_001 -> 1)
             try:

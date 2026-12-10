@@ -61111,10 +61111,10 @@
           "pronunciation": "[이어]",
           "pron": "[이어]",
           "phonetic": "[이어]",
-          "example_en": "Yeah  I will be there by eight.",
-          "example_ko": "응  여덟 시까지 갈게.",
-          "exampleTarget": "Yeah  I will be there by eight.",
-          "exampleMeaning": "응  여덟 시까지 갈게."
+          "example_en": "Yeah, I will be there by eight.",
+          "example_ko": "응, 여덟 시까지 갈게.",
+          "exampleTarget": "Yeah, I will be there by eight.",
+          "exampleMeaning": "응, 여덟 시까지 갈게."
         },
         {
           "id": "en_10111",
@@ -61738,9 +61738,9 @@
           "pron": "[드어느]",
           "phonetic": "[드어느]",
           "example_en": "Lets forget about your mistake. Its over and done with.",
-          "example_ko": "실수에 대해서는 잊어버리자  이제는 끝난 일이니까.",
+          "example_ko": "실수에 대해서는 잊어버리자, 이제는 끝난 일이니까.",
           "exampleTarget": "Lets forget about your mistake. Its over and done with.",
-          "exampleMeaning": "실수에 대해서는 잊어버리자  이제는 끝난 일이니까."
+          "exampleMeaning": "실수에 대해서는 잊어버리자, 이제는 끝난 일이니까."
         },
         {
           "id": "en_10212",
@@ -62483,9 +62483,9 @@
           "pron": "[스으크이으]",
           "phonetic": "[스으크이으]",
           "example_en": "a thinking reed.",
-          "example_ko": "생각하는 갈대  인간.",
+          "example_ko": "생각하는 갈대, 인간.",
           "exampleTarget": "a thinking reed.",
-          "exampleMeaning": "생각하는 갈대  인간."
+          "exampleMeaning": "생각하는 갈대, 인간."
         },
         {
           "id": "en_10320",
@@ -63091,10 +63091,10 @@
           "pronunciation": "[브이]",
           "pron": "[브이]",
           "phonetic": "[브이]",
-          "example_en": "Bye  see you tomorrow!",
-          "example_ko": "안녕  내일 또 봐!",
-          "exampleTarget": "Bye  see you tomorrow!",
-          "exampleMeaning": "안녕  내일 또 봐!"
+          "example_en": "Bye, see you tomorrow!",
+          "example_ko": "안녕, 내일 또 봐!",
+          "exampleTarget": "Bye, see you tomorrow!",
+          "exampleMeaning": "안녕, 내일 또 봐!"
         },
         {
           "id": "en_10420",
@@ -65358,9 +65358,9 @@
           "pron": "[어브어르느므어느트]",
           "phonetic": "[어브어르느므어느트]",
           "example_en": "government of the people by the people for the people.",
-          "example_ko": "국민의  국민에 의한  국민을 위한 정치.",
+          "example_ko": "국민의, 국민에 의한, 국민을 위한 정치.",
           "exampleTarget": "government of the people by the people for the people.",
-          "exampleMeaning": "국민의  국민에 의한  국민을 위한 정치."
+          "exampleMeaning": "국민의, 국민에 의한, 국민을 위한 정치."
         },
         {
           "id": "en_10810",
@@ -66524,10 +66524,10 @@
           "pronunciation": "[므애드어므]",
           "pron": "[므애드어므]",
           "phonetic": "[므애드어므]",
-          "example_en": "Madam  your table is ready.",
-          "example_ko": "부인  테이블이 준비되었습니다.",
-          "exampleTarget": "Madam  your table is ready.",
-          "exampleMeaning": "부인  테이블이 준비되었습니다."
+          "example_en": "Madam, your table is ready.",
+          "example_ko": "부인, 테이블이 준비되었습니다.",
+          "exampleTarget": "Madam, your table is ready.",
+          "exampleMeaning": "부인, 테이블이 준비되었습니다."
         },
         {
           "id": "en_11007",
@@ -70110,10 +70110,10 @@
           "pronunciation": "[르아즈어르]",
           "pron": "[르아즈어르]",
           "phonetic": "[르아즈어르]",
-          "example_en": "Roger that  we will start the inspection immediately.",
-          "example_ko": "알겠습니다  즉시 점검을 시작하겠습니다.",
-          "exampleTarget": "Roger that  we will start the inspection immediately.",
-          "exampleMeaning": "알겠습니다  즉시 점검을 시작하겠습니다."
+          "example_en": "Roger that, we will start the inspection immediately.",
+          "example_ko": "알겠습니다, 즉시 점검을 시작하겠습니다.",
+          "exampleTarget": "Roger that, we will start the inspection immediately.",
+          "exampleMeaning": "알겠습니다, 즉시 점검을 시작하겠습니다."
         },
         {
           "id": "en_11603",
@@ -86063,10 +86063,10 @@
           "pronunciation": "[yay]",
           "pron": "[yay]",
           "phonetic": "[yay]",
-          "example_en": "Yay  we finally won the championship!",
-          "example_ko": "와  우리가 드디어 우승했어!",
-          "exampleTarget": "Yay  we finally won the championship!",
-          "exampleMeaning": "와  우리가 드디어 우승했어!"
+          "example_en": "Yay, we finally won the championship!",
+          "example_ko": "와, 우리가 드디어 우승했어!",
+          "exampleTarget": "Yay, we finally won the championship!",
+          "exampleMeaning": "와, 우리가 드디어 우승했어!"
         },
         {
           "id": "en_14210",
@@ -86570,10 +86570,10 @@
           "pronunciation": "[comin]",
           "pron": "[comin]",
           "phonetic": "[comin]",
-          "example_en": "Wait for me  I am comin right now.",
-          "example_ko": "나 기다려  지금 바로 가는 중이야.",
-          "exampleTarget": "Wait for me  I am comin right now.",
-          "exampleMeaning": "나 기다려  지금 바로 가는 중이야."
+          "example_en": "Wait for me, I am comin right now.",
+          "example_ko": "나 기다려, 지금 바로 가는 중이야.",
+          "exampleTarget": "Wait for me, I am comin right now.",
+          "exampleMeaning": "나 기다려, 지금 바로 가는 중이야."
         },
         {
           "id": "en_14304",
@@ -92238,10 +92238,10 @@
           "pronunciation": "[aii]",
           "pron": "[aii]",
           "phonetic": "[aii]",
-          "example_en": "Aii  I bumped my knee against the desk.",
-          "example_ko": "아이쿠  책상에 무릎을 세게 부딪쳤어.",
-          "exampleTarget": "Aii  I bumped my knee against the desk.",
-          "exampleMeaning": "아이쿠  책상에 무릎을 세게 부딪쳤어."
+          "example_en": "Aii, I bumped my knee against the desk.",
+          "example_ko": "아이쿠, 책상에 무릎을 세게 부딪쳤어.",
+          "exampleTarget": "Aii, I bumped my knee against the desk.",
+          "exampleMeaning": "아이쿠, 책상에 무릎을 세게 부딪쳤어."
         },
         {
           "id": "en_15215",
@@ -94912,10 +94912,10 @@
           "pronunciation": "[uhh]",
           "pron": "[uhh]",
           "phonetic": "[uhh]",
-          "example_en": "Uhh  I need a moment to think about it.",
-          "example_ko": "어  그것에 대해 생각할 시간이 잠시 필요해.",
-          "exampleTarget": "Uhh  I need a moment to think about it.",
-          "exampleMeaning": "어  그것에 대해 생각할 시간이 잠시 필요해."
+          "example_en": "Uhh, I need a moment to think about it.",
+          "example_ko": "어, 그것에 대해 생각할 시간이 잠시 필요해.",
+          "exampleTarget": "Uhh, I need a moment to think about it.",
+          "exampleMeaning": "어, 그것에 대해 생각할 시간이 잠시 필요해."
         },
         {
           "id": "en_15629",
@@ -95114,9 +95114,9 @@
           "pron": "[스즈어르]",
           "phonetic": "[스즈어르]",
           "example_en": "Render therefore to Caesar the things that are Caesars and to God the things that are Gods.",
-          "example_ko": "시저의 것은 시저에게  하나님의 것은 하나님께 바치라.",
+          "example_ko": "시저의 것은 시저에게, 하나님의 것은 하나님께 바치라.",
           "exampleTarget": "Render therefore to Caesar the things that are Caesars and to God the things that are Gods.",
-          "exampleMeaning": "시저의 것은 시저에게  하나님의 것은 하나님께 바치라."
+          "exampleMeaning": "시저의 것은 시저에게, 하나님의 것은 하나님께 바치라."
         },
         {
           "id": "en_15705",
@@ -96298,9 +96298,9 @@
           "pron": "[프르아이드]",
           "phonetic": "[프르아이드]",
           "example_en": "fried chicken.",
-          "example_ko": "프라이드 치킨  기름에 튀긴 닭 요리.",
+          "example_ko": "프라이드 치킨, 기름에 튀긴 닭 요리.",
           "exampleTarget": "fried chicken.",
-          "exampleMeaning": "프라이드 치킨  기름에 튀긴 닭 요리."
+          "exampleMeaning": "프라이드 치킨, 기름에 튀긴 닭 요리."
         },
         {
           "id": "en_15903",
@@ -98277,10 +98277,10 @@
           "pronunciation": "[크스어르어느스이]",
           "pron": "[크스어르어느스이]",
           "phonetic": "[크스어르어느스이]",
-          "example_en": "Your Excellency  thank you for coming.",
-          "example_ko": "각하  와 주셔서 감사합니다.",
-          "exampleTarget": "Your Excellency  thank you for coming.",
-          "exampleMeaning": "각하  와 주셔서 감사합니다."
+          "example_en": "Your Excellency, thank you for coming.",
+          "example_ko": "각하, 와 주셔서 감사합니다.",
+          "exampleTarget": "Your Excellency, thank you for coming.",
+          "exampleMeaning": "각하, 와 주셔서 감사합니다."
         },
         {
           "id": "en_16212",
