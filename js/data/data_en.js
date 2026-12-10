@@ -194,10 +194,10 @@
           "pronunciation": "[/fˈaɪn/]",
           "pron": "[/fˈaɪn/]",
           "phonetic": "[/fˈaɪn/]",
-          "example_en": "Im fine thank you.",
-          "example_ko": "저는 괜찮아요 감사합니다.",
-          "exampleTarget": "Im fine thank you.",
-          "exampleMeaning": "저는 괜찮아요 감사합니다."
+          "example_en": "I'm fine, thank you.",
+          "example_ko": "저는 괜찮아요, 감사합니다.",
+          "exampleTarget": "I'm fine, thank you.",
+          "exampleMeaning": "저는 괜찮아요, 감사합니다."
         },
         {
           "id": "en_110",
@@ -684,10 +684,10 @@
           "pronunciation": "[/ðˈɪs/]",
           "pron": "[/ðˈɪs/]",
           "phonetic": "[/ðˈɪs/]",
-          "example_en": "this is MY bag.",
-          "example_ko": "아니 이건 내 가방이야.",
-          "exampleTarget": "this is MY bag.",
-          "exampleMeaning": "아니 이건 내 가방이야."
+          "example_en": "This is my bag.",
+          "example_ko": "이것은 내 가방이다.",
+          "exampleTarget": "This is my bag.",
+          "exampleMeaning": "이것은 내 가방이다."
         },
         {
           "id": "en_203",
@@ -1293,9 +1293,9 @@
           "pronunciation": "[/θˈɪŋk/]",
           "pron": "[/θˈɪŋk/]",
           "phonetic": "[/θˈɪŋk/]",
-          "example_en": "you’ve made a mistake.",
+          "example_en": "I think you've made a mistake.",
           "example_ko": "내 생각엔 네가 실수한 것 같아.",
-          "exampleTarget": "you’ve made a mistake.",
+          "exampleTarget": "I think you've made a mistake.",
           "exampleMeaning": "내 생각엔 네가 실수한 것 같아."
         },
         {
@@ -1885,9 +1885,9 @@
           "pronunciation": "[/plˈiz/]",
           "pron": "[/plˈiz/]",
           "phonetic": "[/plˈiz/]",
-          "example_en": "open the door.",
+          "example_en": "Please open the door.",
           "example_ko": "문을 열어 주세요.",
-          "exampleTarget": "open the door.",
+          "exampleTarget": "Please open the door.",
           "exampleMeaning": "문을 열어 주세요."
         },
         {
@@ -3883,9 +3883,9 @@
           "pron": "[/brˈʌðɚ/]",
           "phonetic": "[/brˈʌðɚ/]",
           "example_en": "I have three sisters and one brother.",
-          "example_ko": "나는 자매가 세 명 남동생이 한 명 있다.",
+          "example_ko": "나는 자매가 세 명, 남동생이 한 명 있다.",
           "exampleTarget": "I have three sisters and one brother.",
-          "exampleMeaning": "나는 자매가 세 명 남동생이 한 명 있다."
+          "exampleMeaning": "나는 자매가 세 명, 남동생이 한 명 있다."
         },
         {
           "id": "en_712",
@@ -4018,10 +4018,10 @@
           "pronunciation": "[/mˈit/]",
           "pron": "[/mˈit/]",
           "phonetic": "[/mˈit/]",
-          "example_en": "pleased to meet you.",
-          "example_ko": "당신을 만나서 반갑습니다.",
-          "exampleTarget": "pleased to meet you.",
-          "exampleMeaning": "당신을 만나서 반갑습니다."
+          "example_en": "I'm pleased to meet you.",
+          "example_ko": "만나서 반갑습니다.",
+          "exampleTarget": "I'm pleased to meet you.",
+          "exampleMeaning": "만나서 반갑습니다."
         },
         {
           "id": "en_720",
@@ -4205,10 +4205,10 @@
           "pronunciation": "[/ˈoʊpən/]",
           "pron": "[/ˈoʊpən/]",
           "phonetic": "[/ˈoʊpən/]",
-          "example_en": "open the door.",
-          "example_ko": "문을 열어 줘.",
-          "exampleTarget": "open the door.",
-          "exampleMeaning": "문을 열어 줘."
+          "example_en": "Please open the window.",
+          "example_ko": "창문을 열어 주세요.",
+          "exampleTarget": "Please open the window.",
+          "exampleMeaning": "창문을 열어 주세요."
         }
       ],
       "nodes": [
@@ -4981,10 +4981,10 @@
           "pronunciation": "[/ˌɪnsˈaɪd/]",
           "pron": "[/ˌɪnsˈaɪd/]",
           "phonetic": "[/ˌɪnsˈaɪd/]",
-          "example_en": "Lets go inside; its cold.",
-          "example_ko": "안으로 들어가자 춥다.",
-          "exampleTarget": "Lets go inside; its cold.",
-          "exampleMeaning": "안으로 들어가자 춥다."
+          "example_en": "Let's go inside; it's cold.",
+          "example_ko": "안으로 들어가자, 춥다.",
+          "exampleTarget": "Let's go inside; it's cold.",
+          "exampleMeaning": "안으로 들어가자, 춥다."
         },
         {
           "id": "en_905",
@@ -5253,9 +5253,9 @@
           "pronunciation": "[/fˈaɪt/]",
           "pron": "[/fˈaɪt/]",
           "phonetic": "[/fˈaɪt/]",
-          "example_en": "Please dont fight with your brother.",
+          "example_en": "Please don't fight with your brother.",
           "example_ko": "형과 싸우지 마라.",
-          "exampleTarget": "Please dont fight with your brother.",
+          "exampleTarget": "Please don't fight with your brother.",
           "exampleMeaning": "형과 싸우지 마라."
         },
         {
@@ -5760,10 +5760,10 @@
           "pronunciation": "[/wˈɛlkəm/]",
           "pron": "[/wˈɛlkəm/]",
           "phonetic": "[/wˈɛlkəm/]",
-          "example_en": "Welcome!",
-          "example_ko": "환영합니다!",
-          "exampleTarget": "Welcome!",
-          "exampleMeaning": "환영합니다!"
+          "example_en": "Welcome to our home!",
+          "example_ko": "우리 집에 온 것을 환영합니다!",
+          "exampleTarget": "Welcome to our home!",
+          "exampleMeaning": "우리 집에 온 것을 환영합니다!"
         },
         {
           "id": "en_1015",
@@ -6624,9 +6624,9 @@
           "pronunciation": "[/tˈʌtʃ/]",
           "pron": "[/tˈʌtʃ/]",
           "phonetic": "[/tˈʌtʃ/]",
-          "example_en": "Please dont touch the paint.",
+          "example_en": "Please don't touch the paint.",
           "example_ko": "페인트를 만지지 마세요.",
-          "exampleTarget": "Please dont touch the paint.",
+          "exampleTarget": "Please don't touch the paint.",
           "exampleMeaning": "페인트를 만지지 마세요."
         },
         {
@@ -6641,10 +6641,10 @@
           "pronunciation": "[/sˈaʊnd/]",
           "pron": "[/sˈaʊnd/]",
           "phonetic": "[/sˈaʊnd/]",
-          "example_en": "sounds good.",
-          "example_ko": "그거 좋은데.",
-          "exampleTarget": "sounds good.",
-          "exampleMeaning": "그거 좋은데."
+          "example_en": "That sounds good to me.",
+          "example_ko": "그거 좋은 생각이야.",
+          "exampleTarget": "That sounds good to me.",
+          "exampleMeaning": "그거 좋은 생각이야."
         }
       ],
       "nodes": [
@@ -7553,10 +7553,10 @@
           "pronunciation": "[/ɡˌʊdbˈaɪ/]",
           "pron": "[/ɡˌʊdbˈaɪ/]",
           "phonetic": "[/ɡˌʊdbˈaɪ/]",
-          "example_en": "Goodbye.",
-          "example_ko": "안녕.",
-          "exampleTarget": "Goodbye.",
-          "exampleMeaning": "안녕."
+          "example_en": "Goodbye, see you tomorrow!",
+          "example_ko": "안녕, 내일 봐!",
+          "exampleTarget": "Goodbye, see you tomorrow!",
+          "exampleMeaning": "안녕, 내일 봐!"
         },
         {
           "id": "en_1313",
@@ -8060,10 +8060,10 @@
           "pronunciation": "[/bˈæɡ/]",
           "pron": "[/bˈæɡ/]",
           "phonetic": "[/bˈæɡ/]",
-          "example_en": "this is MY bag.",
-          "example_ko": "아니 이건 내 가방이야.",
-          "exampleTarget": "this is MY bag.",
-          "exampleMeaning": "아니 이건 내 가방이야."
+          "example_en": "This is my bag, not yours.",
+          "example_ko": "이것은 네 것이 아니라 내 가방이다.",
+          "exampleTarget": "This is my bag, not yours.",
+          "exampleMeaning": "이것은 네 것이 아니라 내 가방이다."
         },
         {
           "id": "en_1407",
@@ -10040,9 +10040,9 @@
           "pronunciation": "[/dˌɪsˈaɪd/]",
           "pron": "[/dˌɪsˈaɪd/]",
           "phonetic": "[/dˌɪsˈaɪd/]",
-          "example_en": "I cant decide what to eat.",
+          "example_en": "I can't decide what to eat.",
           "example_ko": "나는 무엇을 먹을지 결정하지 못하겠다.",
-          "exampleTarget": "I cant decide what to eat.",
+          "exampleTarget": "I can't decide what to eat.",
           "exampleMeaning": "나는 무엇을 먹을지 결정하지 못하겠다."
         },
         {
@@ -11445,9 +11445,9 @@
           "pronunciation": "[/mˈit/]",
           "pron": "[/mˈit/]",
           "phonetic": "[/mˈit/]",
-          "example_en": "I dont eat meat.",
+          "example_en": "I don't eat meat.",
           "example_ko": "나는 고기를 먹지 않는다.",
-          "exampleTarget": "I dont eat meat.",
+          "exampleTarget": "I don't eat meat.",
           "exampleMeaning": "나는 고기를 먹지 않는다."
         },
         {
@@ -13000,10 +13000,10 @@
           "pronunciation": "[/dʒˈækət/]",
           "pron": "[/dʒˈækət/]",
           "phonetic": "[/dʒˈækət/]",
-          "example_en": "Wear your jacket its cold.",
-          "example_ko": "재킷을 입어라 춥다.",
-          "exampleTarget": "Wear your jacket its cold.",
-          "exampleMeaning": "재킷을 입어라 춥다."
+          "example_en": "Wear your jacket, it's cold.",
+          "example_ko": "재킷을 입어라, 춥다.",
+          "exampleTarget": "Wear your jacket, it's cold.",
+          "exampleMeaning": "재킷을 입어라, 춥다."
         },
         {
           "id": "en_2211",
@@ -16654,9 +16654,9 @@
           "pronunciation": "[/wɪθˈaʊt/]",
           "pron": "[/wɪθˈaʊt/]",
           "phonetic": "[/wɪθˈaʊt/]",
-          "example_en": "I cant live without music.",
+          "example_en": "I can't live without music.",
           "example_ko": "나는 음악 없이는 살 수 없다.",
-          "exampleTarget": "I cant live without music.",
+          "exampleTarget": "I can't live without music.",
           "exampleMeaning": "나는 음악 없이는 살 수 없다."
         },
         {
@@ -16722,9 +16722,9 @@
           "pronunciation": "[/jˈɛt/]",
           "pron": "[/jˈɛt/]",
           "phonetic": "[/jˈɛt/]",
-          "example_en": "I havent finished my homework yet.",
+          "example_en": "I haven't finished my homework yet.",
           "example_ko": "나는 아직 숙제를 끝내지 못했다.",
-          "exampleTarget": "I havent finished my homework yet.",
+          "exampleTarget": "I haven't finished my homework yet.",
           "exampleMeaning": "나는 아직 숙제를 끝내지 못했다."
         },
         {
@@ -17838,9 +17838,9 @@
           "pronunciation": "[/bˈɛt/]",
           "pron": "[/bˈɛt/]",
           "phonetic": "[/bˈɛt/]",
-          "example_en": "I bet you cant do it.",
+          "example_en": "I bet you can't do it.",
           "example_ko": "네가 그걸 못 할 거라고 장담한다.",
-          "exampleTarget": "I bet you cant do it.",
+          "exampleTarget": "I bet you can't do it.",
           "exampleMeaning": "네가 그걸 못 할 거라고 장담한다."
         },
         {
@@ -19226,9 +19226,9 @@
           "pronunciation": "[/wˈɛðɚ/]",
           "pron": "[/wˈɛðɚ/]",
           "phonetic": "[/wˈɛðɚ/]",
-          "example_en": "I dont know whether he will come.",
+          "example_en": "I don't know whether he will come.",
           "example_ko": "그가 올지 안 올지 모르겠다.",
-          "exampleTarget": "I dont know whether he will come.",
+          "exampleTarget": "I don't know whether he will come.",
           "exampleMeaning": "그가 올지 안 올지 모르겠다."
         },
         {
@@ -19665,9 +19665,9 @@
           "pronunciation": "[/dˈɛr/]",
           "pron": "[/dˈɛr/]",
           "phonetic": "[/dˈɛr/]",
-          "example_en": "I didnt dare to raise my hand in class.",
+          "example_en": "I didn't dare to raise my hand in class.",
           "example_ko": "나는 감히 수업 중에 손을 들지 못했다.",
-          "exampleTarget": "I didnt dare to raise my hand in class.",
+          "exampleTarget": "I didn't dare to raise my hand in class.",
           "exampleMeaning": "나는 감히 수업 중에 손을 들지 못했다."
         },
         {
@@ -20764,9 +20764,9 @@
           "pronunciation": "[/nˈoʊtəs/]",
           "pron": "[/nˈoʊtəs/]",
           "phonetic": "[/nˈoʊtəs/]",
-          "example_en": "I didnt notice the sign on the door.",
+          "example_en": "I didn't notice the sign on the door.",
           "example_ko": "나는 문에 있는 표지판을 알아차리지 못했다.",
-          "exampleTarget": "I didnt notice the sign on the door.",
+          "exampleTarget": "I didn't notice the sign on the door.",
           "exampleMeaning": "나는 문에 있는 표지판을 알아차리지 못했다."
         },
         {
@@ -21155,9 +21155,9 @@
           "pronunciation": "[/ˈɛndʒən/]",
           "pron": "[/ˈɛndʒən/]",
           "phonetic": "[/ˈɛndʒən/]",
-          "example_en": "The cars engine wouldnt start.",
+          "example_en": "The car's engine wouldn't start.",
           "example_ko": "그 차의 엔진이 시동이 걸리지 않았다.",
-          "exampleTarget": "The cars engine wouldnt start.",
+          "exampleTarget": "The car's engine wouldn't start.",
           "exampleMeaning": "그 차의 엔진이 시동이 걸리지 않았다."
         },
         {
@@ -22186,9 +22186,9 @@
           "pronunciation": "[/nˈɔr/]",
           "pron": "[/nˈɔr/]",
           "phonetic": "[/nˈɔr/]",
-          "example_en": "She cant swim nor can she skate.",
+          "example_en": "She can't swim, nor can she skate.",
           "example_ko": "그녀는 수영도 못하고 스케이트도 못 탄다.",
-          "exampleTarget": "She cant swim nor can she skate.",
+          "exampleTarget": "She can't swim, nor can she skate.",
           "exampleMeaning": "그녀는 수영도 못하고 스케이트도 못 탄다."
         },
         {
@@ -22339,10 +22339,10 @@
           "pronunciation": "[/pˈɑrdən/]",
           "pron": "[/pˈɑrdən/]",
           "phonetic": "[/pˈɑrdən/]",
-          "example_en": "pardon?",
-          "example_ko": "뭐라고 하셨죠?",
-          "exampleTarget": "pardon?",
-          "exampleMeaning": "뭐라고 하셨죠?"
+          "example_en": "Pardon? I didn't hear you.",
+          "example_ko": "뭐라고 하셨죠? 못 들었어요.",
+          "exampleTarget": "Pardon? I didn't hear you.",
+          "exampleMeaning": "뭐라고 하셨죠? 못 들었어요."
         },
         {
           "id": "en_3723",
@@ -23217,9 +23217,9 @@
           "pronunciation": "[/əwˈɛr/]",
           "pron": "[/əwˈɛr/]",
           "phonetic": "[/əwˈɛr/]",
-          "example_en": "I wasnt aware of the rule.",
+          "example_en": "I wasn't aware of the rule.",
           "example_ko": "나는 그 규칙을 알지 못했다.",
-          "exampleTarget": "I wasnt aware of the rule.",
+          "exampleTarget": "I wasn't aware of the rule.",
           "exampleMeaning": "나는 그 규칙을 알지 못했다."
         },
         {
@@ -23302,9 +23302,9 @@
           "pronunciation": "[/əfˈɔrd/]",
           "pron": "[/əfˈɔrd/]",
           "phonetic": "[/əfˈɔrd/]",
-          "example_en": "We cant afford a new car right now.",
+          "example_en": "We can't afford a new car right now.",
           "example_ko": "우리는 지금 새 차를 살 여유가 없다.",
-          "exampleTarget": "We cant afford a new car right now.",
+          "exampleTarget": "We can't afford a new car right now.",
           "exampleMeaning": "우리는 지금 새 차를 살 여유가 없다."
         },
         {
@@ -27092,9 +27092,9 @@
           "pronunciation": "[/ɪɡzˈækt/]",
           "pron": "[/ɪɡzˈækt/]",
           "phonetic": "[/ɪɡzˈækt/]",
-          "example_en": "I dont know the exact time now.",
+          "example_en": "I don't know the exact time now.",
           "example_ko": "나는 지금 정확한 시간을 모른다.",
-          "exampleTarget": "I dont know the exact time now.",
+          "exampleTarget": "I don't know the exact time now.",
           "exampleMeaning": "나는 지금 정확한 시간을 모른다."
         },
         {
@@ -27684,9 +27684,9 @@
           "pronunciation": "[/dˈʌmp/]",
           "pron": "[/dˈʌmp/]",
           "phonetic": "[/dˈʌmp/]",
-          "example_en": "Please dont dump trash in the park.",
+          "example_en": "Please don't dump trash in the park.",
           "example_ko": "공원에 쓰레기를 버리지 마세요.",
-          "exampleTarget": "Please dont dump trash in the park.",
+          "exampleTarget": "Please don't dump trash in the park.",
           "exampleMeaning": "공원에 쓰레기를 버리지 마세요."
         },
         {
@@ -30729,9 +30729,9 @@
           "pronunciation": "[/frˈæŋkli/]",
           "pron": "[/frˈæŋkli/]",
           "phonetic": "[/frˈæŋkli/]",
-          "example_en": "Frankly I dont like this idea.",
+          "example_en": "Frankly, I don't like this idea.",
           "example_ko": "솔직히 나는 이 생각이 마음에 안 든다.",
-          "exampleTarget": "Frankly I dont like this idea.",
+          "exampleTarget": "Frankly, I don't like this idea.",
           "exampleMeaning": "솔직히 나는 이 생각이 마음에 안 든다."
         },
         {
@@ -31845,9 +31845,9 @@
           "pronunciation": "[/kəmplˈeɪn/]",
           "pron": "[/kəmplˈeɪn/]",
           "phonetic": "[/kəmplˈeɪn/]",
-          "example_en": "Please dont complain about the food.",
+          "example_en": "Please don't complain about the food.",
           "example_ko": "음식에 대해 불평하지 마라.",
-          "exampleTarget": "Please dont complain about the food.",
+          "exampleTarget": "Please don't complain about the food.",
           "exampleMeaning": "음식에 대해 불평하지 마라."
         },
         {
@@ -35026,9 +35026,9 @@
           "pronunciation": "[/lˈin/]",
           "pron": "[/lˈin/]",
           "phonetic": "[/lˈin/]",
-          "example_en": "Please dont lean on the door.",
+          "example_en": "Please don't lean on the door.",
           "example_ko": "문에 기대지 마세요.",
-          "exampleTarget": "Please dont lean on the door.",
+          "exampleTarget": "Please don't lean on the door.",
           "exampleMeaning": "문에 기대지 마세요."
         },
         {
@@ -36751,9 +36751,9 @@
           "pronunciation": "[/bˈin/]",
           "pron": "[/bˈin/]",
           "phonetic": "[/bˈin/]",
-          "example_en": "I dont like green beans.",
+          "example_en": "I don't like green beans.",
           "example_ko": "나는 초록 콩을 좋아하지 않는다.",
-          "exampleTarget": "I dont like green beans.",
+          "exampleTarget": "I don't like green beans.",
           "exampleMeaning": "나는 초록 콩을 좋아하지 않는다."
         },
         {
@@ -37530,9 +37530,9 @@
           "pronunciation": "[/dˈɛfənət/]",
           "pron": "[/dˈɛfənət/]",
           "phonetic": "[/dˈɛfənət/]",
-          "example_en": "We dont have a definite answer yet.",
+          "example_en": "We don't have a definite answer yet.",
           "example_ko": "우리는 아직 확실한 답을 갖고 있지 않다.",
-          "exampleTarget": "We dont have a definite answer yet.",
+          "exampleTarget": "We don't have a definite answer yet.",
           "exampleMeaning": "우리는 아직 확실한 답을 갖고 있지 않다."
         },
         {
@@ -37952,9 +37952,9 @@
           "pronunciation": "[/ɪmbˈɛrəs/]",
           "pron": "[/ɪmbˈɛrəs/]",
           "phonetic": "[/ɪmbˈɛrəs/]",
-          "example_en": "His joke didnt embarrass anyone.",
+          "example_en": "His joke didn't embarrass anyone.",
           "example_ko": "그의 농담은 아무도 당황하게 하지 않았다.",
-          "exampleTarget": "His joke didnt embarrass anyone.",
+          "exampleTarget": "His joke didn't embarrass anyone.",
           "exampleMeaning": "그의 농담은 아무도 당황하게 하지 않았다."
         },
         {
@@ -39323,10 +39323,10 @@
           "pronunciation": "[/mˈʌʃrum/]",
           "pron": "[/mˈʌʃrum/]",
           "phonetic": "[/mˈʌʃrum/]",
-          "example_en": "I dont like mushrooms in my soup.",
-          "example_ko": "나는 수프에 버섯이 들어있는 것을 좋아하지 않는다.",
-          "exampleTarget": "I dont like mushrooms in my soup.",
-          "exampleMeaning": "나는 수프에 버섯이 들어있는 것을 좋아하지 않는다."
+          "example_en": "I don't like mushrooms in my soup.",
+          "example_ko": "나는 수프에 버섯이 들어 있는 것을 좋아하지 않는다.",
+          "exampleTarget": "I don't like mushrooms in my soup.",
+          "exampleMeaning": "나는 수프에 버섯이 들어 있는 것을 좋아하지 않는다."
         },
         {
           "id": "en_6519",
@@ -42317,9 +42317,9 @@
           "pronunciation": "[/əʃˈʊr/]",
           "pron": "[/əʃˈʊr/]",
           "phonetic": "[/əʃˈʊr/]",
-          "example_en": "I assure you its true.",
+          "example_en": "I assure you it's true.",
           "example_ko": "그것이 사실이라고 장담한다.",
-          "exampleTarget": "I assure you its true.",
+          "exampleTarget": "I assure you it's true.",
           "exampleMeaning": "그것이 사실이라고 장담한다."
         },
         {
@@ -43331,9 +43331,9 @@
           "pronunciation": "[/mˈoʊtɪv/]",
           "pron": "[/mˈoʊtɪv/]",
           "phonetic": "[/mˈoʊtɪv/]",
-          "example_en": "The police couldnt find a motive for the crime.",
+          "example_en": "The police couldn't find a motive for the crime.",
           "example_ko": "경찰은 그 범죄의 동기를 찾지 못했다.",
-          "exampleTarget": "The police couldnt find a motive for the crime.",
+          "exampleTarget": "The police couldn't find a motive for the crime.",
           "exampleMeaning": "경찰은 그 범죄의 동기를 찾지 못했다."
         },
         {
@@ -44583,9 +44583,9 @@
           "pronunciation": "[/fˈɑnd/]",
           "pron": "[/fˈɑnd/]",
           "phonetic": "[/fˈɑnd/]",
-          "example_en": "Im very fond of chocolate.",
+          "example_en": "I'm very fond of chocolate.",
           "example_ko": "나는 초콜릿을 매우 좋아한다.",
-          "exampleTarget": "Im very fond of chocolate.",
+          "exampleTarget": "I'm very fond of chocolate.",
           "exampleMeaning": "나는 초콜릿을 매우 좋아한다."
         },
         {
@@ -45226,9 +45226,9 @@
           "pronunciation": "[/ˌɪntɚfˈɪr/]",
           "pron": "[/ˌɪntɚfˈɪr/]",
           "phonetic": "[/ˌɪntɚfˈɪr/]",
-          "example_en": "Please dont interfere in other peoples business.",
+          "example_en": "Please don't interfere in other people's business.",
           "example_ko": "다른 사람의 일에 간섭하지 마세요.",
-          "exampleTarget": "Please dont interfere in other peoples business.",
+          "exampleTarget": "Please don't interfere in other people's business.",
           "exampleMeaning": "다른 사람의 일에 간섭하지 마세요."
         },
         {
@@ -46529,9 +46529,9 @@
           "pronunciation": "[/ˈɛnvi/]",
           "pron": "[/ˈɛnvi/]",
           "phonetic": "[/ˈɛnvi/]",
-          "example_en": "He couldnt hide his envy of her success.",
+          "example_en": "He couldn't hide his envy of her success.",
           "example_ko": "그는 그녀의 성공에 대한 부러움을 숨기지 못했다.",
-          "exampleTarget": "He couldnt hide his envy of her success.",
+          "exampleTarget": "He couldn't hide his envy of her success.",
           "exampleMeaning": "그는 그녀의 성공에 대한 부러움을 숨기지 못했다."
         },
         {
@@ -47206,10 +47206,10 @@
           "pronunciation": "[/ədʒˈʌst/]",
           "pron": "[/ədʒˈʌst/]",
           "phonetic": "[/ədʒˈʌst/]",
-          "example_en": "Please adjust the volume; its too loud.",
-          "example_ko": "볼륨 좀 조절해 줘 너무 시끄러워.",
-          "exampleTarget": "Please adjust the volume; its too loud.",
-          "exampleMeaning": "볼륨 좀 조절해 줘 너무 시끄러워."
+          "example_en": "Please adjust the volume; it's too loud.",
+          "example_ko": "볼륨 좀 조절해 줘, 너무 시끄러워.",
+          "exampleTarget": "Please adjust the volume; it's too loud.",
+          "exampleMeaning": "볼륨 좀 조절해 줘, 너무 시끄러워."
         },
         {
           "id": "en_7817",
@@ -48641,7 +48641,7 @@
           "level": "B1",
           "unitId": "unit_080",
           "nodeId": "en_u80_n5",
-          "meaning": "동시에",
+          "meaning": "동시에 일어나다 / 일치하다",
           "pronunciation": "[/kˌoʊɪnsˈaɪd/]",
           "pron": "[/kˌoʊɪnsˈaɪd/]",
           "phonetic": "[/kˌoʊɪnsˈaɪd/]",
@@ -51622,9 +51622,9 @@
           "pronunciation": "[/ˈɛr/]",
           "pron": "[/ˈɛr/]",
           "phonetic": "[/ˈɛr/]",
-          "example_en": "To err is human so dont worry too much.",
+          "example_en": "To err is human, so don't worry too much.",
           "example_ko": "실수하는 것은 인간적인 일이니 너무 걱정하지 마라.",
-          "exampleTarget": "To err is human so dont worry too much.",
+          "exampleTarget": "To err is human, so don't worry too much.",
           "exampleMeaning": "실수하는 것은 인간적인 일이니 너무 걱정하지 마라."
         },
         {
@@ -55630,10 +55630,10 @@
           "pronunciation": "[/nɪɡˈeɪt/]",
           "pron": "[/nɪɡˈeɪt/]",
           "phonetic": "[/nɪɡˈeɪt/]",
-          "example_en": "One mistake doesnt negate all your hard work.",
-          "example_ko": "실수 하나가 너의 모든 노력을 무효화하지는 않는다.",
-          "exampleTarget": "One mistake doesnt negate all your hard work.",
-          "exampleMeaning": "실수 하나가 너의 모든 노력을 무효화하지는 않는다."
+          "example_en": "One mistake doesn't negate all your hard work.",
+          "example_ko": "실수 하나가 너의 모든 노력을 무효로 만들지는 않는다.",
+          "exampleTarget": "One mistake doesn't negate all your hard work.",
+          "exampleMeaning": "실수 하나가 너의 모든 노력을 무효로 만들지는 않는다."
         },
         {
           "id": "en_9211",
@@ -55868,9 +55868,9 @@
           "pronunciation": "[/əfˈɛnd/]",
           "pron": "[/əfˈɛnd/]",
           "phonetic": "[/əfˈɛnd/]",
-          "example_en": "I didnt mean to offend you.",
+          "example_en": "I didn't mean to offend you.",
           "example_ko": "나는 너를 기분 상하게 할 생각은 없었어.",
-          "exampleTarget": "I didnt mean to offend you.",
+          "exampleTarget": "I didn't mean to offend you.",
           "exampleMeaning": "나는 너를 기분 상하게 할 생각은 없었어."
         },
         {
@@ -60383,9 +60383,9 @@
           "pronunciation": "[/ˈʌtɚ/]",
           "pron": "[/ˈʌtɚ/]",
           "phonetic": "[/ˈʌtɚ/]",
-          "example_en": "She didnt utter a single word.",
+          "example_en": "She didn't utter a single word.",
           "example_ko": "그녀는 한마디도 하지 않았다.",
-          "exampleTarget": "She didnt utter a single word.",
+          "exampleTarget": "She didn't utter a single word.",
           "exampleMeaning": "그녀는 한마디도 하지 않았다."
         },
         {
@@ -61179,10 +61179,10 @@
           "pronunciation": "[우이으]",
           "pron": "[우이으]",
           "phonetic": "[우이으]",
-          "example_en": "find a book heavy going.",
-          "example_ko": "책이 읽기 어렵다는 것을 알다.",
-          "exampleTarget": "find a book heavy going.",
-          "exampleMeaning": "책이 읽기 어렵다는 것을 알다."
+          "example_en": "I'm going to the market now.",
+          "example_ko": "나는 지금 시장에 가고 있다.",
+          "exampleTarget": "I'm going to the market now.",
+          "exampleMeaning": "나는 지금 시장에 가고 있다."
         },
         {
           "id": "en_10115",
@@ -61311,14 +61311,14 @@
           "level": "B2",
           "unitId": "unit_101",
           "nodeId": "en_u101_n5",
-          "meaning": "감으로써",
+          "meaning": "정말로 / 실제로",
           "pronunciation": "[르어르이]",
           "pron": "[르어르이]",
           "phonetic": "[르어르이]",
-          "example_en": "accept things as they really are.",
-          "example_ko": "사물을 있는 그대로 받아들이다.",
-          "exampleTarget": "accept things as they really are.",
-          "exampleMeaning": "사물을 있는 그대로 받아들이다."
+          "example_en": "I really enjoyed the movie.",
+          "example_ko": "나는 그 영화를 정말 즐겼다.",
+          "exampleTarget": "I really enjoyed the movie.",
+          "exampleMeaning": "나는 그 영화를 정말 즐겼다."
         },
         {
           "id": "en_10123",
@@ -61396,14 +61396,14 @@
           "level": "B2",
           "unitId": "unit_101",
           "nodeId": "en_u101_n5",
-          "meaning": "전기하다",
+          "meaning": "말했다 (say의 과거형)",
           "pronunciation": "[스에드]",
           "pron": "[스에드]",
           "phonetic": "[스에드]",
-          "example_en": "the said Jack Smith.",
-          "example_ko": "상술한 잭 스미스.",
-          "exampleTarget": "the said Jack Smith.",
-          "exampleMeaning": "상술한 잭 스미스."
+          "example_en": "She said she would call me later.",
+          "example_ko": "그녀는 나중에 전화하겠다고 말했다.",
+          "exampleTarget": "She said she would call me later.",
+          "exampleMeaning": "그녀는 나중에 전화하겠다고 말했다."
         },
         {
           "id": "en_10128",
@@ -61417,10 +61417,10 @@
           "pronunciation": "[드이으]",
           "pron": "[드이으]",
           "phonetic": "[드이으]",
-          "example_en": "Its your own doing.",
-          "example_ko": "그것은 네 자신이 한 일이다.",
-          "exampleTarget": "Its your own doing.",
-          "exampleMeaning": "그것은 네 자신이 한 일이다."
+          "example_en": "It's your own doing, so don't blame others.",
+          "example_ko": "그것은 네가 한 일이니 남을 탓하지 마라.",
+          "exampleTarget": "It's your own doing, so don't blame others.",
+          "exampleMeaning": "그것은 네가 한 일이니 남을 탓하지 마라."
         },
         {
           "id": "en_10129",
@@ -61451,9 +61451,9 @@
           "pronunciation": "[느이스으]",
           "pron": "[느이스으]",
           "phonetic": "[느이스으]",
-          "example_en": "I didnt say anything about it to him.",
+          "example_en": "I didn't say anything about it to him.",
           "example_ko": "그것에 대해서는 그에게 아무 말도 하지 않았다.",
-          "exampleTarget": "I didnt say anything about it to him.",
+          "exampleTarget": "I didn't say anything about it to him.",
           "exampleMeaning": "그것에 대해서는 그에게 아무 말도 하지 않았다."
         }
       ],
@@ -61563,14 +61563,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n1",
-          "meaning": "각위",
+          "meaning": "선생님 / 각하 (호칭)",
           "pronunciation": "[스어르]",
           "pron": "[스어르]",
           "phonetic": "[스어르]",
-          "example_en": "How do you do sir ?",
-          "example_ko": "안녕하십니까?",
-          "exampleTarget": "How do you do sir ?",
-          "exampleMeaning": "안녕하십니까?"
+          "example_en": "How do you do, sir?",
+          "example_ko": "안녕하십니까, 선생님?",
+          "exampleTarget": "How do you do, sir?",
+          "exampleMeaning": "안녕하십니까, 선생님?"
         },
         {
           "id": "en_10202",
@@ -61601,10 +61601,10 @@
           "pronunciation": "[어]",
           "pron": "[어]",
           "phonetic": "[어]",
-          "example_en": "Uh please let me check my calendar first.",
-          "example_ko": "어 먼저 내 일정을 확인해 보게 해줘.",
-          "exampleTarget": "Uh please let me check my calendar first.",
-          "exampleMeaning": "어 먼저 내 일정을 확인해 보게 해줘."
+          "example_en": "Uh, please let me check my calendar first.",
+          "example_ko": "어, 먼저 제 일정을 확인해 볼게요.",
+          "exampleTarget": "Uh, please let me check my calendar first.",
+          "exampleMeaning": "어, 먼저 제 일정을 확인해 볼게요."
         },
         {
           "id": "en_10204",
@@ -61614,14 +61614,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n1",
-          "meaning": "도출",
+          "meaning": "생각 / 사고 (think의 과거형)",
           "pronunciation": "[스오트]",
           "pron": "[스오트]",
           "phonetic": "[스오트]",
-          "example_en": "medieval thought.",
-          "example_ko": "중세 사상.",
-          "exampleTarget": "medieval thought.",
-          "exampleMeaning": "중세 사상."
+          "example_en": "That's a comforting thought.",
+          "example_ko": "그것은 위안이 되는 생각이다.",
+          "exampleTarget": "That's a comforting thought.",
+          "exampleMeaning": "그것은 위안이 되는 생각이다."
         },
         {
           "id": "en_10205",
@@ -61631,14 +61631,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n1",
-          "meaning": "그것들",
+          "meaning": "저것들 / 그것들",
           "pronunciation": "[드오즈]",
           "pron": "[드오즈]",
           "phonetic": "[드오즈]",
-          "example_en": "those present.",
-          "example_ko": "출석자.",
-          "exampleTarget": "those present.",
-          "exampleMeaning": "출석자."
+          "example_en": "Those are my shoes by the door.",
+          "example_ko": "문가에 있는 저것들은 내 신발이다.",
+          "exampleTarget": "Those are my shoes by the door.",
+          "exampleMeaning": "문가에 있는 저것들은 내 신발이다."
         },
         {
           "id": "en_10206",
@@ -61665,14 +61665,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n1",
-          "meaning": "모든것",
+          "meaning": "모든 것",
           "pronunciation": "[everything]",
           "pron": "[everything]",
           "phonetic": "[everything]",
           "example_en": "Everything in the store is on sale.",
-          "example_ko": "가게에 있는 것은 모두 팔 물건입니다.",
+          "example_ko": "가게에 있는 모든 것이 할인 중이다.",
           "exampleTarget": "Everything in the store is on sale.",
-          "exampleMeaning": "가게에 있는 것은 모두 팔 물건입니다."
+          "exampleMeaning": "가게에 있는 모든 것이 할인 중이다."
         },
         {
           "id": "en_10208",
@@ -61699,14 +61699,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n1",
-          "meaning": "않다",
+          "meaning": "~하지 않다 (doesn't의 축약)",
           "pronunciation": "[더즌트]",
           "pron": "[더즌트]",
           "phonetic": "[더즌트]",
           "example_en": "He does not like it.",
-          "example_ko": "그는 그것을 좋아하지 않습니다.",
+          "example_ko": "그는 그것을 좋아하지 않는다.",
           "exampleTarget": "He does not like it.",
-          "exampleMeaning": "그는 그것을 좋아하지 않습니다."
+          "exampleMeaning": "그는 그것을 좋아하지 않는다."
         },
         {
           "id": "en_10210",
@@ -61720,10 +61720,10 @@
           "pronunciation": "[므에이드]",
           "pron": "[므에이드]",
           "phonetic": "[므에이드]",
-          "example_en": "hand-made pottery.",
-          "example_ko": "손으로 만든 도기.",
-          "exampleTarget": "hand-made pottery.",
-          "exampleMeaning": "손으로 만든 도기."
+          "example_en": "She made a cake for his birthday.",
+          "example_ko": "그녀는 그의 생일을 위해 케이크를 만들었다.",
+          "exampleTarget": "She made a cake for his birthday.",
+          "exampleMeaning": "그녀는 그의 생일을 위해 케이크를 만들었다."
         },
         {
           "id": "en_10211",
@@ -61737,10 +61737,10 @@
           "pronunciation": "[드어느]",
           "pron": "[드어느]",
           "phonetic": "[드어느]",
-          "example_en": "Lets forget about your mistake. Its over and done with.",
-          "example_ko": "실수에 대해서는 잊어버리자, 이제는 끝난 일이니까.",
-          "exampleTarget": "Lets forget about your mistake. Its over and done with.",
-          "exampleMeaning": "실수에 대해서는 잊어버리자, 이제는 끝난 일이니까."
+          "example_en": "Let's forget about your mistake. It's over and done with.",
+          "example_ko": "실수에 대해서는 잊어버리자. 이제는 끝난 일이니까.",
+          "exampleTarget": "Let's forget about your mistake. It's over and done with.",
+          "exampleMeaning": "실수에 대해서는 잊어버리자. 이제는 끝난 일이니까."
         },
         {
           "id": "en_10212",
@@ -61754,10 +61754,10 @@
           "pronunciation": "[스어므우어느]",
           "pron": "[스어므우어느]",
           "phonetic": "[스어므우어느]",
-          "example_en": "someone else.",
-          "example_ko": "누군가 딴 사람.",
-          "exampleTarget": "someone else.",
-          "exampleMeaning": "누군가 딴 사람."
+          "example_en": "Someone else took my seat.",
+          "example_ko": "누군가 다른 사람이 내 자리를 차지했다.",
+          "exampleTarget": "Someone else took my seat.",
+          "exampleMeaning": "누군가 다른 사람이 내 자리를 차지했다."
         },
         {
           "id": "en_10213",
@@ -61805,10 +61805,10 @@
           "pronunciation": "[브이으]",
           "pron": "[브이으]",
           "phonetic": "[브이으]",
-          "example_en": "actual being.",
-          "example_ko": "실재.",
-          "exampleTarget": "actual being.",
-          "exampleMeaning": "실재."
+          "example_en": "A human being needs love and care.",
+          "example_ko": "인간은 사랑과 보살핌이 필요하다.",
+          "exampleTarget": "A human being needs love and care.",
+          "exampleMeaning": "인간은 사랑과 보살핌이 필요하다."
         },
         {
           "id": "en_10216",
@@ -61835,7 +61835,7 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n2",
-          "meaning": "납으로",
+          "meaning": "왔다 (come의 과거형)",
           "pronunciation": "[크에이므]",
           "pron": "[크에이므]",
           "phonetic": "[크에이므]",
@@ -61856,10 +61856,10 @@
           "pronunciation": "[트오크이으]",
           "pron": "[트오크이으]",
           "phonetic": "[트오크이으]",
-          "example_en": "a talking doll.",
-          "example_ko": "말하는 인형.",
-          "exampleTarget": "a talking doll.",
-          "exampleMeaning": "말하는 인형."
+          "example_en": "Please stop talking during the movie.",
+          "example_ko": "영화 보는 동안 말하지 마세요.",
+          "exampleTarget": "Please stop talking during the movie.",
+          "exampleMeaning": "영화 보는 동안 말하지 마세요."
         },
         {
           "id": "en_10219",
@@ -61873,10 +61873,10 @@
           "pronunciation": "[에트이으]",
           "pron": "[에트이으]",
           "phonetic": "[에트이으]",
-          "example_en": "a getting of something.",
-          "example_ko": "무언가를 획득하는 행위.",
-          "exampleTarget": "a getting of something.",
-          "exampleMeaning": "무언가를 획득하는 행위."
+          "example_en": "I'm getting tired of this rain.",
+          "example_ko": "나는 이 비에 지겨워지고 있다.",
+          "exampleTarget": "I'm getting tired of this rain.",
+          "exampleMeaning": "나는 이 비에 지겨워지고 있다."
         },
         {
           "id": "en_10220",
@@ -61890,10 +61890,10 @@
           "pronunciation": "[르크이으]",
           "pron": "[르크이으]",
           "phonetic": "[르크이으]",
-          "example_en": "a disagreeable looking man.",
-          "example_ko": "사귀기 힘들게 생긴 사람.",
-          "exampleTarget": "a disagreeable looking man.",
-          "exampleMeaning": "사귀기 힘들게 생긴 사람."
+          "example_en": "He is looking for his glasses.",
+          "example_ko": "그는 안경을 찾고 있다.",
+          "exampleTarget": "He is looking for his glasses.",
+          "exampleMeaning": "그는 안경을 찾고 있다."
         },
         {
           "id": "en_10221",
@@ -61924,10 +61924,10 @@
           "pronunciation": "[흐아이]",
           "pron": "[흐아이]",
           "phonetic": "[흐아이]",
-          "example_en": "Hi there!",
-          "example_ko": "야 안녕!",
-          "exampleTarget": "Hi there!",
-          "exampleMeaning": "야 안녕!"
+          "example_en": "Hi, how are you today?",
+          "example_ko": "안녕, 오늘 기분 어때?",
+          "exampleTarget": "Hi, how are you today?",
+          "exampleMeaning": "안녕, 오늘 기분 어때?"
         },
         {
           "id": "en_10223",
@@ -61941,10 +61941,10 @@
           "pronunciation": "[브에스트]",
           "pron": "[브에스트]",
           "phonetic": "[브에스트]",
-          "example_en": "the best teachers in our college.",
-          "example_ko": "이 대학에서 가장 우수한 교사들.",
-          "exampleTarget": "the best teachers in our college.",
-          "exampleMeaning": "이 대학에서 가장 우수한 교사들."
+          "example_en": "She is the best player on our team.",
+          "example_ko": "그녀는 우리 팀 최고의 선수다.",
+          "exampleTarget": "She is the best player on our team.",
+          "exampleMeaning": "그녀는 우리 팀 최고의 선수다."
         },
         {
           "id": "en_10224",
@@ -61975,10 +61975,10 @@
           "pronunciation": "[트르이이으]",
           "pron": "[트르이이으]",
           "phonetic": "[트르이이으]",
-          "example_en": "a trying ordeal.",
-          "example_ko": "겪기 어려운 체험 시련.",
-          "exampleTarget": "a trying ordeal.",
-          "exampleMeaning": "겪기 어려운 체험 시련."
+          "example_en": "I'm trying to learn Spanish.",
+          "example_ko": "나는 스페인어를 배우려고 노력하고 있다.",
+          "exampleTarget": "I'm trying to learn Spanish.",
+          "exampleMeaning": "나는 스페인어를 배우려고 노력하고 있다."
         },
         {
           "id": "en_10226",
@@ -62005,14 +62005,14 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n5",
-          "meaning": "톱",
+          "meaning": "보았다 (see의 과거형)",
           "pronunciation": "[스오]",
           "pron": "[스오]",
           "phonetic": "[스오]",
-          "example_en": "a circular saw.",
-          "example_ko": "둥근톱.",
-          "exampleTarget": "a circular saw.",
-          "exampleMeaning": "둥근톱."
+          "example_en": "I saw her at the station yesterday.",
+          "example_ko": "나는 어제 역에서 그녀를 보았다.",
+          "exampleTarget": "I saw her at the station yesterday.",
+          "exampleMeaning": "나는 어제 역에서 그녀를 보았다."
         },
         {
           "id": "en_10228",
@@ -62056,7 +62056,7 @@
           "level": "B2",
           "unitId": "unit_102",
           "nodeId": "en_u102_n5",
-          "meaning": "막상",
+          "meaning": "실제로 / 사실은",
           "pronunciation": "[애크츠우어르이]",
           "pron": "[애크츠우어르이]",
           "phonetic": "[애크츠우어르이]",
@@ -62172,14 +62172,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n1",
-          "meaning": "어? / 허 (감탄사)",
+          "meaning": "어? / 그렇지? (감탄사)",
           "pronunciation": "[흐어]",
           "pron": "[흐어]",
           "phonetic": "[흐어]",
-          "example_en": "This is a beautiful huh?",
-          "example_ko": "이곳은 아름다운 장소야 안 그래?",
-          "exampleTarget": "This is a beautiful huh?",
-          "exampleMeaning": "이곳은 아름다운 장소야 안 그래?"
+          "example_en": "Beautiful day, huh?",
+          "example_ko": "좋은 날이지, 그렇지?",
+          "exampleTarget": "Beautiful day, huh?",
+          "exampleMeaning": "좋은 날이지, 그렇지?"
         },
         {
           "id": "en_10302",
@@ -62223,7 +62223,7 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n1",
-          "meaning": "가져갔다",
+          "meaning": "가져갔다 / 탔다 (take의 과거형)",
           "pronunciation": "[트우크]",
           "pron": "[트우크]",
           "phonetic": "[트우크]",
@@ -62261,9 +62261,9 @@
           "pronunciation": "[브르이우어느]",
           "pron": "[브르이우어느]",
           "phonetic": "[브르이우어느]",
-          "example_en": "Everyone of his family will go.",
+          "example_en": "Everyone in his family will go.",
           "example_ko": "그의 가족은 모두 갈 것이다.",
-          "exampleTarget": "Everyone of his family will go.",
+          "exampleTarget": "Everyone in his family will go.",
           "exampleMeaning": "그의 가족은 모두 갈 것이다."
         },
         {
@@ -62278,10 +62278,10 @@
           "pronunciation": "[아]",
           "pron": "[아]",
           "phonetic": "[아]",
-          "example_en": "Ah me!",
-          "example_ko": "아! 슬프다!",
-          "exampleTarget": "Ah me!",
-          "exampleMeaning": "아! 슬프다!"
+          "example_en": "Ah, now I understand.",
+          "example_ko": "아, 이제 이해가 된다.",
+          "exampleTarget": "Ah, now I understand.",
+          "exampleMeaning": "아, 이제 이해가 된다."
         },
         {
           "id": "en_10308",
@@ -62295,10 +62295,10 @@
           "pronunciation": "[므아이스르프]",
           "pron": "[므아이스르프]",
           "phonetic": "[므아이스르프]",
-          "example_en": "He wrote to Richards and myself.",
-          "example_ko": "그는 리처즈와 내게 편지를 써 보냈다.",
-          "exampleTarget": "He wrote to Richards and myself.",
-          "exampleMeaning": "그는 리처즈와 내게 편지를 써 보냈다."
+          "example_en": "I made this cake myself.",
+          "example_ko": "나는 이 케이크를 직접 만들었다.",
+          "exampleTarget": "I made this cake myself.",
+          "exampleMeaning": "나는 이 케이크를 직접 만들었다."
         },
         {
           "id": "en_10309",
@@ -62308,14 +62308,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n1",
-          "meaning": "사라진",
+          "meaning": "간 / 사라진 (go의 과거분사)",
           "pronunciation": "[오느]",
           "pron": "[오느]",
           "phonetic": "[오느]",
-          "example_en": "past and gone.",
-          "example_ko": "지나가버린 기왕의.",
-          "exampleTarget": "past and gone.",
-          "exampleMeaning": "지나가버린 기왕의."
+          "example_en": "She has gone to the market.",
+          "example_ko": "그녀는 시장에 갔다.",
+          "exampleTarget": "She has gone to the market.",
+          "exampleMeaning": "그녀는 시장에 갔다."
         },
         {
           "id": "en_10310",
@@ -62330,9 +62330,9 @@
           "pron": "[어므]",
           "phonetic": "[어므]",
           "example_en": "Um can you repeat that question once more?",
-          "example_ko": "음 그 질문을 한 번 더 반복해 주실래요?",
+          "example_ko": "음, 그 질문을 한 번 더 반복해 주실래요?",
           "exampleTarget": "Um can you repeat that question once more?",
-          "exampleMeaning": "음 그 질문을 한 번 더 반복해 주실래요?"
+          "exampleMeaning": "음, 그 질문을 한 번 더 반복해 주실래요?"
         },
         {
           "id": "en_10311",
@@ -62342,14 +62342,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n2",
-          "meaning": "격언",
+          "meaning": "말 / 속담 / 말하기",
           "pronunciation": "[스이이으]",
           "pron": "[스이이으]",
           "phonetic": "[스이이으]",
-          "example_en": "the sayings of Martin Luther King Jr.",
-          "example_ko": "마틴 루터 킹 목사의 말.",
-          "exampleTarget": "the sayings of Martin Luther King Jr.",
-          "exampleMeaning": "마틴 루터 킹 목사의 말."
+          "example_en": "There is an old saying about patience.",
+          "example_ko": "인내에 관한 옛 속담이 있다.",
+          "exampleTarget": "There is an old saying about patience.",
+          "exampleMeaning": "인내에 관한 옛 속담이 있다."
         },
         {
           "id": "en_10312",
@@ -62359,7 +62359,7 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n2",
-          "meaning": "단음",
+          "meaning": "전화 / 전화기",
           "pronunciation": "[프우느]",
           "pron": "[프우느]",
           "phonetic": "[프우느]",
@@ -62380,10 +62380,10 @@
           "pronunciation": "[느이우어느]",
           "pron": "[느이우어느]",
           "phonetic": "[느이우어느]",
-          "example_en": "without speaking to anyone else.",
-          "example_ko": "다른 사람에게 말 한 마디도 없이.",
-          "exampleTarget": "without speaking to anyone else.",
-          "exampleMeaning": "다른 사람에게 말 한 마디도 없이."
+          "example_en": "I didn't speak to anyone at the party.",
+          "example_ko": "나는 파티에서 아무에게도 말하지 않았다.",
+          "exampleTarget": "I didn't speak to anyone at the party.",
+          "exampleMeaning": "나는 파티에서 아무에게도 말하지 않았다."
         },
         {
           "id": "en_10314",
@@ -62393,14 +62393,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n2",
-          "meaning": "길잃은",
+          "meaning": "잃어버린 / 길을 잃은",
           "pronunciation": "[르오스트]",
           "pron": "[르오스트]",
           "phonetic": "[르오스트]",
-          "example_en": "lost friends.",
-          "example_ko": "잃어버린 벗들.",
-          "exampleTarget": "lost friends.",
-          "exampleMeaning": "잃어버린 벗들."
+          "example_en": "I lost my wallet on the bus.",
+          "example_ko": "나는 버스에서 지갑을 잃어버렸다.",
+          "exampleTarget": "I lost my wallet on the bus.",
+          "exampleMeaning": "나는 버스에서 지갑을 잃어버렸다."
         },
         {
           "id": "en_10315",
@@ -62414,10 +62414,10 @@
           "pronunciation": "[르이트어르]",
           "pron": "[르이트어르]",
           "phonetic": "[르이트어르]",
-          "example_en": "a later train.",
-          "example_ko": "더 나중 열차.",
-          "exampleTarget": "a later train.",
-          "exampleMeaning": "더 나중 열차."
+          "example_en": "I'll call you later tonight.",
+          "example_ko": "오늘 밤 나중에 전화할게.",
+          "exampleTarget": "I'll call you later tonight.",
+          "exampleMeaning": "오늘 밤 나중에 전화할게."
         },
         {
           "id": "en_10316",
@@ -62427,7 +62427,7 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n2",
-          "meaning": "소유물품",
+          "meaning": "가지고 있는 / 먹는 (have의 현재분사)",
           "pronunciation": "[흐애브이으]",
           "pron": "[흐애브이으]",
           "phonetic": "[흐애브이으]",
@@ -62461,14 +62461,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n2",
-          "meaning": "곱다",
+          "meaning": "아름다운",
           "pronunciation": "[브이트어프어르]",
           "pron": "[브이트어프어르]",
           "phonetic": "[브이트어프어르]",
-          "example_en": "a beautiful girl.",
-          "example_ko": "아름다운 소녀.",
-          "exampleTarget": "a beautiful girl.",
-          "exampleMeaning": "아름다운 소녀."
+          "example_en": "The garden looks beautiful in spring.",
+          "example_ko": "정원은 봄에 아름다워 보인다.",
+          "exampleTarget": "The garden looks beautiful in spring.",
+          "exampleMeaning": "정원은 봄에 아름다워 보인다."
         },
         {
           "id": "en_10319",
@@ -62482,10 +62482,10 @@
           "pronunciation": "[스으크이으]",
           "pron": "[스으크이으]",
           "phonetic": "[스으크이으]",
-          "example_en": "a thinking reed.",
-          "example_ko": "생각하는 갈대, 인간.",
-          "exampleTarget": "a thinking reed.",
-          "exampleMeaning": "생각하는 갈대, 인간."
+          "example_en": "I'm thinking about changing my job.",
+          "example_ko": "나는 직장을 바꾸는 것을 생각하고 있다.",
+          "exampleTarget": "I'm thinking about changing my job.",
+          "exampleMeaning": "나는 직장을 바꾸는 것을 생각하고 있다."
         },
         {
           "id": "en_10320",
@@ -62499,10 +62499,10 @@
           "pronunciation": "[우어르크이으]",
           "pron": "[우어르크이으]",
           "phonetic": "[우어르크이으]",
-          "example_en": "the workings of the brain.",
-          "example_ko": "두뇌의 작용.",
-          "exampleTarget": "the workings of the brain.",
-          "exampleMeaning": "두뇌의 작용."
+          "example_en": "She is working from home today.",
+          "example_ko": "그녀는 오늘 재택근무를 한다.",
+          "exampleTarget": "She is working from home today.",
+          "exampleMeaning": "그녀는 오늘 재택근무를 한다."
         },
         {
           "id": "en_10321",
@@ -62512,14 +62512,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "그렇소",
+          "meaning": "정확히 / 바로",
           "pronunciation": "[이즈애크트르이]",
           "pron": "[이즈애크트르이]",
           "phonetic": "[이즈애크트르이]",
-          "example_en": "exactly at five oclock5.",
-          "example_ko": "시 정각에.",
-          "exampleTarget": "exactly at five oclock5.",
-          "exampleMeaning": "시 정각에."
+          "example_en": "The meeting starts exactly at five.",
+          "example_ko": "회의는 정확히 다섯 시에 시작한다.",
+          "exampleTarget": "The meeting starts exactly at five.",
+          "exampleMeaning": "회의는 정확히 다섯 시에 시작한다."
         },
         {
           "id": "en_10322",
@@ -62529,7 +62529,7 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "반한",
+          "meaning": "미친 / 열광적인",
           "pronunciation": "[크르이즈이]",
           "pron": "[크르이즈이]",
           "phonetic": "[크르이즈이]",
@@ -62580,7 +62580,7 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "어떤",
+          "meaning": "무엇이든 / 무엇이 ~하든",
           "pronunciation": "[흐우어트브어르]",
           "pron": "[흐우어트브어르]",
           "phonetic": "[흐우어트브어르]",
@@ -62597,14 +62597,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "가져가는 것 / 획득 / 매력적인",
+          "meaning": "가져가는 것 / 복용",
           "pronunciation": "[트이크이으]",
           "pron": "[트이크이으]",
           "phonetic": "[트이크이으]",
-          "example_en": "the days takings of a shop.",
-          "example_ko": "어느 가게의 그 날의 매출액.",
-          "exampleTarget": "the days takings of a shop.",
-          "exampleMeaning": "어느 가게의 그 날의 매출액."
+          "example_en": "She is taking a shower right now.",
+          "example_ko": "그녀는 지금 샤워를 하고 있다.",
+          "exampleTarget": "She is taking a shower right now.",
+          "exampleMeaning": "그녀는 지금 샤워를 하고 있다."
         },
         {
           "id": "en_10327",
@@ -62614,14 +62614,14 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "거뜬하다",
+          "meaning": "쉬운",
           "pronunciation": "[즈이]",
           "pron": "[즈이]",
           "phonetic": "[즈이]",
-          "example_en": "an easy trick to master.",
-          "example_ko": "쉽게 습득할 수 있는 재주.",
-          "exampleTarget": "an easy trick to master.",
-          "exampleMeaning": "쉽게 습득할 수 있는 재주."
+          "example_en": "This exercise is easy to follow.",
+          "example_ko": "이 운동은 따라 하기 쉽다.",
+          "exampleTarget": "This exercise is easy to follow.",
+          "exampleMeaning": "이 운동은 따라 하기 쉽다."
         },
         {
           "id": "en_10328",
@@ -62631,13 +62631,13 @@
           "level": "B2",
           "unitId": "unit_103",
           "nodeId": "en_u103_n5",
-          "meaning": "변별적",
+          "meaning": "다른 / 다양한",
           "pronunciation": "[드프어르어느트]",
           "pron": "[드프어르어느트]",
           "phonetic": "[드프어르어느트]",
-          "example_en": "These two shirts is different .",
+          "example_en": "These two shirts are different.",
           "example_ko": "이 두 셔츠는 다르다.",
-          "exampleTarget": "These two shirts is different .",
+          "exampleTarget": "These two shirts are different.",
           "exampleMeaning": "이 두 셔츠는 다르다."
         },
         {
@@ -62652,10 +62652,10 @@
           "pronunciation": "[스어므브아드이]",
           "pron": "[스어므브아드이]",
           "phonetic": "[스어므브아드이]",
-          "example_en": "somebody elses hat.",
-          "example_ko": "누군가 다른 사람의 모자.",
-          "exampleTarget": "somebody elses hat.",
-          "exampleMeaning": "누군가 다른 사람의 모자."
+          "example_en": "Somebody left a hat on the chair.",
+          "example_ko": "누군가 의자에 모자를 두고 갔다.",
+          "exampleTarget": "Somebody left a hat on the chair.",
+          "exampleMeaning": "누군가 의자에 모자를 두고 갔다."
         },
         {
           "id": "en_10330",
@@ -62669,10 +62669,10 @@
           "pronunciation": "[므이크이으]",
           "pron": "[므이크이으]",
           "phonetic": "[므이크이으]",
-          "example_en": "the making of a book.",
-          "example_ko": "제본 과정.",
-          "exampleTarget": "the making of a book.",
-          "exampleMeaning": "제본 과정."
+          "example_en": "She is making dinner for her family.",
+          "example_ko": "그녀는 가족을 위해 저녁을 만들고 있다.",
+          "exampleTarget": "She is making dinner for her family.",
+          "exampleMeaning": "그녀는 가족을 위해 저녁을 만들고 있다."
         }
       ],
       "nodes": [
@@ -62781,14 +62781,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n1",
-          "meaning": "귀여운",
+          "meaning": "친애하는 / 소중한",
           "pronunciation": "[드이어르]",
           "pron": "[드이어르]",
           "phonetic": "[드이어르]",
-          "example_en": "a dear friend.",
-          "example_ko": "친애하는 벗.",
-          "exampleTarget": "a dear friend.",
-          "exampleMeaning": "친애하는 벗."
+          "example_en": "She is a dear friend of mine.",
+          "example_ko": "그녀는 나의 소중한 친구다.",
+          "exampleTarget": "She is a dear friend of mine.",
+          "exampleMeaning": "그녀는 나의 소중한 친구다."
         },
         {
           "id": "en_10402",
@@ -62798,14 +62798,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n1",
-          "meaning": "어떻게",
+          "meaning": "어쨌든 / 아무튼",
           "pronunciation": "[느이우이]",
           "pron": "[느이우이]",
           "phonetic": "[느이우이]",
-          "example_en": "I dont need any help right now. But thanks anyway.",
-          "example_ko": "지금 당장은 도움이 필요없습니다만 어쨌든 감사합니다.",
-          "exampleTarget": "I dont need any help right now. But thanks anyway.",
-          "exampleMeaning": "지금 당장은 도움이 필요없습니다만 어쨌든 감사합니다."
+          "example_en": "I don't need any help right now, but thanks anyway.",
+          "example_ko": "지금 당장은 도움이 필요 없지만 어쨌든 고마워.",
+          "exampleTarget": "I don't need any help right now, but thanks anyway.",
+          "exampleMeaning": "지금 당장은 도움이 필요 없지만 어쨌든 고마워."
         },
         {
           "id": "en_10403",
@@ -62815,14 +62815,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n1",
-          "meaning": "아니다",
+          "meaning": "~하지 않다 (ain't의 축약)",
           "pronunciation": "[에이느]",
           "pron": "[에이느]",
           "phonetic": "[에이느]",
-          "example_en": "You ain seen nothing like this place before.",
-          "example_ko": "너는 이전에 이런 곳을 전혀 본 적이 없다.",
-          "exampleTarget": "You ain seen nothing like this place before.",
-          "exampleMeaning": "너는 이전에 이런 곳을 전혀 본 적이 없다."
+          "example_en": "He ain't coming to the party tonight.",
+          "example_ko": "그는 오늘 밤 파티에 오지 않을 거야.",
+          "exampleTarget": "He ain't coming to the party tonight.",
+          "exampleMeaning": "그는 오늘 밤 파티에 오지 않을 거야."
         },
         {
           "id": "en_10404",
@@ -62832,14 +62832,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n1",
-          "meaning": "대수롭다",
+          "meaning": "중요한",
           "pronunciation": "[이므프오르트어느트]",
           "pron": "[이므프오르트어느트]",
           "phonetic": "[이므프오르트어느트]",
-          "example_en": "an important occasion.",
-          "example_ko": "중요한 기회.",
-          "exampleTarget": "an important occasion.",
-          "exampleMeaning": "중요한 기회."
+          "example_en": "This is an important day for our family.",
+          "example_ko": "오늘은 우리 가족에게 중요한 날이다.",
+          "exampleTarget": "This is an important day for our family.",
+          "exampleMeaning": "오늘은 우리 가족에게 중요한 날이다."
         },
         {
           "id": "en_10405",
@@ -62849,14 +62849,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n1",
-          "meaning": "가장",
+          "meaning": "가장 적은 / 최소의",
           "pronunciation": "[르이스트]",
           "pron": "[르이스트]",
           "phonetic": "[르이스트]",
-          "example_en": "the least sum.",
-          "example_ko": "최소액.",
-          "exampleTarget": "the least sum.",
-          "exampleMeaning": "최소액."
+          "example_en": "This is the least expensive option.",
+          "example_ko": "이것이 가장 저렴한 선택이다.",
+          "exampleTarget": "This is the least expensive option.",
+          "exampleMeaning": "이것이 가장 저렴한 선택이다."
         },
         {
           "id": "en_10406",
@@ -62870,10 +62870,10 @@
           "pronunciation": "[우이트이으]",
           "pron": "[우이트이으]",
           "phonetic": "[우이트이으]",
-          "example_en": "a lady in waiting.",
-          "example_ko": "시녀 / 대기하는 사람.",
-          "exampleTarget": "a lady in waiting.",
-          "exampleMeaning": "시녀 / 대기하는 사람."
+          "example_en": "We are waiting for the bus.",
+          "example_ko": "우리는 버스를 기다리고 있다.",
+          "exampleTarget": "We are waiting for the bus.",
+          "exampleMeaning": "우리는 버스를 기다리고 있다."
         },
         {
           "id": "en_10407",
@@ -62951,7 +62951,7 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n2",
-          "meaning": "여인들",
+          "meaning": "여성들",
           "pronunciation": "[우므이느]",
           "pron": "[우므이느]",
           "phonetic": "[우므이느]",
@@ -62972,9 +62972,9 @@
           "pronunciation": "[느이므오르]",
           "pron": "[느이므오르]",
           "phonetic": "[느이므오르]",
-          "example_en": "This dress doesnt suit her anymore.",
+          "example_en": "This dress doesn't suit her anymore.",
           "example_ko": "이 드레스는 이제 그녀에게 어울리지 않는다.",
-          "exampleTarget": "This dress doesnt suit her anymore.",
+          "exampleTarget": "This dress doesn't suit her anymore.",
           "exampleMeaning": "이 드레스는 이제 그녀에게 어울리지 않는다."
         },
         {
@@ -62985,14 +62985,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n2",
-          "meaning": "장난",
+          "meaning": "연주 / 놀이 / 경기",
           "pronunciation": "[프르에이]",
           "pron": "[프르에이]",
           "phonetic": "[프르에이]",
-          "example_en": "Shakespeares plays.",
-          "example_ko": "셰익스피어의 희곡.",
-          "exampleTarget": "Shakespeares plays.",
-          "exampleMeaning": "셰익스피어의 희곡."
+          "example_en": "The children are playing in the yard.",
+          "example_ko": "아이들이 마당에서 놀고 있다.",
+          "exampleTarget": "The children are playing in the yard.",
+          "exampleMeaning": "아이들이 마당에서 놀고 있다."
         },
         {
           "id": "en_10414",
@@ -63002,7 +63002,7 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n2",
-          "meaning": "산탄",
+          "meaning": "발사 / 시도 (shoot의 과거형)",
           "pronunciation": "[쉬아트]",
           "pron": "[쉬아트]",
           "phonetic": "[쉬아트]",
@@ -63057,10 +63057,10 @@
           "pronunciation": "[우아우]",
           "pron": "[우아우]",
           "phonetic": "[우아우]",
-          "example_en": "wow ones dream girl with diamond ring.",
-          "example_ko": "다이아몬드 반지로 이상적인 그녀의 환심을 사다.",
-          "exampleTarget": "wow ones dream girl with diamond ring.",
-          "exampleMeaning": "다이아몬드 반지로 이상적인 그녀의 환심을 사다."
+          "example_en": "Wow, that view is amazing!",
+          "example_ko": "와, 저 경치 정말 멋지다!",
+          "exampleTarget": "Wow, that view is amazing!",
+          "exampleMeaning": "와, 저 경치 정말 멋지다!"
         },
         {
           "id": "en_10418",
@@ -63074,10 +63074,10 @@
           "pronunciation": "[흐우오]",
           "pron": "[흐우오]",
           "phonetic": "[흐우오]",
-          "example_en": "Whoa watch your step on that wet floor.",
-          "example_ko": "우와 저 젖은 바닥 조심해서 걸어.",
-          "exampleTarget": "Whoa watch your step on that wet floor.",
-          "exampleMeaning": "우와 저 젖은 바닥 조심해서 걸어."
+          "example_en": "Whoa, watch your step on that wet floor.",
+          "example_ko": "워, 저 젖은 바닥 조심해.",
+          "exampleTarget": "Whoa, watch your step on that wet floor.",
+          "exampleMeaning": "워, 저 젖은 바닥 조심해."
         },
         {
           "id": "en_10419",
@@ -63104,14 +63104,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n2",
-          "meaning": "효과적인 / 강력한 / 말하기",
+          "meaning": "말하기 / 효과가 큰",
           "pronunciation": "[트르이으]",
           "pron": "[트르이으]",
           "phonetic": "[트르이으]",
-          "example_en": "a telling blow to the jaw.",
-          "example_ko": "턱에의 유효한 일격.",
-          "exampleTarget": "a telling blow to the jaw.",
-          "exampleMeaning": "턱에의 유효한 일격."
+          "example_en": "Thank you for telling me the truth.",
+          "example_ko": "진실을 말해 줘서 고마워.",
+          "exampleTarget": "Thank you for telling me the truth.",
+          "exampleMeaning": "진실을 말해 줘서 고마워."
         },
         {
           "id": "en_10421",
@@ -63125,10 +63125,10 @@
           "pronunciation": "[트르아이드]",
           "pron": "[트르아이드]",
           "phonetic": "[트르아이드]",
-          "example_en": "a tried and tested method.",
-          "example_ko": "충분히 증명된 방법.",
-          "exampleTarget": "a tried and tested method.",
-          "exampleMeaning": "충분히 증명된 방법."
+          "example_en": "I tried to call you twice.",
+          "example_ko": "나는 너에게 두 번 전화하려고 했다.",
+          "exampleTarget": "I tried to call you twice.",
+          "exampleMeaning": "나는 너에게 두 번 전화하려고 했다."
         },
         {
           "id": "en_10422",
@@ -63142,10 +63142,10 @@
           "pronunciation": "[스트이프이드]",
           "pron": "[스트이프이드]",
           "phonetic": "[스트이프이드]",
-          "example_en": "a stupid person.",
-          "example_ko": "우둔한 사람.",
-          "exampleTarget": "a stupid person.",
-          "exampleMeaning": "우둔한 사람."
+          "example_en": "That was a stupid mistake.",
+          "example_ko": "그건 어리석은 실수였다.",
+          "exampleTarget": "That was a stupid mistake.",
+          "exampleMeaning": "그건 어리석은 실수였다."
         },
         {
           "id": "en_10423",
@@ -63172,14 +63172,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n5",
-          "meaning": "뒤집어서",
+          "meaning": "밖에 / 바깥쪽",
           "pronunciation": "[우트스이드]",
           "pron": "[우트스이드]",
           "phonetic": "[우트스이드]",
-          "example_en": "the outside of the building.",
-          "example_ko": "건물의 바깥쪽.",
-          "exampleTarget": "the outside of the building.",
-          "exampleMeaning": "건물의 바깥쪽."
+          "example_en": "The children are playing outside.",
+          "example_ko": "아이들이 밖에서 놀고 있다.",
+          "exampleTarget": "The children are playing outside.",
+          "exampleMeaning": "아이들이 밖에서 놀고 있다."
         },
         {
           "id": "en_10425",
@@ -63193,9 +63193,9 @@
           "pronunciation": "[어므]",
           "pron": "[어므]",
           "phonetic": "[어므]",
-          "example_en": "Pick em up and put them away now.",
+          "example_en": "Pick 'em up and put them away now.",
           "example_ko": "그것들을 집어 들어 지금 바로 치워라.",
-          "exampleTarget": "Pick em up and put them away now.",
+          "exampleTarget": "Pick 'em up and put them away now.",
           "exampleMeaning": "그것들을 집어 들어 지금 바로 치워라."
         },
         {
@@ -63210,10 +63210,10 @@
           "pronunciation": "[르오르드]",
           "pron": "[르오르드]",
           "phonetic": "[르오르드]",
-          "example_en": "the lord of a mansion.",
-          "example_ko": "대저택의 소유자.",
-          "exampleTarget": "the lord of a mansion.",
-          "exampleMeaning": "대저택의 소유자."
+          "example_en": "The lord of the castle welcomed his guests.",
+          "example_ko": "성의 군주가 손님들을 맞았다.",
+          "exampleTarget": "The lord of the castle welcomed his guests.",
+          "exampleMeaning": "성의 군주가 손님들을 맞았다."
         },
         {
           "id": "en_10427",
@@ -63223,14 +63223,14 @@
           "level": "B2",
           "unitId": "unit_104",
           "nodeId": "en_u104_n5",
-          "meaning": "만화란",
+          "meaning": "웃긴 / 재미있는",
           "pronunciation": "[프어느이]",
           "pron": "[프어느이]",
           "phonetic": "[프어느이]",
-          "example_en": "a funny story.",
-          "example_ko": "재미있는 이야기.",
-          "exampleTarget": "a funny story.",
-          "exampleMeaning": "재미있는 이야기."
+          "example_en": "He told us a funny story.",
+          "example_ko": "그는 우리에게 재미있는 이야기를 해 주었다.",
+          "exampleTarget": "He told us a funny story.",
+          "exampleMeaning": "그는 우리에게 재미있는 이야기를 해 주었다."
         },
         {
           "id": "en_10428",
@@ -63244,10 +63244,10 @@
           "pronunciation": "[프르이으]",
           "pron": "[프르이으]",
           "phonetic": "[프르이으]",
-          "example_en": "a feeling of coldness.",
-          "example_ko": "추운 느낌.",
-          "exampleTarget": "a feeling of coldness.",
-          "exampleMeaning": "추운 느낌."
+          "example_en": "I have a strange feeling about this.",
+          "example_ko": "이 일에 대해 이상한 느낌이 든다.",
+          "exampleTarget": "I have a strange feeling about this.",
+          "exampleMeaning": "이 일에 대해 이상한 느낌이 든다."
         },
         {
           "id": "en_10429",
@@ -63261,10 +63261,10 @@
           "pronunciation": "[르브이으]",
           "pron": "[르브이으]",
           "phonetic": "[르브이으]",
-          "example_en": "living persons.",
-          "example_ko": "생존자.",
-          "exampleTarget": "living persons.",
-          "exampleMeaning": "생존자."
+          "example_en": "She is living with her parents now.",
+          "example_ko": "그녀는 지금 부모님과 함께 살고 있다.",
+          "exampleTarget": "She is living with her parents now.",
+          "exampleMeaning": "그녀는 지금 부모님과 함께 살고 있다."
         },
         {
           "id": "en_10430",
@@ -63394,10 +63394,10 @@
           "pronunciation": "[르어느이으]",
           "pron": "[르어느이으]",
           "phonetic": "[르어느이으]",
-          "example_en": "excellent base running.",
-          "example_ko": "훌륭한 주루.",
-          "exampleTarget": "excellent base running.",
-          "exampleMeaning": "훌륭한 주루."
+          "example_en": "He is running along the river.",
+          "example_ko": "그는 강을 따라 달리고 있다.",
+          "exampleTarget": "He is running along the river.",
+          "exampleMeaning": "그는 강을 따라 달리고 있다."
         },
         {
           "id": "en_10502",
@@ -63424,14 +63424,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n1",
-          "meaning": "엄마",
+          "meaning": "엄마 (ma'am의 구어체)",
           "pronunciation": "[므아]",
           "pron": "[므아]",
           "phonetic": "[므아]",
-          "example_en": "Yes ma I will be home by dinner.",
-          "example_ko": "네 엄마 저 저녁 식사 전까지 집에 갈게요.",
-          "exampleTarget": "Yes ma I will be home by dinner.",
-          "exampleMeaning": "네 엄마 저 저녁 식사 전까지 집에 갈게요."
+          "example_en": "Yes, ma'am, I'll be home by dinner.",
+          "example_ko": "네, 엄마, 저녁 전에 집에 갈게요.",
+          "exampleTarget": "Yes, ma'am, I'll be home by dinner.",
+          "exampleMeaning": "네, 엄마, 저녁 전에 집에 갈게요."
         },
         {
           "id": "en_10504",
@@ -63462,9 +63462,9 @@
           "pronunciation": "[느이브아드이]",
           "pron": "[느이브아드이]",
           "phonetic": "[느이브아드이]",
-          "example_en": "There isnt anybody in the house.",
+          "example_en": "There isn't anybody in the house.",
           "example_ko": "집에는 아무도 없다.",
-          "exampleTarget": "There isnt anybody in the house.",
+          "exampleTarget": "There isn't anybody in the house.",
           "exampleMeaning": "집에는 아무도 없다."
         },
         {
@@ -63475,14 +63475,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n1",
-          "meaning": "예외적인",
+          "meaning": "특별한",
           "pronunciation": "[스프쉬어르]",
           "pron": "[스프쉬어르]",
           "phonetic": "[스프쉬어르]",
-          "example_en": "special characteristics.",
-          "example_ko": "특성.",
-          "exampleTarget": "special characteristics.",
-          "exampleMeaning": "특성."
+          "example_en": "Today is a special day for us.",
+          "example_ko": "오늘은 우리에게 특별한 날이다.",
+          "exampleTarget": "Today is a special day for us.",
+          "exampleMeaning": "오늘은 우리에게 특별한 날이다."
         },
         {
           "id": "en_10507",
@@ -63530,10 +63530,10 @@
           "pronunciation": "[흐아]",
           "pron": "[흐아]",
           "phonetic": "[흐아]",
-          "example_en": "Ha you really thought you could fool me.",
-          "example_ko": "하 너는 정말 나를 속일 수 있다고 생각했구나.",
-          "exampleTarget": "Ha you really thought you could fool me.",
-          "exampleMeaning": "하 너는 정말 나를 속일 수 있다고 생각했구나."
+          "example_en": "Ha, you really thought you could fool me.",
+          "example_ko": "하, 너 정말 나를 속일 수 있다고 생각했구나.",
+          "exampleTarget": "Ha, you really thought you could fool me.",
+          "exampleMeaning": "하, 너 정말 나를 속일 수 있다고 생각했구나."
         },
         {
           "id": "en_10510",
@@ -63547,10 +63547,10 @@
           "pronunciation": "[애스]",
           "pron": "[애스]",
           "phonetic": "[애스]",
-          "example_en": "a fancyass dress.",
-          "example_ko": "덕지덕지 장식한 드레스.",
-          "exampleTarget": "a fancyass dress.",
-          "exampleMeaning": "덕지덕지 장식한 드레스."
+          "example_en": "He rode an ass through the village.",
+          "example_ko": "그는 당나귀를 타고 마을을 지나갔다.",
+          "exampleTarget": "He rode an ass through the village.",
+          "exampleMeaning": "그는 당나귀를 타고 마을을 지나갔다."
         },
         {
           "id": "en_10511",
@@ -63581,10 +63581,10 @@
           "pronunciation": "[애스크이으]",
           "pron": "[애스크이으]",
           "phonetic": "[애스크이으]",
-          "example_en": "You may have it for the asking.",
-          "example_ko": "원하신다면 그냥 드리겠습니다.",
-          "exampleTarget": "You may have it for the asking.",
-          "exampleMeaning": "원하신다면 그냥 드리겠습니다."
+          "example_en": "She is asking the teacher a question.",
+          "example_ko": "그녀는 선생님께 질문을 하고 있다.",
+          "exampleTarget": "She is asking the teacher a question.",
+          "exampleMeaning": "그녀는 선생님께 질문을 하고 있다."
         },
         {
           "id": "en_10513",
@@ -63598,10 +63598,10 @@
           "pronunciation": "[므므]",
           "pron": "[므므]",
           "phonetic": "[므므]",
-          "example_en": "Hmm. I doubt it somehow but yes maybe.",
-          "example_ko": "음 난 그것이 어쩐지 의심스럽지만 아마 그럴지도 모르지.",
-          "exampleTarget": "Hmm. I doubt it somehow but yes maybe.",
-          "exampleMeaning": "음 난 그것이 어쩐지 의심스럽지만 아마 그럴지도 모르지."
+          "example_en": "Hmm, I doubt it somehow, but yes, maybe.",
+          "example_ko": "음, 어쩐지 의심스럽지만 그래, 아마 그럴지도 모르지.",
+          "exampleTarget": "Hmm, I doubt it somehow, but yes, maybe.",
+          "exampleMeaning": "음, 어쩐지 의심스럽지만 그래, 아마 그럴지도 모르지."
         },
         {
           "id": "en_10514",
@@ -63628,7 +63628,7 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n2",
-          "meaning": "최연장자",
+          "meaning": "아빠",
           "pronunciation": "[드애드이]",
           "pron": "[드애드이]",
           "phonetic": "[드애드이]",
@@ -63645,7 +63645,7 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n2",
-          "meaning": "궁극",
+          "meaning": "마침내 / 결국",
           "pronunciation": "[프이느어르이]",
           "pron": "[프이느어르이]",
           "phonetic": "[프이느어르이]",
@@ -63666,10 +63666,10 @@
           "pronunciation": "[츠어크르]",
           "pron": "[츠어크르]",
           "phonetic": "[츠어크르]",
-          "example_en": "give a chuckle.",
-          "example_ko": "킬킬 웃다.",
-          "exampleTarget": "give a chuckle.",
-          "exampleMeaning": "킬킬 웃다."
+          "example_en": "She chuckles at his jokes every time.",
+          "example_ko": "그녀는 그의 농담에 매번 킬킬 웃는다.",
+          "exampleTarget": "She chuckles at his jokes every time.",
+          "exampleMeaning": "그녀는 그의 농담에 매번 킬킬 웃는다."
         },
         {
           "id": "en_10518",
@@ -63683,10 +63683,10 @@
           "pronunciation": "[르애프이으]",
           "pron": "[르애프이으]",
           "phonetic": "[르애프이으]",
-          "example_en": "the sound of laughing.",
-          "example_ko": "웃음소리.",
-          "exampleTarget": "the sound of laughing.",
-          "exampleMeaning": "웃음소리."
+          "example_en": "Everyone was laughing at the joke.",
+          "example_ko": "모두가 그 농담에 웃고 있었다.",
+          "exampleTarget": "Everyone was laughing at the joke.",
+          "exampleMeaning": "모두가 그 농담에 웃고 있었다."
         },
         {
           "id": "en_10519",
@@ -63700,10 +63700,10 @@
           "pronunciation": "[므트이으]",
           "pron": "[므트이으]",
           "phonetic": "[므트이으]",
-          "example_en": "meeting of minds.",
-          "example_ko": "합의.",
-          "exampleTarget": "meeting of minds.",
-          "exampleMeaning": "합의."
+          "example_en": "The meeting starts at nine tomorrow.",
+          "example_ko": "회의는 내일 아홉 시에 시작한다.",
+          "exampleTarget": "The meeting starts at nine tomorrow.",
+          "exampleMeaning": "회의는 내일 아홉 시에 시작한다."
         },
         {
           "id": "en_10520",
@@ -63717,10 +63717,10 @@
           "pronunciation": "[느오느]",
           "pron": "[느오느]",
           "phonetic": "[느오느]",
-          "example_en": "There are still more unknowns than knowns about hurricanes.",
-          "example_ko": "허리케인에 대해서는 알려져 있는 사실보다 알려져 있지 않은 사실이 더 많다.",
-          "exampleTarget": "There are still more unknowns than knowns about hurricanes.",
-          "exampleMeaning": "허리케인에 대해서는 알려져 있는 사실보다 알려져 있지 않은 사실이 더 많다."
+          "example_en": "He is known for his honesty.",
+          "example_ko": "그는 정직하기로 유명하다.",
+          "exampleTarget": "He is known for his honesty.",
+          "exampleMeaning": "그는 정직하기로 유명하다."
         },
         {
           "id": "en_10521",
@@ -63730,7 +63730,7 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "펠트",
+          "meaning": "느꼈다 (feel의 과거형) / 펠트",
           "pronunciation": "[프에르트]",
           "pron": "[프에르트]",
           "phonetic": "[프에르트]",
@@ -63747,14 +63747,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "소경",
+          "meaning": "운이 좋은",
           "pronunciation": "[르어크이]",
           "pron": "[르어크이]",
           "phonetic": "[르어크이]",
-          "example_en": "a lucky dog.",
-          "example_ko": "재수 좋은 녀석.",
-          "exampleTarget": "a lucky dog.",
-          "exampleMeaning": "재수 좋은 녀석."
+          "example_en": "You are lucky to have such good friends.",
+          "example_ko": "너는 그런 좋은 친구가 있어 운이 좋다.",
+          "exampleTarget": "You are lucky to have such good friends.",
+          "exampleMeaning": "너는 그런 좋은 친구가 있어 운이 좋다."
         },
         {
           "id": "en_10523",
@@ -63764,14 +63764,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "어느땐가",
+          "meaning": "어딘가에",
           "pronunciation": "[스어므흐우에어르]",
           "pron": "[스어므흐우에어르]",
           "phonetic": "[스어므흐우에어르]",
-          "example_en": "live somewhere in Michigan.",
-          "example_ko": "미시간 주의 어딘가에 살다.",
-          "exampleTarget": "live somewhere in Michigan.",
-          "exampleMeaning": "미시간 주의 어딘가에 살다."
+          "example_en": "I left my keys somewhere in the house.",
+          "example_ko": "나는 집 어딘가에 열쇠를 두고 왔다.",
+          "exampleTarget": "I left my keys somewhere in the house.",
+          "exampleMeaning": "나는 집 어딘가에 열쇠를 두고 왔다."
         },
         {
           "id": "en_10524",
@@ -63798,7 +63798,7 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "간절히",
+          "meaning": "더 오래 / 더 이상",
           "pronunciation": "[longer]",
           "pron": "[longer]",
           "phonetic": "[longer]",
@@ -63819,10 +63819,10 @@
           "pronunciation": "[크오르이으]",
           "pron": "[크오르이으]",
           "phonetic": "[크오르이으]",
-          "example_en": "the calling of a roll.",
-          "example_ko": "출석 부르기.",
-          "exampleTarget": "the calling of a roll.",
-          "exampleMeaning": "출석 부르기."
+          "example_en": "He is calling his mother from the office.",
+          "example_ko": "그는 사무실에서 어머니께 전화하고 있다.",
+          "exampleTarget": "He is calling his mother from the office.",
+          "exampleMeaning": "그는 사무실에서 어머니께 전화하고 있다."
         },
         {
           "id": "en_10527",
@@ -63832,14 +63832,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "더적은",
+          "meaning": "더 적은 / 덜",
           "pronunciation": "[르에스]",
           "pron": "[르에스]",
           "phonetic": "[르에스]",
-          "example_en": "smoke less.",
-          "example_ko": "담배를 덜 피우다.",
-          "exampleTarget": "smoke less.",
-          "exampleMeaning": "담배를 덜 피우다."
+          "example_en": "Try to eat less sugar.",
+          "example_ko": "설탕을 덜 먹도록 해라.",
+          "exampleTarget": "Try to eat less sugar.",
+          "exampleMeaning": "설탕을 덜 먹도록 해라."
         },
         {
           "id": "en_10528",
@@ -63849,14 +63849,14 @@
           "level": "B2",
           "unitId": "unit_105",
           "nodeId": "en_u105_n5",
-          "meaning": "정성들인",
+          "meaning": "조심스러운 / 세심한",
           "pronunciation": "[크에어르프어르]",
           "pron": "[크에어르프어르]",
           "phonetic": "[크에어르프어르]",
-          "example_en": "a careful boy.",
-          "example_ko": "만사에 조심하는 소년.",
-          "exampleTarget": "a careful boy.",
-          "exampleMeaning": "만사에 조심하는 소년."
+          "example_en": "Be careful with the hot water.",
+          "example_ko": "뜨거운 물을 조심해라.",
+          "exampleTarget": "Be careful with the hot water.",
+          "exampleMeaning": "뜨거운 물을 조심해라."
         },
         {
           "id": "en_10529",
@@ -63870,10 +63870,10 @@
           "pronunciation": "[스이으]",
           "pron": "[스이으]",
           "phonetic": "[스이으]",
-          "example_en": "Seeing it is 10 oclock we will wait no longer.10.",
-          "example_ko": "시니까 더 이상은 기다릴 수 없다 .",
-          "exampleTarget": "Seeing it is 10 oclock we will wait no longer.10.",
-          "exampleMeaning": "시니까 더 이상은 기다릴 수 없다 ."
+          "example_en": "Seeing that it is late, we should go home.",
+          "example_ko": "늦었으니 우리는 집에 가야 한다.",
+          "exampleTarget": "Seeing that it is late, we should go home.",
+          "exampleMeaning": "늦었으니 우리는 집에 가야 한다."
         },
         {
           "id": "en_10530",
@@ -63887,10 +63887,10 @@
           "pronunciation": "[브어느]",
           "pron": "[브어느]",
           "phonetic": "[브어느]",
-          "example_en": "at a given place.",
-          "example_ko": "지정된 장소에.",
-          "exampleTarget": "at a given place.",
-          "exampleMeaning": "지정된 장소에."
+          "example_en": "She was given a second chance.",
+          "example_ko": "그녀에게 두 번째 기회가 주어졌다.",
+          "exampleTarget": "She was given a second chance.",
+          "exampleMeaning": "그녀에게 두 번째 기회가 주어졌다."
         }
       ],
       "nodes": [
@@ -64003,10 +64003,10 @@
           "pronunciation": "[오]",
           "pron": "[오]",
           "phonetic": "[오]",
-          "example_en": "Ooh that looks like a delicious chocolate cake.",
-          "example_ko": "오 그것 정말 맛있는 초콜릿 케이크처럼 보인다.",
-          "exampleTarget": "Ooh that looks like a delicious chocolate cake.",
-          "exampleMeaning": "오 그것 정말 맛있는 초콜릿 케이크처럼 보인다."
+          "example_en": "Ooh, that chocolate cake looks delicious!",
+          "example_ko": "우와, 저 초콜릿 케이크 정말 맛있어 보인다!",
+          "exampleTarget": "Ooh, that chocolate cake looks delicious!",
+          "exampleMeaning": "우와, 저 초콜릿 케이크 정말 맛있어 보인다!"
         },
         {
           "id": "en_10602",
@@ -64033,14 +64033,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n1",
-          "meaning": "신통",
+          "meaning": "멋진 / 훌륭한",
           "pronunciation": "[우어느드어르프어르]",
           "pron": "[우어느드어르프어르]",
           "phonetic": "[우어느드어르프어르]",
-          "example_en": "a wonderful sight.",
-          "example_ko": "불가사의한 광경.",
-          "exampleTarget": "a wonderful sight.",
-          "exampleMeaning": "불가사의한 광경."
+          "example_en": "We had a wonderful time at the beach.",
+          "example_ko": "우리는 해변에서 멋진 시간을 보냈다.",
+          "exampleTarget": "We had a wonderful time at the beach.",
+          "exampleMeaning": "우리는 해변에서 멋진 시간을 보냈다."
         },
         {
           "id": "en_10604",
@@ -64050,14 +64050,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n1",
-          "meaning": "여성용",
+          "meaning": "숙녀들",
           "pronunciation": "[르이드이즈]",
           "pron": "[르이드이즈]",
           "phonetic": "[르이드이즈]",
           "example_en": "These ladies organized the charity event very successfully.",
-          "example_ko": "이 여성분들은 자선 행사를 매우 성공적으로 조직했다.",
+          "example_ko": "이 여성분들은 자선 행사를 매우 성공적으로 준비했다.",
           "exampleTarget": "These ladies organized the charity event very successfully.",
-          "exampleMeaning": "이 여성분들은 자선 행사를 매우 성공적으로 조직했다."
+          "exampleMeaning": "이 여성분들은 자선 행사를 매우 성공적으로 준비했다."
         },
         {
           "id": "en_10605",
@@ -64067,14 +64067,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n1",
-          "meaning": "단연",
+          "meaning": "완전히 / 절대적으로",
           "pronunciation": "[애브스어르트르이]",
           "pron": "[애브스어르트르이]",
           "phonetic": "[애브스어르트르이]",
-          "example_en": "absolutely impossible.",
-          "example_ko": "전혀 불가능한.",
-          "exampleTarget": "absolutely impossible.",
-          "exampleMeaning": "전혀 불가능한."
+          "example_en": "You are absolutely right.",
+          "example_ko": "당신은 완전히 맞습니다.",
+          "exampleTarget": "You are absolutely right.",
+          "exampleMeaning": "당신은 완전히 맞습니다."
         },
         {
           "id": "en_10606",
@@ -64084,7 +64084,7 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n1",
-          "meaning": "발들",
+          "meaning": "발 (foot의 복수)",
           "pronunciation": "[프이트]",
           "pron": "[프이트]",
           "phonetic": "[프이트]",
@@ -64105,10 +64105,10 @@
           "pronunciation": "[스프크이으]",
           "pron": "[스프크이으]",
           "phonetic": "[스프크이으]",
-          "example_en": "a speaking evidence.",
-          "example_ko": "상황 등을 그대로 말해 주는 증거.",
-          "exampleTarget": "a speaking evidence.",
-          "exampleMeaning": "상황 등을 그대로 말해 주는 증거."
+          "example_en": "She is speaking with the manager now.",
+          "example_ko": "그녀는 지금 관리자와 이야기하고 있다.",
+          "exampleTarget": "She is speaking with the manager now.",
+          "exampleMeaning": "그녀는 지금 관리자와 이야기하고 있다."
         },
         {
           "id": "en_10608",
@@ -64156,10 +64156,10 @@
           "pronunciation": "[프르즈어드어느트]",
           "pron": "[프르즈어드어느트]",
           "phonetic": "[프르즈어드어느트]",
-          "example_en": "President Kennedy.",
-          "example_ko": "케네디 대통령.",
-          "exampleTarget": "President Kennedy.",
-          "exampleMeaning": "케네디 대통령."
+          "example_en": "The president gave a short speech.",
+          "example_ko": "대통령이 짧은 연설을 했다.",
+          "exampleTarget": "The president gave a short speech.",
+          "exampleMeaning": "대통령이 짧은 연설을 했다."
         },
         {
           "id": "en_10611",
@@ -64173,10 +64173,10 @@
           "pronunciation": "[므브이으]",
           "pron": "[므브이으]",
           "phonetic": "[므브이으]",
-          "example_en": "a moving target.",
-          "example_ko": "이동 표적.",
-          "exampleTarget": "a moving target.",
-          "exampleMeaning": "이동 표적."
+          "example_en": "We are moving to a new apartment next month.",
+          "example_ko": "우리는 다음 달에 새 아파트로 이사한다.",
+          "exampleTarget": "We are moving to a new apartment next month.",
+          "exampleMeaning": "우리는 다음 달에 새 아파트로 이사한다."
         },
         {
           "id": "en_10612",
@@ -64224,9 +64224,9 @@
           "pronunciation": "[우어르이드]",
           "pron": "[우어르이드]",
           "phonetic": "[우어르이드]",
-          "example_en": "Im worried about his health.",
+          "example_en": "I'm worried about his health.",
           "example_ko": "그의 건강이 염려스럽다.",
-          "exampleTarget": "Im worried about his health.",
+          "exampleTarget": "I'm worried about his health.",
           "exampleMeaning": "그의 건강이 염려스럽다."
         },
         {
@@ -64241,10 +64241,10 @@
           "pronunciation": "[므스이으]",
           "pron": "[므스이으]",
           "phonetic": "[므스이으]",
-          "example_en": "a missing child.",
-          "example_ko": "미아.",
-          "exampleTarget": "a missing child.",
-          "exampleMeaning": "미아."
+          "example_en": "One page is missing from this book.",
+          "example_ko": "이 책에서 한 페이지가 빠져 있다.",
+          "exampleTarget": "One page is missing from this book.",
+          "exampleMeaning": "이 책에서 한 페이지가 빠져 있다."
         },
         {
           "id": "en_10616",
@@ -64258,10 +64258,10 @@
           "pronunciation": "[흐애프느이으]",
           "pron": "[흐애프느이으]",
           "phonetic": "[흐애프느이으]",
-          "example_en": "amusing happenings.",
-          "example_ko": "재미있는 사건.",
-          "exampleTarget": "amusing happenings.",
-          "exampleMeaning": "재미있는 사건."
+          "example_en": "What is happening outside?",
+          "example_ko": "밖에서 무슨 일이 일어나고 있니?",
+          "exampleTarget": "What is happening outside?",
+          "exampleMeaning": "밖에서 무슨 일이 일어나고 있니?"
         },
         {
           "id": "en_10617",
@@ -64275,10 +64275,10 @@
           "pronunciation": "[크이드]",
           "pron": "[크이드]",
           "phonetic": "[크이드]",
-          "example_en": "a book bound in kid.",
-          "example_ko": "키드 가죽으로 장정한 책.",
-          "exampleTarget": "a book bound in kid.",
-          "exampleMeaning": "키드 가죽으로 장정한 책."
+          "example_en": "I'm just kidding with you.",
+          "example_ko": "그냥 너랑 농담하는 거야.",
+          "exampleTarget": "I'm just kidding with you.",
+          "exampleMeaning": "그냥 너랑 농담하는 거야."
         },
         {
           "id": "en_10618",
@@ -64292,10 +64292,10 @@
           "pronunciation": "[이어]",
           "pron": "[이어]",
           "phonetic": "[이어]",
-          "example_en": "What are ya plans now?",
-          "example_ko": "이제 네 계획은 어떻게 되냐?",
-          "exampleTarget": "What are ya plans now?",
-          "exampleMeaning": "이제 네 계획은 어떻게 되냐?"
+          "example_en": "What are ya doing this weekend?",
+          "example_ko": "이번 주말에 뭐 할 거야?",
+          "exampleTarget": "What are ya doing this weekend?",
+          "exampleMeaning": "이번 주말에 뭐 할 거야?"
         },
         {
           "id": "en_10619",
@@ -64309,10 +64309,10 @@
           "pronunciation": "[크에프트]",
           "pron": "[크에프트]",
           "phonetic": "[크에프트]",
-          "example_en": "a kept politician.",
-          "example_ko": "어용 정치가.",
-          "exampleTarget": "a kept politician.",
-          "exampleMeaning": "어용 정치가."
+          "example_en": "She kept the letter in a drawer.",
+          "example_ko": "그녀는 그 편지를 서랍에 보관했다.",
+          "exampleTarget": "She kept the letter in a drawer.",
+          "exampleMeaning": "그녀는 그 편지를 서랍에 보관했다."
         },
         {
           "id": "en_10620",
@@ -64322,14 +64322,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n2",
-          "meaning": "더욱",
+          "meaning": "더 나쁜",
           "pronunciation": "[우어르스]",
           "pron": "[우어르스]",
           "phonetic": "[우어르스]",
-          "example_en": "worse than useless customs.",
-          "example_ko": "유해 무익한 관습.",
-          "exampleTarget": "worse than useless customs.",
-          "exampleMeaning": "유해 무익한 관습."
+          "example_en": "The weather is getting worse.",
+          "example_ko": "날씨가 점점 더 나빠지고 있다.",
+          "exampleTarget": "The weather is getting worse.",
+          "exampleMeaning": "날씨가 점점 더 나빠지고 있다."
         },
         {
           "id": "en_10621",
@@ -64360,10 +64360,10 @@
           "pronunciation": "[므이스트이크]",
           "pron": "[므이스트이크]",
           "phonetic": "[므이스트이크]",
-          "example_en": "Theres no mistake about it.",
-          "example_ko": "그 일은 틀림이 없다 그 일은 분명하다.",
-          "exampleTarget": "Theres no mistake about it.",
-          "exampleMeaning": "그 일은 틀림이 없다 그 일은 분명하다."
+          "example_en": "There's no mistake about it.",
+          "example_ko": "그 일은 틀림없다.",
+          "exampleTarget": "There's no mistake about it.",
+          "exampleMeaning": "그 일은 틀림없다."
         },
         {
           "id": "en_10623",
@@ -64373,14 +64373,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n5",
-          "meaning": "가옥",
+          "meaning": "건물 / 짓기",
           "pronunciation": "[브르드이으]",
           "pron": "[브르드이으]",
           "phonetic": "[브르드이으]",
-          "example_en": "a wooden building.",
-          "example_ko": "목조 건물.",
-          "exampleTarget": "a wooden building.",
-          "exampleMeaning": "목조 건물."
+          "example_en": "They are building a new school.",
+          "example_ko": "그들은 새 학교를 짓고 있다.",
+          "exampleTarget": "They are building a new school.",
+          "exampleMeaning": "그들은 새 학교를 짓고 있다."
         },
         {
           "id": "en_10624",
@@ -64428,10 +64428,10 @@
           "pronunciation": "[우아츠]",
           "pron": "[우아츠]",
           "phonetic": "[우아츠]",
-          "example_en": "watch over a person.",
-          "example_ko": "남을 지키다.",
-          "exampleTarget": "watch over a person.",
-          "exampleMeaning": "남을 지키다."
+          "example_en": "We are watching a movie tonight.",
+          "example_ko": "우리는 오늘 밤 영화를 보고 있다.",
+          "exampleTarget": "We are watching a movie tonight.",
+          "exampleMeaning": "우리는 오늘 밤 영화를 보고 있다."
         },
         {
           "id": "en_10627",
@@ -64441,13 +64441,13 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n5",
-          "meaning": "극단적",
+          "meaning": "완전히",
           "pronunciation": "[크어므프르트르이]",
           "pron": "[크어므프르트르이]",
           "phonetic": "[크어므프르트르이]",
-          "example_en": "He isnt completely satisfied.",
+          "example_en": "He isn't completely satisfied.",
           "example_ko": "그는 아주 만족하고 있는 것은 아니다.",
-          "exampleTarget": "He isnt completely satisfied.",
+          "exampleTarget": "He isn't completely satisfied.",
           "exampleMeaning": "그는 아주 만족하고 있는 것은 아니다."
         },
         {
@@ -64475,14 +64475,14 @@
           "level": "B2",
           "unitId": "unit_106",
           "nodeId": "en_u106_n5",
-          "meaning": "생신",
+          "meaning": "생일",
           "pronunciation": "[브어르스드이]",
           "pron": "[브어르스드이]",
           "phonetic": "[브어르스드이]",
-          "example_en": "a birthday gift.",
-          "example_ko": "생일 선물.",
-          "exampleTarget": "a birthday gift.",
-          "exampleMeaning": "생일 선물."
+          "example_en": "Her birthday is next Friday.",
+          "example_ko": "그녀의 생일은 다음 주 금요일이다.",
+          "exampleTarget": "Her birthday is next Friday.",
+          "exampleMeaning": "그녀의 생일은 다음 주 금요일이다."
         },
         {
           "id": "en_10630",
@@ -64612,10 +64612,10 @@
           "pronunciation": "[브오르느]",
           "pron": "[브오르느]",
           "phonetic": "[브오르느]",
-          "example_en": "ones first born child.",
-          "example_ko": "첫아이.",
-          "exampleTarget": "ones first born child.",
-          "exampleMeaning": "첫아이."
+          "example_en": "She was born in Seoul.",
+          "example_ko": "그녀는 서울에서 태어났다.",
+          "exampleTarget": "She was born in Seoul.",
+          "exampleMeaning": "그녀는 서울에서 태어났다."
         },
         {
           "id": "en_10702",
@@ -64625,14 +64625,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n1",
-          "meaning": "견문",
+          "meaning": "정보",
           "pronunciation": "[느프어르므이쉬어느]",
           "pron": "[느프어르므이쉬어느]",
           "phonetic": "[느프어르므이쉬어느]",
-          "example_en": "relevant information.",
-          "example_ko": "관련 있는 정보.",
-          "exampleTarget": "relevant information.",
-          "exampleMeaning": "관련 있는 정보."
+          "example_en": "I need more information about the course.",
+          "example_ko": "그 과정에 대한 정보가 더 필요하다.",
+          "exampleTarget": "I need more information about the course.",
+          "exampleMeaning": "그 과정에 대한 정보가 더 필요하다."
         },
         {
           "id": "en_10703",
@@ -64642,14 +64642,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n1",
-          "meaning": "단연",
+          "meaning": "확실히 / 반드시",
           "pronunciation": "[드프어느이트르이]",
           "pron": "[드프어느이트르이]",
           "phonetic": "[드프어느이트르이]",
-          "example_en": "answer definitely.",
-          "example_ko": "명확히 대답하다.",
-          "exampleTarget": "answer definitely.",
-          "exampleMeaning": "명확히 대답하다."
+          "example_en": "I will definitely come tomorrow.",
+          "example_ko": "나는 내일 반드시 올 것이다.",
+          "exampleTarget": "I will definitely come tomorrow.",
+          "exampleMeaning": "나는 내일 반드시 올 것이다."
         },
         {
           "id": "en_10704",
@@ -64659,14 +64659,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n1",
-          "meaning": "보장",
+          "meaning": "보안 / 안전",
           "pronunciation": "[스이크이어르어트이]",
           "pron": "[스이크이어르어트이]",
           "phonetic": "[스이크이어르어트이]",
-          "example_en": "national security.",
-          "example_ko": "국가의 안전.",
-          "exampleTarget": "national security.",
-          "exampleMeaning": "국가의 안전."
+          "example_en": "Airport security checked every bag.",
+          "example_ko": "공항 보안 요원이 모든 가방을 검사했다.",
+          "exampleTarget": "Airport security checked every bag.",
+          "exampleMeaning": "공항 보안 요원이 모든 가방을 검사했다."
         },
         {
           "id": "en_10705",
@@ -64676,14 +64676,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n1",
-          "meaning": "그럼은요",
+          "meaning": "확실히 / 물론",
           "pronunciation": "[스어르트느르이]",
           "pron": "[스어르트느르이]",
           "phonetic": "[스어르트느르이]",
           "example_en": "John certainly did not like the play.",
-          "example_ko": "분명히 존은 그 연극이 마음에 들지 않았다 .",
+          "example_ko": "존은 분명히 그 연극을 좋아하지 않았다.",
           "exampleTarget": "John certainly did not like the play.",
-          "exampleMeaning": "분명히 존은 그 연극이 마음에 들지 않았다 ."
+          "exampleMeaning": "존은 분명히 그 연극을 좋아하지 않았다."
         },
         {
           "id": "en_10706",
@@ -64697,10 +64697,10 @@
           "pronunciation": "[르이이으]",
           "pron": "[르이이으]",
           "phonetic": "[르이이으]",
-          "example_en": "a lying scoundrel.",
-          "example_ko": "거짓말하는 악당.",
-          "exampleTarget": "a lying scoundrel.",
-          "exampleMeaning": "거짓말하는 악당."
+          "example_en": "He is lying about the money.",
+          "example_ko": "그는 돈에 대해 거짓말을 하고 있다.",
+          "exampleTarget": "He is lying about the money.",
+          "exampleMeaning": "그는 돈에 대해 거짓말을 하고 있다."
         },
         {
           "id": "en_10707",
@@ -64731,10 +64731,10 @@
           "pronunciation": "[크르스므어스]",
           "pron": "[크르스므어스]",
           "phonetic": "[크르스므어스]",
-          "example_en": "a Christmas present.",
-          "example_ko": "크리스마스 선물.",
-          "exampleTarget": "a Christmas present.",
-          "exampleMeaning": "크리스마스 선물."
+          "example_en": "We visit our grandparents every Christmas.",
+          "example_ko": "우리는 크리스마스마다 조부모님을 방문한다.",
+          "exampleTarget": "We visit our grandparents every Christmas.",
+          "exampleMeaning": "우리는 크리스마스마다 조부모님을 방문한다."
         },
         {
           "id": "en_10709",
@@ -64761,7 +64761,7 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n1",
-          "meaning": "무일푼",
+          "meaning": "파산한 / 깨뜨렸다 (break의 과거형)",
           "pronunciation": "[브르오크]",
           "pron": "[브르오크]",
           "phonetic": "[브르오크]",
@@ -64778,14 +64778,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n2",
-          "meaning": "소중히",
+          "meaning": "진지하게 / 심각하게",
           "pronunciation": "[스어르이어스르이]",
           "pron": "[스어르이어스르이]",
           "phonetic": "[스어르이어스르이]",
-          "example_en": "study music seriously.",
-          "example_ko": "진지하게 음악을 공부하다.",
-          "exampleTarget": "study music seriously.",
-          "exampleMeaning": "진지하게 음악을 공부하다."
+          "example_en": "You should take this warning seriously.",
+          "example_ko": "너는 이 경고를 심각하게 받아들여야 한다.",
+          "exampleTarget": "You should take this warning seriously.",
+          "exampleMeaning": "너는 이 경고를 심각하게 받아들여야 한다."
         },
         {
           "id": "en_10712",
@@ -64850,10 +64850,10 @@
           "pronunciation": "[르어브르이]",
           "pron": "[르어브르이]",
           "phonetic": "[르어브르이]",
-          "example_en": "a lovely character.",
-          "example_ko": "훌륭한 인격.",
-          "exampleTarget": "a lovely character.",
-          "exampleMeaning": "훌륭한 인격."
+          "example_en": "What a lovely garden you have!",
+          "example_ko": "정원이 정말 멋지네요!",
+          "exampleTarget": "What a lovely garden you have!",
+          "exampleMeaning": "정원이 정말 멋지네요!"
         },
         {
           "id": "en_10716",
@@ -64884,10 +64884,10 @@
           "pronunciation": "[프에이드]",
           "pron": "[프에이드]",
           "phonetic": "[프에이드]",
-          "example_en": "paid vacation.",
-          "example_ko": "유급 휴가.",
-          "exampleTarget": "paid vacation.",
-          "exampleMeaning": "유급 휴가."
+          "example_en": "He paid for the tickets in cash.",
+          "example_ko": "그는 표 값을 현금으로 지불했다.",
+          "exampleTarget": "He paid for the tickets in cash.",
+          "exampleMeaning": "그는 표 값을 현금으로 지불했다."
         },
         {
           "id": "en_10718",
@@ -64897,14 +64897,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n2",
-          "meaning": "쓰다",
+          "meaning": "사용하는 (use의 현재분사)",
           "pronunciation": "[유즈]",
           "pron": "[유즈]",
           "phonetic": "[유즈]",
-          "example_en": "use a knife.",
-          "example_ko": "나이프를 사용하다.",
-          "exampleTarget": "use a knife.",
-          "exampleMeaning": "나이프를 사용하다."
+          "example_en": "She is using a knife to cut the bread.",
+          "example_ko": "그녀는 빵을 자르려고 칼을 사용하고 있다.",
+          "exampleTarget": "She is using a knife to cut the bread.",
+          "exampleMeaning": "그녀는 빵을 자르려고 칼을 사용하고 있다."
         },
         {
           "id": "en_10719",
@@ -64931,14 +64931,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n2",
-          "meaning": "물정",
+          "meaning": "상황",
           "pronunciation": "[스츠우이쉬어느]",
           "pron": "[스츠우이쉬어느]",
           "phonetic": "[스츠우이쉬어느]",
-          "example_en": "a small house built in a pleasant situation.",
-          "example_ko": "쾌적한 곳에 세워진 작은 집.",
-          "exampleTarget": "a small house built in a pleasant situation.",
-          "exampleMeaning": "쾌적한 곳에 세워진 작은 집."
+          "example_en": "The situation is getting better.",
+          "example_ko": "상황이 좋아지고 있다.",
+          "exampleTarget": "The situation is getting better.",
+          "exampleMeaning": "상황이 좋아지고 있다."
         },
         {
           "id": "en_10721",
@@ -64948,14 +64948,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n5",
-          "meaning": "어디에나",
+          "meaning": "어디든지",
           "pronunciation": "[느이흐우에어르]",
           "pron": "[느이흐우에어르]",
           "phonetic": "[느이흐우에어르]",
           "example_en": "Did you go anywhere after supper?",
-          "example_ko": "저녁 식사 후 어딘가 갔었습니까.",
+          "example_ko": "저녁 식사 후에 어디 갔었어요?",
           "exampleTarget": "Did you go anywhere after supper?",
-          "exampleMeaning": "저녁 식사 후 어딘가 갔었습니까."
+          "exampleMeaning": "저녁 식사 후에 어디 갔었어요?"
         },
         {
           "id": "en_10722",
@@ -64965,14 +64965,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n5",
-          "meaning": "위독한",
+          "meaning": "위험한",
           "pronunciation": "[드이느즈어르어스]",
           "pron": "[드이느즈어르어스]",
           "phonetic": "[드이느즈어르어스]",
-          "example_en": "a dangerous occupation.",
-          "example_ko": "위험한 직업.",
-          "exampleTarget": "a dangerous occupation.",
-          "exampleMeaning": "위험한 직업."
+          "example_en": "Driving fast is dangerous.",
+          "example_ko": "빠르게 운전하는 것은 위험하다.",
+          "exampleTarget": "Driving fast is dangerous.",
+          "exampleMeaning": "빠르게 운전하는 것은 위험하다."
         },
         {
           "id": "en_10723",
@@ -65020,10 +65020,10 @@
           "pronunciation": "[느트어르어스트이으]",
           "pron": "[느트어르어스트이으]",
           "phonetic": "[느트어르어스트이으]",
-          "example_en": "an interesting movie.",
-          "example_ko": "흥미 있는 영화.",
-          "exampleTarget": "an interesting movie.",
-          "exampleMeaning": "흥미 있는 영화."
+          "example_en": "That was an interesting movie.",
+          "example_ko": "그건 재미있는 영화였다.",
+          "exampleTarget": "That was an interesting movie.",
+          "exampleMeaning": "그건 재미있는 영화였다."
         },
         {
           "id": "en_10726",
@@ -65054,10 +65054,10 @@
           "pronunciation": "[므애르이즈]",
           "pron": "[므애르이즈]",
           "phonetic": "[므애르이즈]",
-          "example_en": "an arranged marriage.",
-          "example_ko": "중매 결혼.",
-          "exampleTarget": "an arranged marriage.",
-          "exampleMeaning": "중매 결혼."
+          "example_en": "Their marriage has lasted thirty years.",
+          "example_ko": "그들의 결혼 생활은 30년 동안 이어졌다.",
+          "exampleTarget": "Their marriage has lasted thirty years.",
+          "exampleMeaning": "그들의 결혼 생활은 30년 동안 이어졌다."
         },
         {
           "id": "en_10728",
@@ -65088,10 +65088,10 @@
           "pronunciation": "[느오르므어르]",
           "pron": "[느오르므어르]",
           "phonetic": "[느오르므어르]",
-          "example_en": "normal weight.",
-          "example_ko": "표준 체중.",
-          "exampleTarget": "normal weight.",
-          "exampleMeaning": "표준 체중."
+          "example_en": "His temperature is normal now.",
+          "example_ko": "그의 체온은 이제 정상이다.",
+          "exampleTarget": "His temperature is normal now.",
+          "exampleMeaning": "그의 체온은 이제 정상이다."
         },
         {
           "id": "en_10730",
@@ -65101,14 +65101,14 @@
           "level": "B2",
           "unitId": "unit_107",
           "nodeId": "en_u107_n5",
-          "meaning": "누리다",
+          "meaning": "즐기다",
           "pronunciation": "[이느즈오이]",
           "pron": "[이느즈오이]",
           "phonetic": "[이느즈오이]",
-          "example_en": "enjoy life.",
-          "example_ko": "인생을 즐기다.",
-          "exampleTarget": "enjoy life.",
-          "exampleMeaning": "인생을 즐기다."
+          "example_en": "I really enjoy working with children.",
+          "example_ko": "나는 아이들과 일하는 것을 정말 즐긴다.",
+          "exampleTarget": "I really enjoy working with children.",
+          "exampleMeaning": "나는 아이들과 일하는 것을 정말 즐긴다."
         }
       ],
       "nodes": [
@@ -65234,14 +65234,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n1",
-          "meaning": "미국의",
+          "meaning": "미국의 / 미국인",
           "pronunciation": "[어므르이크어느]",
           "pron": "[어므르이크어느]",
           "phonetic": "[어므르이크어느]",
-          "example_en": "the American flag.",
-          "example_ko": "미국 국기.",
-          "exampleTarget": "the American flag.",
-          "exampleMeaning": "미국 국기."
+          "example_en": "He is an American writer.",
+          "example_ko": "그는 미국인 작가다.",
+          "exampleTarget": "He is an American writer.",
+          "exampleMeaning": "그는 미국인 작가다."
         },
         {
           "id": "en_10803",
@@ -65272,10 +65272,10 @@
           "pronunciation": "[드이어트]",
           "pron": "[드이어트]",
           "phonetic": "[드이어트]",
-          "example_en": "You idiot!",
-          "example_ko": "이 바보야.",
-          "exampleTarget": "You idiot!",
-          "exampleMeaning": "이 바보야."
+          "example_en": "Don't be an idiot and drive after drinking.",
+          "example_ko": "술 마시고 운전하는 바보 같은 짓은 하지 마라.",
+          "exampleTarget": "Don't be an idiot and drive after drinking.",
+          "exampleMeaning": "술 마시고 운전하는 바보 같은 짓은 하지 마라."
         },
         {
           "id": "en_10805",
@@ -65285,14 +65285,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n1",
-          "meaning": "걸핏",
+          "meaning": "빨리 / 재빨리",
           "pronunciation": "[크우크르이]",
           "pron": "[크우크르이]",
           "phonetic": "[크우크르이]",
-          "example_en": "make dinner quickly.",
-          "example_ko": "얼른 저녁을 짓다.",
-          "exampleTarget": "make dinner quickly.",
-          "exampleMeaning": "얼른 저녁을 짓다."
+          "example_en": "She quickly finished her homework.",
+          "example_ko": "그녀는 숙제를 재빨리 끝냈다.",
+          "exampleTarget": "She quickly finished her homework.",
+          "exampleMeaning": "그녀는 숙제를 재빨리 끝냈다."
         },
         {
           "id": "en_10806",
@@ -65323,10 +65323,10 @@
           "pronunciation": "[우에어르이으]",
           "pron": "[우에어르이으]",
           "phonetic": "[우에어르이으]",
-          "example_en": "a wearing job.",
-          "example_ko": "지치게 하는 일.",
-          "exampleTarget": "a wearing job.",
-          "exampleMeaning": "지치게 하는 일."
+          "example_en": "She is wearing a blue jacket today.",
+          "example_ko": "그녀는 오늘 파란 재킷을 입고 있다.",
+          "exampleTarget": "She is wearing a blue jacket today.",
+          "exampleMeaning": "그녀는 오늘 파란 재킷을 입고 있다."
         },
         {
           "id": "en_10808",
@@ -65340,10 +65340,10 @@
           "pronunciation": "[크르이이으]",
           "pron": "[크르이이으]",
           "phonetic": "[크르이이으]",
-          "example_en": "a crying need.",
-          "example_ko": "급한 용무.",
-          "exampleTarget": "a crying need.",
-          "exampleMeaning": "급한 용무."
+          "example_en": "The baby is crying for milk.",
+          "example_ko": "아기가 우유를 달라고 울고 있다.",
+          "exampleTarget": "The baby is crying for milk.",
+          "exampleMeaning": "아기가 우유를 달라고 울고 있다."
         },
         {
           "id": "en_10809",
@@ -65353,14 +65353,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n1",
-          "meaning": "정부 / 정권",
+          "meaning": "정부",
           "pronunciation": "[어브어르느므어느트]",
           "pron": "[어브어르느므어느트]",
           "phonetic": "[어브어르느므어느트]",
-          "example_en": "government of the people by the people for the people.",
-          "example_ko": "국민의, 국민에 의한, 국민을 위한 정치.",
-          "exampleTarget": "government of the people by the people for the people.",
-          "exampleMeaning": "국민의, 국민에 의한, 국민을 위한 정치."
+          "example_en": "The government announced a new policy.",
+          "example_ko": "정부는 새로운 정책을 발표했다.",
+          "exampleTarget": "The government announced a new policy.",
+          "exampleMeaning": "정부는 새로운 정책을 발표했다."
         },
         {
           "id": "en_10810",
@@ -65370,7 +65370,7 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n1",
-          "meaning": "공그르기",
+          "meaning": "떨어졌다 (fall의 과거형)",
           "pronunciation": "[프에르]",
           "pron": "[프에르]",
           "phonetic": "[프에르]",
@@ -65391,10 +65391,10 @@
           "pronunciation": "[드이트크트이브]",
           "pron": "[드이트크트이브]",
           "phonetic": "[드이트크트이브]",
-          "example_en": "a private detective.",
-          "example_ko": "사립 탐정.",
-          "exampleTarget": "a private detective.",
-          "exampleMeaning": "사립 탐정."
+          "example_en": "The detective solved the case in three days.",
+          "example_ko": "그 형사는 사흘 만에 사건을 해결했다.",
+          "exampleTarget": "The detective solved the case in three days.",
+          "exampleMeaning": "그 형사는 사흘 만에 사건을 해결했다."
         },
         {
           "id": "en_10812",
@@ -65408,10 +65408,10 @@
           "pronunciation": "[프어르스어느르]",
           "pron": "[프어르스어느르]",
           "phonetic": "[프어르스어느르]",
-          "example_en": "a personal matter.",
-          "example_ko": "개인적인 일.",
-          "exampleTarget": "a personal matter.",
-          "exampleMeaning": "개인적인 일."
+          "example_en": "I don't want to discuss my personal life.",
+          "example_ko": "나는 내 사생활에 대해 이야기하고 싶지 않다.",
+          "exampleTarget": "I don't want to discuss my personal life.",
+          "exampleMeaning": "나는 내 사생활에 대해 이야기하고 싶지 않다."
         },
         {
           "id": "en_10813",
@@ -65425,10 +65425,10 @@
           "pronunciation": "[스트아프]",
           "pron": "[스트아프]",
           "phonetic": "[스트아프]",
-          "example_en": "Stop your nonsense.",
-          "example_ko": "시시한 소리 그만둬.",
-          "exampleTarget": "Stop your nonsense.",
-          "exampleMeaning": "시시한 소리 그만둬."
+          "example_en": "The bus stopped in front of the school.",
+          "example_ko": "버스가 학교 앞에 멈췄다.",
+          "exampleTarget": "The bus stopped in front of the school.",
+          "exampleMeaning": "버스가 학교 앞에 멈췄다."
         },
         {
           "id": "en_10814",
@@ -65472,14 +65472,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n2",
-          "meaning": "노여움",
+          "meaning": "화난",
           "pronunciation": "[애으르이]",
           "pron": "[애으르이]",
           "phonetic": "[애으르이]",
-          "example_en": "an angry look.",
-          "example_ko": "성난 얼굴.",
-          "exampleTarget": "an angry look.",
-          "exampleMeaning": "성난 얼굴."
+          "example_en": "He was angry about the delay.",
+          "example_ko": "그는 지연에 대해 화가 났다.",
+          "exampleTarget": "He was angry about the delay.",
+          "exampleMeaning": "그는 지연에 대해 화가 났다."
         },
         {
           "id": "en_10817",
@@ -65493,10 +65493,10 @@
           "pronunciation": "[프이트이으]",
           "pron": "[프이트이으]",
           "phonetic": "[프이트이으]",
-          "example_en": "a fighting formation.",
-          "example_ko": "전투 대형.",
-          "exampleTarget": "a fighting formation.",
-          "exampleMeaning": "전투 대형."
+          "example_en": "The two brothers are always fighting.",
+          "example_ko": "두 형제는 항상 싸운다.",
+          "exampleTarget": "The two brothers are always fighting.",
+          "exampleMeaning": "두 형제는 항상 싸운다."
         },
         {
           "id": "en_10818",
@@ -65574,14 +65574,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n5",
-          "meaning": "관에",
+          "meaning": "서 있는 / 지위",
           "pronunciation": "[스트애느드이으]",
           "pron": "[스트애느드이으]",
           "phonetic": "[스트애느드이으]",
-          "example_en": "a member in good standing.",
-          "example_ko": "정회원.",
-          "exampleTarget": "a member in good standing.",
-          "exampleMeaning": "정회원."
+          "example_en": "She was standing by the window.",
+          "example_ko": "그녀는 창가에 서 있었다.",
+          "exampleTarget": "She was standing by the window.",
+          "exampleMeaning": "그녀는 창가에 서 있었다."
         },
         {
           "id": "en_10823",
@@ -65595,10 +65595,10 @@
           "pronunciation": "[므]",
           "pron": "[므]",
           "phonetic": "[므]",
-          "example_en": "Mm this freshly baked bread tastes really good.",
-          "example_ko": "음 방금 구운 이 빵은 정말 맛있다.",
-          "exampleTarget": "Mm this freshly baked bread tastes really good.",
-          "exampleMeaning": "음 방금 구운 이 빵은 정말 맛있다."
+          "example_en": "Mm, this freshly baked bread tastes really good.",
+          "example_ko": "음, 방금 구운 이 빵은 정말 맛있다.",
+          "exampleTarget": "Mm, this freshly baked bread tastes really good.",
+          "exampleMeaning": "음, 방금 구운 이 빵은 정말 맛있다."
         },
         {
           "id": "en_10824",
@@ -65625,14 +65625,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n5",
-          "meaning": "고주망태",
+          "meaning": "술 취한",
           "pronunciation": "[드르어으크]",
           "pron": "[드르어으크]",
           "phonetic": "[드르어으크]",
-          "example_en": "be drunk with gin.",
-          "example_ko": "진에 취해 있다.",
-          "exampleTarget": "be drunk with gin.",
-          "exampleMeaning": "진에 취해 있다."
+          "example_en": "He was too drunk to drive home.",
+          "example_ko": "그는 술에 취해 운전해서 집에 갈 수 없었다.",
+          "exampleTarget": "He was too drunk to drive home.",
+          "exampleMeaning": "그는 술에 취해 운전해서 집에 갈 수 없었다."
         },
         {
           "id": "en_10826",
@@ -65663,10 +65663,10 @@
           "pronunciation": "[girlfriend]",
           "pron": "[girlfriend]",
           "phonetic": "[girlfriend]",
-          "example_en": "ones ex- girlfriend.",
-          "example_ko": "전 애인.",
-          "exampleTarget": "ones ex- girlfriend.",
-          "exampleMeaning": "전 애인."
+          "example_en": "His girlfriend works at the same company.",
+          "example_ko": "그의 여자친구는 같은 회사에서 일한다.",
+          "exampleTarget": "His girlfriend works at the same company.",
+          "exampleMeaning": "그의 여자친구는 같은 회사에서 일한다."
         },
         {
           "id": "en_10828",
@@ -65676,14 +65676,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n5",
-          "meaning": "고장",
+          "meaning": "깨진 / 고장 난",
           "pronunciation": "[브르우크어느]",
           "pron": "[브르우크어느]",
           "phonetic": "[브르우크어느]",
-          "example_en": "a broken vase.",
-          "example_ko": "깨진 꽃병.",
-          "exampleTarget": "a broken vase.",
-          "exampleMeaning": "깨진 꽃병."
+          "example_en": "My phone is broken, so I can't call you.",
+          "example_ko": "내 휴대폰이 고장 나서 너에게 전화할 수 없다.",
+          "exampleTarget": "My phone is broken, so I can't call you.",
+          "exampleMeaning": "내 휴대폰이 고장 나서 너에게 전화할 수 없다."
         },
         {
           "id": "en_10829",
@@ -65710,14 +65710,14 @@
           "level": "B2",
           "unitId": "unit_108",
           "nodeId": "en_u108_n5",
-          "meaning": "출발",
+          "meaning": "시작하는 / 출발",
           "pronunciation": "[스트아르트이으]",
           "pron": "[스트아르트이으]",
           "phonetic": "[스트아르트이으]",
-          "example_en": "The concert is starting in ten minutes sharp.",
-          "example_ko": "콘서트는 정확히 10분 후에 시작합니다.",
-          "exampleTarget": "The concert is starting in ten minutes sharp.",
-          "exampleMeaning": "콘서트는 정확히 10분 후에 시작합니다."
+          "example_en": "The concert is starting in ten minutes.",
+          "example_ko": "콘서트는 10분 후에 시작한다.",
+          "exampleTarget": "The concert is starting in ten minutes.",
+          "exampleMeaning": "콘서트는 10분 후에 시작한다."
         }
       ],
       "nodes": [
@@ -65826,14 +65826,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "소비된",
+          "meaning": "썼다 (spend의 과거형) / 지친",
           "pronunciation": "[스프에느트]",
           "pron": "[스프에느트]",
           "phonetic": "[스프에느트]",
-          "example_en": "a spent runner.",
-          "example_ko": "지쳐버린 주자.",
-          "exampleTarget": "a spent runner.",
-          "exampleMeaning": "지쳐버린 주자."
+          "example_en": "We spent the whole day at the beach.",
+          "example_ko": "우리는 하루 종일 해변에서 보냈다.",
+          "exampleTarget": "We spent the whole day at the beach.",
+          "exampleMeaning": "우리는 하루 종일 해변에서 보냈다."
         },
         {
           "id": "en_10902",
@@ -65843,14 +65843,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "영국사람",
+          "meaning": "영어 / 영국의",
           "pronunciation": "[으르이쉬]",
           "pron": "[으르이쉬]",
           "phonetic": "[으르이쉬]",
-          "example_en": "He is English.",
-          "example_ko": "그는 영국인이다.",
-          "exampleTarget": "He is English.",
-          "exampleMeaning": "그는 영국인이다."
+          "example_en": "She speaks English very well.",
+          "example_ko": "그녀는 영어를 아주 잘한다.",
+          "exampleTarget": "She speaks English very well.",
+          "exampleMeaning": "그녀는 영어를 아주 잘한다."
         },
         {
           "id": "en_10903",
@@ -65860,7 +65860,7 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "엄마=",
+          "meaning": "엄마",
           "pronunciation": "[므아므어]",
           "pron": "[므아므어]",
           "phonetic": "[므아므어]",
@@ -65881,10 +65881,10 @@
           "pronunciation": "[흐어으르이]",
           "pron": "[흐어으르이]",
           "phonetic": "[흐어으르이]",
-          "example_en": "a hungry child.",
-          "example_ko": "배를 곯은 아이.",
-          "exampleTarget": "a hungry child.",
-          "exampleMeaning": "배를 곯은 아이."
+          "example_en": "The children were hungry after school.",
+          "example_ko": "아이들은 학교가 끝난 뒤 배가 고팠다.",
+          "exampleTarget": "The children were hungry after school.",
+          "exampleMeaning": "아이들은 학교가 끝난 뒤 배가 고팠다."
         },
         {
           "id": "en_10905",
@@ -65894,14 +65894,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "돈독하다",
+          "meaning": "관계",
           "pronunciation": "[relationship]",
           "pron": "[relationship]",
           "phonetic": "[relationship]",
-          "example_en": "the relationship between management and workers.",
-          "example_ko": "노사관계.",
-          "exampleTarget": "the relationship between management and workers.",
-          "exampleMeaning": "노사관계."
+          "example_en": "They have a good relationship with their neighbors.",
+          "example_ko": "그들은 이웃과 좋은 관계를 맺고 있다.",
+          "exampleTarget": "They have a good relationship with their neighbors.",
+          "exampleMeaning": "그들은 이웃과 좋은 관계를 맺고 있다."
         },
         {
           "id": "en_10906",
@@ -65911,14 +65911,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "위치",
+          "meaning": "위치 / 직위",
           "pronunciation": "[프어즈쉬어느]",
           "pron": "[프어즈쉬어느]",
           "phonetic": "[프어즈쉬어느]",
-          "example_en": "the position of the building.",
-          "example_ko": "건물의 위치.",
-          "exampleTarget": "the position of the building.",
-          "exampleMeaning": "건물의 위치."
+          "example_en": "He applied for a position at the bank.",
+          "example_ko": "그는 은행의 한 자리에 지원했다.",
+          "exampleTarget": "He applied for a position at the bank.",
+          "exampleMeaning": "그는 은행의 한 자리에 지원했다."
         },
         {
           "id": "en_10907",
@@ -65928,7 +65928,7 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "해군",
+          "meaning": "중위",
           "pronunciation": "[르우트느어느트육군르에프트느해군르어트느발음에주의]",
           "pron": "[르우트느어느트육군르에프트느해군르어트느발음에주의]",
           "phonetic": "[르우트느어느트육군르에프트느해군르어트느발음에주의]",
@@ -65945,14 +65945,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "돈으로",
+          "meaning": "깨닫다 / 실현하다",
           "pronunciation": "[르어르이즈]",
           "pron": "[르어르이즈]",
           "phonetic": "[르어르이즈]",
-          "example_en": "realize ones errors.",
-          "example_ko": "자기의 실패를 깨닫다.",
-          "exampleTarget": "realize ones errors.",
-          "exampleMeaning": "자기의 실패를 깨닫다."
+          "example_en": "I didn't realize how late it was.",
+          "example_ko": "나는 얼마나 늦었는지 깨닫지 못했다.",
+          "exampleTarget": "I didn't realize how late it was.",
+          "exampleMeaning": "나는 얼마나 늦었는지 깨닫지 못했다."
         },
         {
           "id": "en_10909",
@@ -65962,7 +65962,7 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "중위",
+          "meaning": "중위 (lieutenant의 약자)",
           "pronunciation": "[lt]",
           "pron": "[lt]",
           "phonetic": "[lt]",
@@ -65979,7 +65979,7 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n1",
-          "meaning": "별로",
+          "meaning": "특히",
           "pronunciation": "[이스프쉬어르이]",
           "pron": "[이스프쉬어르이]",
           "phonetic": "[이스프쉬어르이]",
@@ -65996,14 +65996,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "걷기",
+          "meaning": "걷기 / 걷는",
           "pronunciation": "[우오크이으]",
           "pron": "[우오크이으]",
           "phonetic": "[우오크이으]",
-          "example_en": "walking shoes.",
-          "example_ko": "산책용 신발.",
-          "exampleTarget": "walking shoes.",
-          "exampleMeaning": "산책용 신발."
+          "example_en": "We were walking along the beach.",
+          "example_ko": "우리는 해변을 따라 걷고 있었다.",
+          "exampleTarget": "We were walking along the beach.",
+          "exampleMeaning": "우리는 해변을 따라 걷고 있었다."
         },
         {
           "id": "en_10912",
@@ -66013,14 +66013,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "기호마음대로",
+          "meaning": "기쁨 / 즐거움",
           "pronunciation": "[프르지어르]",
           "pron": "[프르지어르]",
           "phonetic": "[프르지어르]",
-          "example_en": "show pleasure.",
-          "example_ko": "기쁜 표정을 짓다.",
-          "exampleTarget": "show pleasure.",
-          "exampleMeaning": "기쁜 표정을 짓다."
+          "example_en": "It was a pleasure to meet you.",
+          "example_ko": "만나서 반가웠습니다.",
+          "exampleTarget": "It was a pleasure to meet you.",
+          "exampleMeaning": "만나서 반가웠습니다."
         },
         {
           "id": "en_10913",
@@ -66030,7 +66030,7 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "살벌하다",
+          "meaning": "피 묻은 / 유혈의",
           "pronunciation": "[브르어드이]",
           "pron": "[브르어드이]",
           "phonetic": "[브르어드이]",
@@ -66051,10 +66051,10 @@
           "pronunciation": "[프르에느츠]",
           "pron": "[프르에느츠]",
           "phonetic": "[프르에느츠]",
-          "example_en": "translated from the F-.",
-          "example_ko": "프랑스어에서 번역된.",
-          "exampleTarget": "translated from the F-.",
-          "exampleMeaning": "프랑스어에서 번역된."
+          "example_en": "She is learning French at school.",
+          "example_ko": "그녀는 학교에서 프랑스어를 배우고 있다.",
+          "exampleTarget": "She is learning French at school.",
+          "exampleMeaning": "그녀는 학교에서 프랑스어를 배우고 있다."
         },
         {
           "id": "en_10915",
@@ -66081,14 +66081,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "무리",
+          "meaning": "불가능한",
           "pronunciation": "[이므프아스어브르]",
           "pron": "[이므프아스어브르]",
           "phonetic": "[이므프아스어브르]",
-          "example_en": "impossible demands.",
-          "example_ko": "무리한 요구.",
-          "exampleTarget": "impossible demands.",
-          "exampleMeaning": "무리한 요구."
+          "example_en": "It is impossible to finish this today.",
+          "example_ko": "이 일을 오늘 끝내는 것은 불가능하다.",
+          "exampleTarget": "It is impossible to finish this today.",
+          "exampleMeaning": "이 일을 오늘 끝내는 것은 불가능하다."
         },
         {
           "id": "en_10917",
@@ -66098,14 +66098,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "분명히",
+          "meaning": "분명히 / 뻔히",
           "pronunciation": "[아브브이어스르이]",
           "pron": "[아브브이어스르이]",
           "phonetic": "[아브브이어스르이]",
-          "example_en": "Obviously not.",
-          "example_ko": "물론 그렇지 않다.",
-          "exampleTarget": "Obviously not.",
-          "exampleMeaning": "물론 그렇지 않다."
+          "example_en": "Obviously, he didn't read my message.",
+          "example_ko": "그가 내 메시지를 읽지 않은 것이 분명하다.",
+          "exampleTarget": "Obviously, he didn't read my message.",
+          "exampleMeaning": "그가 내 메시지를 읽지 않은 것이 분명하다."
         },
         {
           "id": "en_10918",
@@ -66136,10 +66136,10 @@
           "pronunciation": "[트츠어르]",
           "pron": "[트츠어르]",
           "phonetic": "[트츠어르]",
-          "example_en": "teacher training.",
-          "example_ko": "교원 양성.",
-          "exampleTarget": "teacher training.",
-          "exampleMeaning": "교원 양성."
+          "example_en": "Our teacher gave us a lot of homework.",
+          "example_ko": "우리 선생님은 숙제를 많이 내주셨다.",
+          "exampleTarget": "Our teacher gave us a lot of homework.",
+          "exampleMeaning": "우리 선생님은 숙제를 많이 내주셨다."
         },
         {
           "id": "en_10920",
@@ -66149,14 +66149,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n2",
-          "meaning": "위함",
+          "meaning": "위함 / 이익",
           "pronunciation": "[스에이크]",
           "pron": "[스에이크]",
           "phonetic": "[스에이크]",
-          "example_en": "art for arts sake.",
-          "example_ko": "예술을 위한 예술 예술 지상주의.",
-          "exampleTarget": "art for arts sake.",
-          "exampleMeaning": "예술을 위한 예술 예술 지상주의."
+          "example_en": "Please stop arguing for the children's sake.",
+          "example_ko": "아이들을 위해서라도 그만 싸워 주세요.",
+          "exampleTarget": "Please stop arguing for the children's sake.",
+          "exampleMeaning": "아이들을 위해서라도 그만 싸워 주세요."
         },
         {
           "id": "en_10921",
@@ -66166,14 +66166,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n5",
-          "meaning": "「라」",
+          "meaning": "엘에이 (로스앤젤레스 약자)",
           "pronunciation": "[르아]",
           "pron": "[르아]",
           "phonetic": "[르아]",
           "example_en": "We plan to visit downtown LA this weekend.",
-          "example_ko": "우리는 이번 주말에 엘에이 시내를 방문할 계획이다.",
+          "example_ko": "우리는 이번 주말에 LA 시내를 방문할 계획이다.",
           "exampleTarget": "We plan to visit downtown LA this weekend.",
-          "exampleMeaning": "우리는 이번 주말에 엘에이 시내를 방문할 계획이다."
+          "exampleMeaning": "우리는 이번 주말에 LA 시내를 방문할 계획이다."
         },
         {
           "id": "en_10922",
@@ -66187,10 +66187,10 @@
           "pronunciation": "[드르이브이으]",
           "pron": "[드르이브이으]",
           "phonetic": "[드르이브이으]",
-          "example_en": "a driving foreman.",
-          "example_ko": "혹사시키는 십장.",
-          "exampleTarget": "a driving foreman.",
-          "exampleMeaning": "혹사시키는 십장."
+          "example_en": "My father is driving us to the airport.",
+          "example_ko": "아버지가 우리를 공항까지 데려다주고 있다.",
+          "exampleTarget": "My father is driving us to the airport.",
+          "exampleMeaning": "아버지가 우리를 공항까지 데려다주고 있다."
         },
         {
           "id": "en_10923",
@@ -66204,10 +66204,10 @@
           "pronunciation": "[크어느르애츠우르이쉬어느]",
           "pron": "[크어느르애츠우르이쉬어느]",
           "phonetic": "[크어느르애츠우르이쉬어느]",
-          "example_en": "a matter worthy of congratulation.",
-          "example_ko": "경사.",
-          "exampleTarget": "a matter worthy of congratulation.",
-          "exampleMeaning": "경사."
+          "example_en": "Congratulations on your new job!",
+          "example_ko": "새 직장을 얻은 것을 축하해!",
+          "exampleTarget": "Congratulations on your new job!",
+          "exampleMeaning": "새 직장을 얻은 것을 축하해!"
         },
         {
           "id": "en_10924",
@@ -66234,14 +66234,14 @@
           "level": "B2",
           "unitId": "unit_109",
           "nodeId": "en_u109_n5",
-          "meaning": "판별",
+          "meaning": "결정",
           "pronunciation": "[드이스지어느]",
           "pron": "[드이스지어느]",
           "phonetic": "[드이스지어느]",
-          "example_en": "a decision by consensus.",
-          "example_ko": "합의에 의한 결정.",
-          "exampleTarget": "a decision by consensus.",
-          "exampleMeaning": "합의에 의한 결정."
+          "example_en": "We finally made a decision.",
+          "example_ko": "우리는 마침내 결정을 내렸다.",
+          "exampleTarget": "We finally made a decision.",
+          "exampleMeaning": "우리는 마침내 결정을 내렸다."
         },
         {
           "id": "en_10926",
@@ -66272,10 +66272,10 @@
           "pronunciation": "[르애프트어르]",
           "pron": "[르애프트어르]",
           "phonetic": "[르애프트어르]",
-          "example_en": "inward laughter.",
-          "example_ko": "속으로 웃기.",
-          "exampleTarget": "inward laughter.",
-          "exampleMeaning": "속으로 웃기."
+          "example_en": "Her joke filled the room with laughter.",
+          "example_ko": "그녀의 농담에 방 안이 웃음으로 가득 찼다.",
+          "exampleTarget": "Her joke filled the room with laughter.",
+          "exampleMeaning": "그녀의 농담에 방 안이 웃음으로 가득 찼다."
         },
         {
           "id": "en_10928",
@@ -66289,10 +66289,10 @@
           "pronunciation": "[브이느이으]",
           "pron": "[브이느이으]",
           "phonetic": "[브이느이으]",
-          "example_en": "from beginning to end.",
-          "example_ko": "처음부터 끝까지.",
-          "exampleTarget": "from beginning to end.",
-          "exampleMeaning": "처음부터 끝까지."
+          "example_en": "The beginning of the movie was boring.",
+          "example_ko": "영화의 시작 부분은 지루했다.",
+          "exampleTarget": "The beginning of the movie was boring.",
+          "exampleMeaning": "영화의 시작 부분은 지루했다."
         },
         {
           "id": "en_10929",
@@ -66306,10 +66306,10 @@
           "pronunciation": "[드이이으]",
           "pron": "[드이이으]",
           "phonetic": "[드이이으]",
-          "example_en": "a dying dog.",
-          "example_ko": "죽어가는 개.",
-          "exampleTarget": "a dying dog.",
-          "exampleMeaning": "죽어가는 개."
+          "example_en": "The old tree is dying.",
+          "example_ko": "그 오래된 나무는 죽어가고 있다.",
+          "exampleTarget": "The old tree is dying.",
+          "exampleMeaning": "그 오래된 나무는 죽어가고 있다."
         },
         {
           "id": "en_10930",
@@ -66439,10 +66439,10 @@
           "pronunciation": "[드프어르어느스]",
           "pron": "[드프어르어느스]",
           "phonetic": "[드프어르어느스]",
-          "example_en": "wide differences of opinion.",
-          "example_ko": "의견의 큰 차이.",
-          "exampleTarget": "wide differences of opinion.",
-          "exampleMeaning": "의견의 큰 차이."
+          "example_en": "What is the difference between these two?",
+          "example_ko": "이 둘의 차이가 뭐니?",
+          "exampleTarget": "What is the difference between these two?",
+          "exampleMeaning": "이 둘의 차이가 뭐니?"
         },
         {
           "id": "en_11002",
@@ -66456,10 +66456,10 @@
           "pronunciation": "[므므므]",
           "pron": "[므므므]",
           "phonetic": "[므므므]",
-          "example_en": "Mmm the warm soup smells so delicious today.",
-          "example_ko": "으음 따뜻한 수프 냄새가 오늘 아주 좋다.",
-          "exampleTarget": "Mmm the warm soup smells so delicious today.",
-          "exampleMeaning": "으음 따뜻한 수프 냄새가 오늘 아주 좋다."
+          "example_en": "Mmm, the warm soup smells so delicious today.",
+          "example_ko": "으음, 따뜻한 수프 냄새가 오늘 아주 좋다.",
+          "exampleTarget": "Mmm, the warm soup smells so delicious today.",
+          "exampleMeaning": "으음, 따뜻한 수프 냄새가 오늘 아주 좋다."
         },
         {
           "id": "en_11003",
@@ -66469,14 +66469,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n1",
-          "meaning": "고창",
+          "meaning": "노래 부르기",
           "pronunciation": "[스으이으]",
           "pron": "[스으이으]",
           "phonetic": "[스으이으]",
-          "example_en": "singing lessons.",
-          "example_ko": "성악 레슨.",
-          "exampleTarget": "singing lessons.",
-          "exampleMeaning": "성악 레슨."
+          "example_en": "She is singing my favorite song.",
+          "example_ko": "그녀는 내가 가장 좋아하는 노래를 부르고 있다.",
+          "exampleTarget": "She is singing my favorite song.",
+          "exampleMeaning": "그녀는 내가 가장 좋아하는 노래를 부르고 있다."
         },
         {
           "id": "en_11004",
@@ -66490,10 +66490,10 @@
           "pronunciation": "[트이으]",
           "pron": "[트이으]",
           "phonetic": "[트이으]",
-          "example_en": "good eating.",
-          "example_ko": "맛있는 음식.",
-          "exampleTarget": "good eating.",
-          "exampleMeaning": "맛있는 음식."
+          "example_en": "He is eating breakfast in the kitchen.",
+          "example_ko": "그는 부엌에서 아침을 먹고 있다.",
+          "exampleTarget": "He is eating breakfast in the kitchen.",
+          "exampleMeaning": "그는 부엌에서 아침을 먹고 있다."
         },
         {
           "id": "en_11005",
@@ -66503,14 +66503,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n1",
-          "meaning": "여사",
+          "meaning": "여사 / 부인 (기혼 여성 호칭)",
           "pronunciation": "[므스이즈]",
           "pron": "[므스이즈]",
           "phonetic": "[므스이즈]",
-          "example_en": "Mrs. Jones.",
-          "example_ko": "존스 부인.",
-          "exampleTarget": "Mrs. Jones.",
-          "exampleMeaning": "존스 부인."
+          "example_en": "Mrs. Jones is our new neighbor.",
+          "example_ko": "존스 부인은 우리의 새 이웃이다.",
+          "exampleTarget": "Mrs. Jones is our new neighbor.",
+          "exampleMeaning": "존스 부인은 우리의 새 이웃이다."
         },
         {
           "id": "en_11006",
@@ -66537,7 +66537,7 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n1",
-          "meaning": "퍼팅",
+          "meaning": "넣는 / 놓는 (put의 현재분사)",
           "pronunciation": "[프어트이으]",
           "pron": "[프어트이으]",
           "phonetic": "[프어트이으]",
@@ -66575,10 +66575,10 @@
           "pronunciation": "[르어느트]",
           "pron": "[르어느트]",
           "phonetic": "[르어느트]",
-          "example_en": "The car grunted up the hill.",
-          "example_ko": "자동차가 붕붕거리며 언덕을 올라갔다.",
-          "exampleTarget": "The car grunted up the hill.",
-          "exampleMeaning": "자동차가 붕붕거리며 언덕을 올라갔다."
+          "example_en": "The old man grunts as he stands up.",
+          "example_ko": "노인은 일어설 때 꿀꿀 소리를 낸다.",
+          "exampleTarget": "The old man grunts as he stands up.",
+          "exampleMeaning": "노인은 일어설 때 꿀꿀 소리를 낸다."
         },
         {
           "id": "en_11010",
@@ -66588,14 +66588,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n1",
-          "meaning": "단당",
+          "meaning": "대령",
           "pronunciation": "[크어르느르발음에주의]",
           "pron": "[크어르느르발음에주의]",
           "phonetic": "[크어르느르발음에주의]",
-          "example_en": "Colonel Sanders.",
-          "example_ko": "샌더스 대령 .",
-          "exampleTarget": "Colonel Sanders.",
-          "exampleMeaning": "샌더스 대령 ."
+          "example_en": "The colonel gave orders to his soldiers.",
+          "example_ko": "대령은 병사들에게 명령을 내렸다.",
+          "exampleTarget": "The colonel gave orders to his soldiers.",
+          "exampleMeaning": "대령은 병사들에게 명령을 내렸다."
         },
         {
           "id": "en_11011",
@@ -66622,14 +66622,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n2",
-          "meaning": "냉큼",
+          "meaning": "즉시",
           "pronunciation": "[이므드이어트르이]",
           "pron": "[이므드이어트르이]",
           "phonetic": "[이므드이어트르이]",
-          "example_en": "immediately after his death.",
-          "example_ko": "그가 죽은 뒤 곧.",
-          "exampleTarget": "immediately after his death.",
-          "exampleMeaning": "그가 죽은 뒤 곧."
+          "example_en": "Please call me immediately after the meeting.",
+          "example_ko": "회의가 끝나면 즉시 나에게 전화해 주세요.",
+          "exampleTarget": "Please call me immediately after the meeting.",
+          "exampleMeaning": "회의가 끝나면 즉시 나에게 전화해 주세요."
         },
         {
           "id": "en_11013",
@@ -66639,14 +66639,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n2",
-          "meaning": "전자계산기",
+          "meaning": "컴퓨터",
           "pronunciation": "[크어므프이트어르]",
           "pron": "[크어므프이트어르]",
           "phonetic": "[크어므프이트어르]",
-          "example_en": "a computer programer.",
-          "example_ko": "컴퓨터 프로그래머.",
-          "exampleTarget": "a computer programer.",
-          "exampleMeaning": "컴퓨터 프로그래머."
+          "example_en": "My computer is very old and slow.",
+          "example_ko": "내 컴퓨터는 아주 낡고 느리다.",
+          "exampleTarget": "My computer is very old and slow.",
+          "exampleMeaning": "내 컴퓨터는 아주 낡고 느리다."
         },
         {
           "id": "en_11014",
@@ -66656,14 +66656,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n2",
-          "meaning": "제기랄",
+          "meaning": "그리스도",
           "pronunciation": "[크르아이스트발음에주의]",
           "pron": "[크르아이스트발음에주의]",
           "phonetic": "[크르아이스트발음에주의]",
-          "example_en": "by Christ.",
-          "example_ko": "맹세코 틀림없이.",
-          "exampleTarget": "by Christ.",
-          "exampleMeaning": "맹세코 틀림없이."
+          "example_en": "Christians celebrate the birth of Christ at Christmas.",
+          "example_ko": "기독교인들은 크리스마스에 그리스도의 탄생을 기념한다.",
+          "exampleTarget": "Christians celebrate the birth of Christ at Christmas.",
+          "exampleMeaning": "기독교인들은 크리스마스에 그리스도의 탄생을 기념한다."
         },
         {
           "id": "en_11015",
@@ -66690,14 +66690,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n2",
-          "meaning": "더럽히다",
+          "meaning": "더러운",
           "pronunciation": "[드어르트이]",
           "pron": "[드어르트이]",
           "phonetic": "[드어르트이]",
-          "example_en": "a dirty coat.",
-          "example_ko": "때묻은 웃옷.",
-          "exampleTarget": "a dirty coat.",
-          "exampleMeaning": "때묻은 웃옷."
+          "example_en": "His shoes were dirty after the walk.",
+          "example_ko": "그는 산책 후에 신발이 더러워졌다.",
+          "exampleTarget": "His shoes were dirty after the walk.",
+          "exampleMeaning": "그는 산책 후에 신발이 더러워졌다."
         },
         {
           "id": "en_11017",
@@ -66707,14 +66707,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n2",
-          "meaning": "머무르다",
+          "meaning": "머무르는 (stay의 현재분사)",
           "pronunciation": "[스트에이]",
           "pron": "[스트에이]",
           "phonetic": "[스트에이]",
-          "example_en": "stay out.",
-          "example_ko": "외출해 있다.",
-          "exampleTarget": "stay out.",
-          "exampleMeaning": "외출해 있다."
+          "example_en": "We are staying at a small hotel.",
+          "example_ko": "우리는 작은 호텔에 머물고 있다.",
+          "exampleTarget": "We are staying at a small hotel.",
+          "exampleMeaning": "우리는 작은 호텔에 머물고 있다."
         },
         {
           "id": "en_11018",
@@ -66728,10 +66728,10 @@
           "pronunciation": "[흐우르드이으]",
           "pron": "[흐우르드이으]",
           "phonetic": "[흐우르드이으]",
-          "example_en": "large holdings.",
-          "example_ko": "큰 소유지.",
-          "exampleTarget": "large holdings.",
-          "exampleMeaning": "큰 소유지."
+          "example_en": "She is holding a cup of coffee.",
+          "example_ko": "그녀는 커피 한 잔을 들고 있다.",
+          "exampleTarget": "She is holding a cup of coffee.",
+          "exampleMeaning": "그녀는 커피 한 잔을 들고 있다."
         },
         {
           "id": "en_11019",
@@ -66775,14 +66775,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n5",
-          "meaning": "저",
+          "meaning": "어 / 음 (망설일 때)",
           "pronunciation": "[어르]",
           "pron": "[어르]",
           "phonetic": "[어르]",
-          "example_en": "Er let me think about your question first.",
-          "example_ko": "어 당신의 질문에 대해 먼저 생각해 볼게요.",
-          "exampleTarget": "Er let me think about your question first.",
-          "exampleMeaning": "어 당신의 질문에 대해 먼저 생각해 볼게요."
+          "example_en": "Er, let me think about your question first.",
+          "example_ko": "어, 질문에 대해 먼저 생각해 볼게요.",
+          "exampleTarget": "Er, let me think about your question first.",
+          "exampleMeaning": "어, 질문에 대해 먼저 생각해 볼게요."
         },
         {
           "id": "en_11022",
@@ -66796,10 +66796,10 @@
           "pronunciation": "[이오]",
           "pron": "[이오]",
           "phonetic": "[이오]",
-          "example_en": "Yo let us grab some food right now.",
-          "example_ko": "야 우리 지금 바로 밥 먹으러 가자.",
-          "exampleTarget": "Yo let us grab some food right now.",
-          "exampleMeaning": "야 우리 지금 바로 밥 먹으러 가자."
+          "example_en": "Yo, let's grab some food right now.",
+          "example_ko": "야, 지금 바로 밥 먹으러 가자.",
+          "exampleTarget": "Yo, let's grab some food right now.",
+          "exampleMeaning": "야, 지금 바로 밥 먹으러 가자."
         },
         {
           "id": "en_11023",
@@ -66826,14 +66826,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n5",
-          "meaning": "가장",
+          "meaning": "최악의",
           "pronunciation": "[우어르스트]",
           "pron": "[우어르스트]",
           "phonetic": "[우어르스트]",
-          "example_en": "the worst day.",
-          "example_ko": "최악의 날.",
-          "exampleTarget": "the worst day.",
-          "exampleMeaning": "최악의 날."
+          "example_en": "It was the worst day of my life.",
+          "example_ko": "그것은 내 인생 최악의 날이었다.",
+          "exampleTarget": "It was the worst day of my life.",
+          "exampleMeaning": "그것은 내 인생 최악의 날이었다."
         },
         {
           "id": "en_11025",
@@ -66847,10 +66847,10 @@
           "pronunciation": "[아]",
           "pron": "[아]",
           "phonetic": "[아]",
-          "example_en": "Aah now I finally understand the whole story.",
-          "example_ko": "아 이제서야 이야기의 전말을 완전히 이해했다.",
-          "exampleTarget": "Aah now I finally understand the whole story.",
-          "exampleMeaning": "아 이제서야 이야기의 전말을 완전히 이해했다."
+          "example_en": "Aah, now I finally understand the whole story.",
+          "example_ko": "아, 이제야 이야기의 전말을 완전히 이해했다.",
+          "exampleTarget": "Aah, now I finally understand the whole story.",
+          "exampleMeaning": "아, 이제야 이야기의 전말을 완전히 이해했다."
         },
         {
           "id": "en_11026",
@@ -66877,14 +66877,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n5",
-          "meaning": "청음",
+          "meaning": "듣기 / 경청",
           "pronunciation": "[르스느이으]",
           "pron": "[르스느이으]",
           "phonetic": "[르스느이으]",
-          "example_en": "Good students spend time listening to teacher advice.",
-          "example_ko": "좋은 학생들은 선생님의 조언을 경청하며 시간을 보낸다.",
-          "exampleTarget": "Good students spend time listening to teacher advice.",
-          "exampleMeaning": "좋은 학생들은 선생님의 조언을 경청하며 시간을 보낸다."
+          "example_en": "She is listening to music in her room.",
+          "example_ko": "그녀는 방에서 음악을 듣고 있다.",
+          "exampleTarget": "She is listening to music in her room.",
+          "exampleMeaning": "그녀는 방에서 음악을 듣고 있다."
         },
         {
           "id": "en_11028",
@@ -66894,14 +66894,14 @@
           "level": "B2",
           "unitId": "unit_110",
           "nodeId": "en_u110_n5",
-          "meaning": "곳곳",
+          "meaning": "어디에나 / 사방",
           "pronunciation": "[everywhere]",
           "pron": "[everywhere]",
           "phonetic": "[everywhere]",
-          "example_en": "Ive looked everywhere for my keys.",
-          "example_ko": "열쇠를 샅샅이 찾아보았다.",
-          "exampleTarget": "Ive looked everywhere for my keys.",
-          "exampleMeaning": "열쇠를 샅샅이 찾아보았다."
+          "example_en": "I've looked everywhere for my keys.",
+          "example_ko": "나는 열쇠를 찾아 사방을 다 뒤졌다.",
+          "exampleTarget": "I've looked everywhere for my keys.",
+          "exampleMeaning": "나는 열쇠를 찾아 사방을 다 뒤졌다."
         },
         {
           "id": "en_11029",
@@ -66915,10 +66915,10 @@
           "pronunciation": "[아우]",
           "pron": "[아우]",
           "phonetic": "[아우]",
-          "example_en": "Ow that hot coffee really burned my tongue.",
-          "example_ko": "아 뜨거운 커피 때문에 혀를 정말 데었다.",
-          "exampleTarget": "Ow that hot coffee really burned my tongue.",
-          "exampleMeaning": "아 뜨거운 커피 때문에 혀를 정말 데었다."
+          "example_en": "Ow, that hot coffee really burned my tongue.",
+          "example_ko": "아, 뜨거운 커피 때문에 혀를 정말 데었다.",
+          "exampleTarget": "Ow, that hot coffee really burned my tongue.",
+          "exampleMeaning": "아, 뜨거운 커피 때문에 혀를 정말 데었다."
         },
         {
           "id": "en_11030",
@@ -66932,10 +66932,10 @@
           "pronunciation": "[이에프]",
           "pron": "[이에프]",
           "phonetic": "[이에프]",
-          "example_en": "Yep we finished the entire presentation on schedule.",
-          "example_ko": "응 우리는 일정에 맞춰 전체 발표 자료를 완성했어.",
-          "exampleTarget": "Yep we finished the entire presentation on schedule.",
-          "exampleMeaning": "응 우리는 일정에 맞춰 전체 발표 자료를 완성했어."
+          "example_en": "Yep, we finished the entire presentation on schedule.",
+          "example_ko": "응, 우리는 일정에 맞춰 발표 자료를 다 완성했어.",
+          "exampleTarget": "Yep, we finished the entire presentation on schedule.",
+          "exampleMeaning": "응, 우리는 일정에 맞춰 발표 자료를 다 완성했어."
         }
       ],
       "nodes": [
@@ -67048,10 +67048,10 @@
           "pronunciation": "[쉬]",
           "pron": "[쉬]",
           "phonetic": "[쉬]",
-          "example_en": "Shh the baby is sleeping in that room.",
-          "example_ko": "쉿 그 방에서 아기가 자고 있어.",
-          "exampleTarget": "Shh the baby is sleeping in that room.",
-          "exampleMeaning": "쉿 그 방에서 아기가 자고 있어."
+          "example_en": "Shh, the baby is sleeping in that room.",
+          "example_ko": "쉿, 그 방에서 아기가 자고 있어.",
+          "exampleTarget": "Shh, the baby is sleeping in that room.",
+          "exampleMeaning": "쉿, 그 방에서 아기가 자고 있어."
         },
         {
           "id": "en_11102",
@@ -67061,14 +67061,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n1",
-          "meaning": "간결한",
+          "meaning": "긴장한 / 초조한",
           "pronunciation": "[느어르브어스]",
           "pron": "[느어르브어스]",
           "phonetic": "[느어르브어스]",
-          "example_en": "a nervous period of waiting before the performance.",
-          "example_ko": "연주 전의 초조한 대기 시간.",
-          "exampleTarget": "a nervous period of waiting before the performance.",
-          "exampleMeaning": "연주 전의 초조한 대기 시간."
+          "example_en": "I always feel nervous before a test.",
+          "example_ko": "나는 시험 전에 늘 긴장한다.",
+          "exampleTarget": "I always feel nervous before a test.",
+          "exampleMeaning": "나는 시험 전에 늘 긴장한다."
         },
         {
           "id": "en_11103",
@@ -67078,7 +67078,7 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n1",
-          "meaning": "｛라틴어｝",
+          "meaning": "~의 (프랑스어·스페인어 전치사)",
           "pronunciation": "[드이]",
           "pron": "[드이]",
           "phonetic": "[드이]",
@@ -67099,10 +67099,10 @@
           "pronunciation": "[드어므스르브즈]",
           "pron": "[드어므스르브즈]",
           "phonetic": "[드어므스르브즈]",
-          "example_en": "Themselves without parents they sympathized heartily with the orphan.",
-          "example_ko": "그들도 부모가 없었으므로 그 고아에게 진심으로 동정했다.",
-          "exampleTarget": "Themselves without parents they sympathized heartily with the orphan.",
-          "exampleMeaning": "그들도 부모가 없었으므로 그 고아에게 진심으로 동정했다."
+          "example_en": "The children cleaned the classroom themselves.",
+          "example_ko": "아이들이 교실을 직접 청소했다.",
+          "exampleTarget": "The children cleaned the classroom themselves.",
+          "exampleMeaning": "아이들이 교실을 직접 청소했다."
         },
         {
           "id": "en_11105",
@@ -67116,10 +67116,10 @@
           "pronunciation": "[드르으크이으]",
           "pron": "[드르으크이으]",
           "phonetic": "[드르으크이으]",
-          "example_en": "a drinking bout.",
-          "example_ko": "주연.",
-          "exampleTarget": "a drinking bout.",
-          "exampleMeaning": "주연."
+          "example_en": "He is drinking a glass of water.",
+          "example_ko": "그는 물 한 잔을 마시고 있다.",
+          "exampleTarget": "He is drinking a glass of water.",
+          "exampleMeaning": "그는 물 한 잔을 마시고 있다."
         },
         {
           "id": "en_11106",
@@ -67129,14 +67129,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n1",
-          "meaning": "않았다",
+          "meaning": "~하지 않았다 (hadn't의 축약)",
           "pronunciation": "[헤든트]",
           "pron": "[헤든트]",
           "phonetic": "[헤든트]",
-          "example_en": "They had not heard the news.",
-          "example_ko": "그들은 그 소식을 듣지 못했었습니다.",
-          "exampleTarget": "They had not heard the news.",
-          "exampleMeaning": "그들은 그 소식을 듣지 못했었습니다."
+          "example_en": "They hadn't heard the news.",
+          "example_ko": "그들은 그 소식을 듣지 못했었다.",
+          "exampleTarget": "They hadn't heard the news.",
+          "exampleMeaning": "그들은 그 소식을 듣지 못했었다."
         },
         {
           "id": "en_11107",
@@ -67163,14 +67163,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n1",
-          "meaning": "그이상의",
+          "meaning": "더 멀리 / 추가의",
           "pronunciation": "[프어르드어르]",
           "pron": "[프어르드어르]",
           "phonetic": "[프어르드어르]",
-          "example_en": "go further away.",
-          "example_ko": "더 멀리 가다.",
-          "exampleTarget": "go further away.",
-          "exampleMeaning": "더 멀리 가다."
+          "example_en": "We need further information before we decide.",
+          "example_ko": "결정하기 전에 추가 정보가 필요하다.",
+          "exampleTarget": "We need further information before we decide.",
+          "exampleMeaning": "결정하기 전에 추가 정보가 필요하다."
         },
         {
           "id": "en_11109",
@@ -67180,14 +67180,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n1",
-          "meaning": "동작",
+          "meaning": "행동 / 행위",
           "pronunciation": "[애크쉬어느]",
           "pron": "[애크쉬어느]",
           "phonetic": "[애크쉬어느]",
-          "example_en": "out of action.",
-          "example_ko": "활동하지 않는 활동 불능의.",
-          "exampleTarget": "out of action.",
-          "exampleMeaning": "활동하지 않는 활동 불능의."
+          "example_en": "The film is full of action.",
+          "example_ko": "그 영화는 액션 장면이 가득하다.",
+          "exampleTarget": "The film is full of action.",
+          "exampleMeaning": "그 영화는 액션 장면이 가득하다."
         },
         {
           "id": "en_11110",
@@ -67214,14 +67214,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n2",
-          "meaning": "두려운",
+          "meaning": "멋진 / 굉장한",
           "pronunciation": "[오스어므]",
           "pron": "[오스어므]",
           "phonetic": "[오스어므]",
-          "example_en": "an awesome sight.",
-          "example_ko": "무시무시한 광경.",
-          "exampleTarget": "an awesome sight.",
-          "exampleMeaning": "무시무시한 광경."
+          "example_en": "That concert was absolutely awesome.",
+          "example_ko": "그 콘서트는 정말 굉장했다.",
+          "exampleTarget": "That concert was absolutely awesome.",
+          "exampleMeaning": "그 콘서트는 정말 굉장했다."
         },
         {
           "id": "en_11112",
@@ -67231,14 +67231,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n2",
-          "meaning": "감독",
+          "meaning": "감독 / 이사",
           "pronunciation": "[드이르크트어르]",
           "pron": "[드이르크트어르]",
           "phonetic": "[드이르크트어르]",
-          "example_en": "a managing director.",
-          "example_ko": "상무 이사.",
-          "exampleTarget": "a managing director.",
-          "exampleMeaning": "상무 이사."
+          "example_en": "The director is filming a new movie.",
+          "example_ko": "그 감독은 새 영화를 촬영하고 있다.",
+          "exampleTarget": "The director is filming a new movie.",
+          "exampleMeaning": "그 감독은 새 영화를 촬영하고 있다."
         },
         {
           "id": "en_11113",
@@ -67286,10 +67286,10 @@
           "pronunciation": "[london]",
           "pron": "[london]",
           "phonetic": "[london]",
-          "example_en": "Its London to a brick theres a hidden agenda somewhere.",
-          "example_ko": "어딘가 숨겨진 안건이 있음이 아주 확실하다.",
-          "exampleTarget": "Its London to a brick theres a hidden agenda somewhere.",
-          "exampleMeaning": "어딘가 숨겨진 안건이 있음이 아주 확실하다."
+          "example_en": "She moved to London last year.",
+          "example_ko": "그녀는 작년에 런던으로 이사했다.",
+          "exampleTarget": "She moved to London last year.",
+          "exampleMeaning": "그녀는 작년에 런던으로 이사했다."
         },
         {
           "id": "en_11116",
@@ -67303,10 +67303,10 @@
           "pronunciation": "[프르이으]",
           "pron": "[프르이으]",
           "phonetic": "[프르이으]",
-          "example_en": "a feeling of coldness.",
-          "example_ko": "추운 느낌.",
-          "exampleTarget": "a feeling of coldness.",
-          "exampleMeaning": "추운 느낌."
+          "example_en": "He never talks about his feelings.",
+          "example_ko": "그는 자신의 감정에 대해 절대 말하지 않는다.",
+          "exampleTarget": "He never talks about his feelings.",
+          "exampleMeaning": "그는 자신의 감정에 대해 절대 말하지 않는다."
         },
         {
           "id": "en_11117",
@@ -67320,10 +67320,10 @@
           "pronunciation": "[아르스르브즈]",
           "pron": "[아르스르브즈]",
           "phonetic": "[아르스르브즈]",
-          "example_en": "We seated ourselves.",
-          "example_ko": "우리는 자리에 앉았다.",
-          "exampleTarget": "We seated ourselves.",
-          "exampleMeaning": "우리는 자리에 앉았다."
+          "example_en": "We painted the house ourselves.",
+          "example_ko": "우리는 집을 직접 칠했다.",
+          "exampleTarget": "We painted the house ourselves.",
+          "exampleMeaning": "우리는 집을 직접 칠했다."
         },
         {
           "id": "en_11118",
@@ -67354,10 +67354,10 @@
           "pronunciation": "[드아르어르]",
           "pron": "[드아르어르]",
           "phonetic": "[드아르어르]",
-          "example_en": "a five-dollar bill5.",
-          "example_ko": "달러 지폐.",
-          "exampleTarget": "a five-dollar bill5.",
-          "exampleMeaning": "달러 지폐."
+          "example_en": "The book costs twenty dollars.",
+          "example_ko": "그 책은 20달러다.",
+          "exampleTarget": "The book costs twenty dollars.",
+          "exampleMeaning": "그 책은 20달러다."
         },
         {
           "id": "en_11120",
@@ -67367,14 +67367,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n2",
-          "meaning": "화류계",
+          "meaning": "동성애의 / 밝고 쾌활한",
           "pronunciation": "[에이]",
           "pron": "[에이]",
           "phonetic": "[에이]",
-          "example_en": "gay rights.",
-          "example_ko": "동성애자의 권리.",
-          "exampleTarget": "gay rights.",
-          "exampleMeaning": "동성애자의 권리."
+          "example_en": "He is a gay rights activist.",
+          "example_ko": "그는 동성애자 인권 운동가다.",
+          "exampleTarget": "He is a gay rights activist.",
+          "exampleMeaning": "그는 동성애자 인권 운동가다."
         },
         {
           "id": "en_11121",
@@ -67388,10 +67388,10 @@
           "pronunciation": "[드이프아르트므어느트]",
           "pron": "[드이프아르트므어느트]",
           "phonetic": "[드이프아르트므어느트]",
-          "example_en": "the public relations department.",
-          "example_ko": "홍보 부문.",
-          "exampleTarget": "the public relations department.",
-          "exampleMeaning": "홍보 부문."
+          "example_en": "She works in the sales department.",
+          "example_ko": "그녀는 영업 부서에서 일한다.",
+          "exampleTarget": "She works in the sales department.",
+          "exampleMeaning": "그녀는 영업 부서에서 일한다."
         },
         {
           "id": "en_11122",
@@ -67405,10 +67405,10 @@
           "pronunciation": "[르트이]",
           "pron": "[르트이]",
           "phonetic": "[르트이]",
-          "example_en": "be guilty of first degree murder.",
-          "example_ko": "제1급 살인을 범하고 있다.",
-          "exampleTarget": "be guilty of first degree murder.",
-          "exampleMeaning": "제1급 살인을 범하고 있다."
+          "example_en": "He felt guilty about breaking the promise.",
+          "example_ko": "그는 약속을 어긴 것에 죄책감을 느꼈다.",
+          "exampleTarget": "He felt guilty about breaking the promise.",
+          "exampleMeaning": "그는 약속을 어긴 것에 죄책감을 느꼈다."
         },
         {
           "id": "en_11123",
@@ -67418,7 +67418,7 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n5",
-          "meaning": "비교급",
+          "meaning": "더 일찍 / 앞서",
           "pronunciation": "[어르이어르]",
           "pron": "[어르이어르]",
           "phonetic": "[어르이어르]",
@@ -67456,10 +67456,10 @@
           "pronunciation": "[어크오르드이으]",
           "pron": "[어크오르드이으]",
           "phonetic": "[어크오르드이으]",
-          "example_en": "According as the demand increases prices go up.",
-          "example_ko": "수요가 늘어남에 따라 물가는 올라간다.",
-          "exampleTarget": "According as the demand increases prices go up.",
-          "exampleMeaning": "수요가 늘어남에 따라 물가는 올라간다."
+          "example_en": "According to the weather forecast, it will rain tomorrow.",
+          "example_ko": "일기 예보에 따르면 내일 비가 올 것이다.",
+          "exampleTarget": "According to the weather forecast, it will rain tomorrow.",
+          "exampleMeaning": "일기 예보에 따르면 내일 비가 올 것이다."
         },
         {
           "id": "en_11126",
@@ -67469,14 +67469,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n5",
-          "meaning": "더큰",
+          "meaning": "더 큰",
           "pronunciation": "[브이]",
           "pron": "[브이]",
           "phonetic": "[브이]",
-          "example_en": "a big tree.",
-          "example_ko": "큰 나무.",
-          "exampleTarget": "a big tree.",
-          "exampleMeaning": "큰 나무."
+          "example_en": "This room is bigger than mine.",
+          "example_ko": "이 방은 내 방보다 크다.",
+          "exampleTarget": "This room is bigger than mine.",
+          "exampleMeaning": "이 방은 내 방보다 크다."
         },
         {
           "id": "en_11127",
@@ -67490,10 +67490,10 @@
           "pronunciation": "[르어느트]",
           "pron": "[르어느트]",
           "phonetic": "[르어느트]",
-          "example_en": "The car grunted up the hill.",
-          "example_ko": "자동차가 붕붕거리며 언덕을 올라갔다.",
-          "exampleTarget": "The car grunted up the hill.",
-          "exampleMeaning": "자동차가 붕붕거리며 언덕을 올라갔다."
+          "example_en": "The old man was grunting as he stood up.",
+          "example_ko": "노인은 일어서면서 꿀꿀 소리를 냈다.",
+          "exampleTarget": "The old man was grunting as he stood up.",
+          "exampleMeaning": "노인은 일어서면서 꿀꿀 소리를 냈다."
         },
         {
           "id": "en_11128",
@@ -67507,10 +67507,10 @@
           "pronunciation": "[흐르프이으]",
           "pron": "[흐르프이으]",
           "phonetic": "[흐르프이으]",
-          "example_en": "a second helping.",
-          "example_ko": "두 그릇째.",
-          "exampleTarget": "a second helping.",
-          "exampleMeaning": "두 그릇째."
+          "example_en": "Thank you for helping me with the boxes.",
+          "example_ko": "상자를 옮기는 것을 도와줘서 고마워.",
+          "exampleTarget": "Thank you for helping me with the boxes.",
+          "exampleMeaning": "상자를 옮기는 것을 도와줘서 고마워."
         },
         {
           "id": "en_11129",
@@ -67520,14 +67520,14 @@
           "level": "B2",
           "unitId": "unit_111",
           "nodeId": "en_u111_n5",
-          "meaning": "상공에",
+          "meaning": "위층에 / 위층으로",
           "pronunciation": "[어프스트에어르즈]",
           "pron": "[어프스트에어르즈]",
           "phonetic": "[어프스트에어르즈]",
-          "example_en": "be upstairs.",
-          "example_ko": "위층에 있다.",
-          "exampleTarget": "be upstairs.",
-          "exampleMeaning": "위층에 있다."
+          "example_en": "My room is upstairs.",
+          "example_ko": "내 방은 위층에 있다.",
+          "exampleTarget": "My room is upstairs.",
+          "exampleMeaning": "내 방은 위층에 있다."
         },
         {
           "id": "en_11130",
@@ -67542,9 +67542,9 @@
           "pron": "[스아르즈어느트발음에주의]",
           "phonetic": "[스아르즈어느트발음에주의]",
           "example_en": "The sergeant ordered the squad to stand ready.",
-          "example_ko": "그 하사는 분대원들에게 준비 태세를 갖추라고 명령했다.",
+          "example_ko": "그 중사는 분대원들에게 준비 태세를 갖추라고 명령했다.",
           "exampleTarget": "The sergeant ordered the squad to stand ready.",
-          "exampleMeaning": "그 하사는 분대원들에게 준비 태세를 갖추라고 명령했다."
+          "exampleMeaning": "그 중사는 분대원들에게 준비 태세를 갖추라고 명령했다."
         }
       ],
       "nodes": [
@@ -67657,10 +67657,10 @@
           "pronunciation": "[크프이으]",
           "pron": "[크프이으]",
           "phonetic": "[크프이으]",
-          "example_en": "the keeping of a wedding anniversary.",
-          "example_ko": "결혼 기념일을 축하하기.",
-          "exampleTarget": "the keeping of a wedding anniversary.",
-          "exampleMeaning": "결혼 기념일을 축하하기."
+          "example_en": "She is keeping the secret from her family.",
+          "example_ko": "그녀는 가족에게 그 비밀을 숨기고 있다.",
+          "exampleTarget": "She is keeping the secret from her family.",
+          "exampleMeaning": "그녀는 가족에게 그 비밀을 숨기고 있다."
         },
         {
           "id": "en_11202",
@@ -67674,10 +67674,10 @@
           "pronunciation": "[르이트이으]",
           "pron": "[르이트이으]",
           "phonetic": "[르이트이으]",
-          "example_en": "In time writing became a habit with him.",
-          "example_ko": "이윽고 글을 쓰는 일이 그의 습관이 되었다.",
-          "exampleTarget": "In time writing became a habit with him.",
-          "exampleMeaning": "이윽고 글을 쓰는 일이 그의 습관이 되었다."
+          "example_en": "He is writing a letter to his friend.",
+          "example_ko": "그는 친구에게 편지를 쓰고 있다.",
+          "exampleTarget": "He is writing a letter to his friend.",
+          "exampleMeaning": "그는 친구에게 편지를 쓰고 있다."
         },
         {
           "id": "en_11203",
@@ -67725,10 +67725,10 @@
           "pronunciation": "[르으이으]",
           "pron": "[르으이으]",
           "phonetic": "[르으이으]",
-          "example_en": "a ringing voice.",
-          "example_ko": "잘 울리는 목소리.",
-          "exampleTarget": "a ringing voice.",
-          "exampleMeaning": "잘 울리는 목소리."
+          "example_en": "The phone is ringing in the hallway.",
+          "example_ko": "복도에서 전화가 울리고 있다.",
+          "exampleTarget": "The phone is ringing in the hallway.",
+          "exampleMeaning": "복도에서 전화가 울리고 있다."
         },
         {
           "id": "en_11206",
@@ -67742,10 +67742,10 @@
           "pronunciation": "[흐이드이으]",
           "pron": "[흐이드이으]",
           "phonetic": "[흐이드이으]",
-          "example_en": "be in hiding.",
-          "example_ko": "숨어 있다.",
-          "exampleTarget": "be in hiding.",
-          "exampleMeaning": "숨어 있다."
+          "example_en": "The cat is hiding under the bed.",
+          "example_ko": "고양이가 침대 밑에 숨어 있다.",
+          "exampleTarget": "The cat is hiding under the bed.",
+          "exampleMeaning": "고양이가 침대 밑에 숨어 있다."
         },
         {
           "id": "en_11207",
@@ -67772,14 +67772,14 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n1",
-          "meaning": "문어",
+          "meaning": "쓴 / 서면의 (write의 과거분사)",
           "pronunciation": "[르트느]",
           "pron": "[르트느]",
           "phonetic": "[르트느]",
-          "example_en": "a written evaluation.",
-          "example_ko": "서면상의 평가.",
-          "exampleTarget": "a written evaluation.",
-          "exampleMeaning": "서면상의 평가."
+          "example_en": "I have written three letters today.",
+          "example_ko": "나는 오늘 편지를 세 통 썼다.",
+          "exampleTarget": "I have written three letters today.",
+          "exampleMeaning": "나는 오늘 편지를 세 통 썼다."
         },
         {
           "id": "en_11209",
@@ -67793,10 +67793,10 @@
           "pronunciation": "[어프르오즈]",
           "pron": "[어프르오즈]",
           "phonetic": "[어프르오즈]",
-          "example_en": "thunderous applause.",
-          "example_ko": "우레와 같은 박수.",
-          "exampleTarget": "thunderous applause.",
-          "exampleMeaning": "우레와 같은 박수."
+          "example_en": "The audience gave her loud applause.",
+          "example_ko": "관객들이 그녀에게 큰 박수를 보냈다.",
+          "exampleTarget": "The audience gave her loud applause.",
+          "exampleMeaning": "관객들이 그녀에게 큰 박수를 보냈다."
         },
         {
           "id": "en_11210",
@@ -67810,10 +67810,10 @@
           "pronunciation": "[프르쉬어르]",
           "pron": "[프르쉬어르]",
           "phonetic": "[프르쉬어르]",
-          "example_en": "blood pressure.",
-          "example_ko": "혈압.",
-          "exampleTarget": "blood pressure.",
-          "exampleMeaning": "혈압."
+          "example_en": "The doctor checked my blood pressure.",
+          "example_ko": "의사가 내 혈압을 확인했다.",
+          "exampleTarget": "The doctor checked my blood pressure.",
+          "exampleMeaning": "의사가 내 혈압을 확인했다."
         },
         {
           "id": "en_11211",
@@ -67823,7 +67823,7 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n2",
-          "meaning": "여자용",
+          "meaning": "훔쳤다 (steal의 과거형)",
           "pronunciation": "[스트오르]",
           "pron": "[스트오르]",
           "phonetic": "[스트오르]",
@@ -67840,14 +67840,14 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n2",
-          "meaning": "낭독",
+          "meaning": "독서 / 읽기",
           "pronunciation": "[르드이으]",
           "pron": "[르드이으]",
           "phonetic": "[르드이으]",
-          "example_en": "a person of wide reading.",
-          "example_ko": "독서 범위가 넓은 사람 박식한 사람.",
-          "exampleTarget": "a person of wide reading.",
-          "exampleMeaning": "독서 범위가 넓은 사람 박식한 사람."
+          "example_en": "She is reading a novel in the garden.",
+          "example_ko": "그녀는 정원에서 소설을 읽고 있다.",
+          "exampleTarget": "She is reading a novel in the garden.",
+          "exampleMeaning": "그녀는 정원에서 소설을 읽고 있다."
         },
         {
           "id": "en_11213",
@@ -67878,10 +67878,10 @@
           "pronunciation": "[애크트이으]",
           "pron": "[애크트이으]",
           "phonetic": "[애크트이으]",
-          "example_en": "an acting manager.",
-          "example_ko": "부장 대리.",
-          "exampleTarget": "an acting manager.",
-          "exampleMeaning": "부장 대리."
+          "example_en": "She started acting when she was ten.",
+          "example_ko": "그녀는 열 살 때 연기를 시작했다.",
+          "exampleTarget": "She started acting when she was ten.",
+          "exampleMeaning": "그녀는 열 살 때 연기를 시작했다."
         },
         {
           "id": "en_11215",
@@ -67891,7 +67891,7 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n2",
-          "meaning": "문하",
+          "meaning": "다음의 / 추종자",
           "pronunciation": "[프아르오이으]",
           "pron": "[프아르오이으]",
           "phonetic": "[프아르오이으]",
@@ -67929,10 +67929,10 @@
           "pronunciation": "[브이르트]",
           "pron": "[브이르트]",
           "phonetic": "[브이르트]",
-          "example_en": "solidly built.",
-          "example_ko": "튼튼한 구조의.",
-          "exampleTarget": "solidly built.",
-          "exampleMeaning": "튼튼한 구조의."
+          "example_en": "They built a new bridge across the river.",
+          "example_ko": "그들은 강 위에 새 다리를 지었다.",
+          "exampleTarget": "They built a new bridge across the river.",
+          "exampleMeaning": "그들은 강 위에 새 다리를 지었다."
         },
         {
           "id": "en_11218",
@@ -67980,10 +67980,10 @@
           "pronunciation": "[르오느]",
           "pron": "[르오느]",
           "phonetic": "[르오느]",
-          "example_en": "give a groan of dismay.",
-          "example_ko": "낙심하여 신음 소리를 내다.",
-          "exampleTarget": "give a groan of dismay.",
-          "exampleMeaning": "낙심하여 신음 소리를 내다."
+          "example_en": "He groans whenever he hears that song.",
+          "example_ko": "그는 그 노래를 들을 때마다 신음 소리를 낸다.",
+          "exampleTarget": "He groans whenever he hears that song.",
+          "exampleMeaning": "그는 그 노래를 들을 때마다 신음 소리를 낸다."
         },
         {
           "id": "en_11221",
@@ -67993,14 +67993,14 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n5",
-          "meaning": "명백히",
+          "meaning": "듣자 하니 / 보아하니",
           "pronunciation": "[어프애르어느트르이]",
           "pron": "[어프애르어느트르이]",
           "phonetic": "[어프애르어느트르이]",
-          "example_en": "I didnt see the accident but apparently it was his fault.",
-          "example_ko": "나는 그 사고를 목격하지 못했지만 보기에는 그의 과실인 것 같다.",
-          "exampleTarget": "I didnt see the accident but apparently it was his fault.",
-          "exampleMeaning": "나는 그 사고를 목격하지 못했지만 보기에는 그의 과실인 것 같다."
+          "example_en": "I didn't see the accident, but apparently it was his fault.",
+          "example_ko": "나는 그 사고를 보지 못했지만 보아하니 그의 과실인 것 같다.",
+          "exampleTarget": "I didn't see the accident, but apparently it was his fault.",
+          "exampleMeaning": "나는 그 사고를 보지 못했지만 보아하니 그의 과실인 것 같다."
         },
         {
           "id": "en_11222",
@@ -68031,10 +68031,10 @@
           "pronunciation": "[르즈이으]",
           "pron": "[르즈이으]",
           "phonetic": "[르즈이으]",
-          "example_en": "play on a losing side.",
-          "example_ko": "지는 편에 붙다.",
-          "exampleTarget": "play on a losing side.",
-          "exampleMeaning": "지는 편에 붙다."
+          "example_en": "Our team is losing by two goals.",
+          "example_ko": "우리 팀은 두 골 차로 지고 있다.",
+          "exampleTarget": "Our team is losing by two goals.",
+          "exampleMeaning": "우리 팀은 두 골 차로 지고 있다."
         },
         {
           "id": "en_11224",
@@ -68065,10 +68065,10 @@
           "pronunciation": "[르이드크유르어스]",
           "pron": "[르이드크유르어스]",
           "phonetic": "[르이드크유르어스]",
-          "example_en": "a ridiculous scheme.",
-          "example_ko": "어처구니없는 계획.",
-          "exampleTarget": "a ridiculous scheme.",
-          "exampleMeaning": "어처구니없는 계획."
+          "example_en": "That excuse is ridiculous.",
+          "example_ko": "그 변명은 말도 안 된다.",
+          "exampleTarget": "That excuse is ridiculous.",
+          "exampleMeaning": "그 변명은 말도 안 된다."
         },
         {
           "id": "en_11226",
@@ -68078,14 +68078,14 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n5",
-          "meaning": "간략히",
+          "meaning": "그저 / 단순히",
           "pronunciation": "[스므프르이]",
           "pron": "[스므프르이]",
           "phonetic": "[스므프르이]",
-          "example_en": "to put it simply.",
-          "example_ko": "간단하게 말하자면.",
-          "exampleTarget": "to put it simply.",
-          "exampleMeaning": "간단하게 말하자면."
+          "example_en": "I simply forgot to call you.",
+          "example_ko": "나는 그저 너에게 전화하는 것을 잊었을 뿐이다.",
+          "exampleTarget": "I simply forgot to call you.",
+          "exampleMeaning": "나는 그저 너에게 전화하는 것을 잊었을 뿐이다."
         },
         {
           "id": "en_11227",
@@ -68112,7 +68112,7 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n5",
-          "meaning": "격통",
+          "meaning": "촬영 / 발사",
           "pronunciation": "[쉬트이으]",
           "pron": "[쉬트이으]",
           "phonetic": "[쉬트이으]",
@@ -68129,14 +68129,14 @@
           "level": "B2",
           "unitId": "unit_112",
           "nodeId": "en_u112_n5",
-          "meaning": "희망",
+          "meaning": "바라는 (hope의 현재분사)",
           "pronunciation": "[흐오프]",
           "pron": "[흐오프]",
           "phonetic": "[흐오프]",
-          "example_en": "high hopes.",
-          "example_ko": "강한 기대.",
-          "exampleTarget": "high hopes.",
-          "exampleMeaning": "강한 기대."
+          "example_en": "We are hoping for good weather tomorrow.",
+          "example_ko": "우리는 내일 날씨가 좋기를 바라고 있다.",
+          "exampleTarget": "We are hoping for good weather tomorrow.",
+          "exampleMeaning": "우리는 내일 날씨가 좋기를 바라고 있다."
         },
         {
           "id": "en_11230",
@@ -68150,10 +68150,10 @@
           "pronunciation": "[흐우므관계대명사의약형흐우므]",
           "pron": "[흐우므관계대명사의약형흐우므]",
           "phonetic": "[흐우므관계대명사의약형흐우므]",
-          "example_en": "I dont know whom I should ask .",
-          "example_ko": "누구에게 물어보아야 하는지 모르겠다.",
-          "exampleTarget": "I dont know whom I should ask .",
-          "exampleMeaning": "누구에게 물어보아야 하는지 모르겠다."
+          "example_en": "I don't know whom I should ask.",
+          "example_ko": "누구에게 물어야 할지 모르겠다.",
+          "exampleTarget": "I don't know whom I should ask.",
+          "exampleMeaning": "누구에게 물어야 할지 모르겠다."
         }
       ],
       "nodes": [
@@ -68262,14 +68262,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "위엄",
+          "meaning": "위엄 / 폐하",
           "pronunciation": "[므애즈어스트이]",
           "pron": "[므애즈어스트이]",
           "phonetic": "[므애즈어스트이]",
-          "example_en": "with majesty.",
-          "example_ko": "장엄하게.",
-          "exampleTarget": "with majesty.",
-          "exampleMeaning": "장엄하게."
+          "example_en": "They bowed before His Majesty the King.",
+          "example_ko": "그들은 국왕 폐하 앞에서 절했다.",
+          "exampleTarget": "They bowed before His Majesty the King.",
+          "exampleMeaning": "그들은 국왕 폐하 앞에서 절했다."
         },
         {
           "id": "en_11302",
@@ -68279,14 +68279,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "당산",
+          "meaning": "유명한",
           "pronunciation": "[프이므어스]",
           "pron": "[프이므어스]",
           "phonetic": "[프이므어스]",
-          "example_en": "a famous actor.",
-          "example_ko": "유명한 배우.",
-          "exampleTarget": "a famous actor.",
-          "exampleMeaning": "유명한 배우."
+          "example_en": "She is a famous actor in Korea.",
+          "example_ko": "그녀는 한국에서 유명한 배우다.",
+          "exampleTarget": "She is a famous actor in Korea.",
+          "exampleMeaning": "그녀는 한국에서 유명한 배우다."
         },
         {
           "id": "en_11303",
@@ -68296,14 +68296,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "기관사",
+          "meaning": "운전사 / 기사",
           "pronunciation": "[드르이브어르]",
           "pron": "[드르이브어르]",
           "phonetic": "[드르이브어르]",
-          "example_en": "a taxi driver.",
-          "example_ko": "택시운전사.",
-          "exampleTarget": "a taxi driver.",
-          "exampleMeaning": "택시운전사."
+          "example_en": "The bus driver waited for the old man.",
+          "example_ko": "버스 기사가 노인을 기다렸다.",
+          "exampleTarget": "The bus driver waited for the old man.",
+          "exampleMeaning": "버스 기사가 노인을 기다렸다."
         },
         {
           "id": "en_11304",
@@ -68313,14 +68313,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "두려운",
+          "meaning": "끔찍한 / 형편없는",
           "pronunciation": "[오프어르]",
           "pron": "[오프어르]",
           "phonetic": "[오프어르]",
-          "example_en": "an awful storm.",
-          "example_ko": "무시무시한 폭풍우.",
-          "exampleTarget": "an awful storm.",
-          "exampleMeaning": "무시무시한 폭풍우."
+          "example_en": "The weather was awful all weekend.",
+          "example_ko": "주말 내내 날씨가 형편없었다.",
+          "exampleTarget": "The weather was awful all weekend.",
+          "exampleMeaning": "주말 내내 날씨가 형편없었다."
         },
         {
           "id": "en_11305",
@@ -68398,7 +68398,7 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "연애하다",
+          "meaning": "연인 / 자기야",
           "pronunciation": "[스우트흐아르트]",
           "pron": "[스우트흐아르트]",
           "phonetic": "[스우트흐아르트]",
@@ -68415,14 +68415,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n1",
-          "meaning": "우량",
+          "meaning": "훌륭한",
           "pronunciation": "[크스어르어느트]",
           "pron": "[크스어르어느트]",
           "phonetic": "[크스어르어느트]",
-          "example_en": "an excellent student.",
-          "example_ko": "우수한 학생.",
-          "exampleTarget": "an excellent student.",
-          "exampleMeaning": "우수한 학생."
+          "example_en": "She did an excellent job on the project.",
+          "example_ko": "그녀는 그 프로젝트를 훌륭하게 해냈다.",
+          "exampleTarget": "She did an excellent job on the project.",
+          "exampleMeaning": "그녀는 그 프로젝트를 훌륭하게 해냈다."
         },
         {
           "id": "en_11311",
@@ -68436,10 +68436,10 @@
           "pronunciation": "[프어크]",
           "pron": "[프어크]",
           "phonetic": "[프어크]",
-          "example_en": "What the fuck is it?",
-          "example_ko": "그건 도대체 뭐야.",
-          "exampleTarget": "What the fuck is it?",
-          "exampleMeaning": "그건 도대체 뭐야."
+          "example_en": "I can't stand this fuckin noise.",
+          "example_ko": "나는 이 빌어먹을 소음을 견딜 수 없다.",
+          "exampleTarget": "I can't stand this fuckin noise.",
+          "exampleMeaning": "나는 이 빌어먹을 소음을 견딜 수 없다."
         },
         {
           "id": "en_11312",
@@ -68466,14 +68466,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n2",
-          "meaning": "계제",
+          "meaning": "기회",
           "pronunciation": "[아프어르트이느어트이]",
           "pron": "[아프어르트이느어트이]",
           "phonetic": "[아프어르트이느어트이]",
-          "example_en": "equal opportunity in employment.",
-          "example_ko": "고용의 기회 균등.",
-          "exampleTarget": "equal opportunity in employment.",
-          "exampleMeaning": "고용의 기회 균등."
+          "example_en": "This job is a great opportunity for me.",
+          "example_ko": "이 일은 나에게 큰 기회다.",
+          "exampleTarget": "This job is a great opportunity for me.",
+          "exampleMeaning": "이 일은 나에게 큰 기회다."
         },
         {
           "id": "en_11314",
@@ -68483,14 +68483,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n2",
-          "meaning": "독일",
+          "meaning": "독일의 / 독일인",
           "pronunciation": "[즈어르므어느]",
           "pron": "[즈어르므어느]",
           "phonetic": "[즈어르므어느]",
-          "example_en": "a brother-german.",
-          "example_ko": "친형제.",
-          "exampleTarget": "a brother-german.",
-          "exampleMeaning": "친형제."
+          "example_en": "She is learning German at school.",
+          "example_ko": "그녀는 학교에서 독일어를 배우고 있다.",
+          "exampleTarget": "She is learning German at school.",
+          "exampleMeaning": "그녀는 학교에서 독일어를 배우고 있다."
         },
         {
           "id": "en_11315",
@@ -68504,10 +68504,10 @@
           "pronunciation": "[흐우브어르]",
           "pron": "[흐우브어르]",
           "phonetic": "[흐우브어르]",
-          "example_en": "Well welcome whoever comes.",
-          "example_ko": "오는 사람은 누구나 환영합니다.",
-          "exampleTarget": "Well welcome whoever comes.",
-          "exampleMeaning": "오는 사람은 누구나 환영합니다."
+          "example_en": "Whoever arrives first can choose the seat.",
+          "example_ko": "누구든 먼저 오는 사람이 자리를 고를 수 있다.",
+          "exampleTarget": "Whoever arrives first can choose the seat.",
+          "exampleMeaning": "누구든 먼저 오는 사람이 자리를 고를 수 있다."
         },
         {
           "id": "en_11316",
@@ -68517,7 +68517,7 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n2",
-          "meaning": "경시장",
+          "meaning": "지휘관",
           "pronunciation": "[크어므애느드어르]",
           "pron": "[크어므애느드어르]",
           "phonetic": "[크어므애느드어르]",
@@ -68534,14 +68534,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n2",
-          "meaning": "공작",
+          "meaning": "공주",
           "pronunciation": "[프르느스이스]",
           "pron": "[프르느스이스]",
           "phonetic": "[프르느스이스]",
-          "example_en": "a princess of the blood.",
-          "example_ko": "왕녀 공주.",
-          "exampleTarget": "a princess of the blood.",
-          "exampleMeaning": "왕녀 공주."
+          "example_en": "The princess waved to the crowd.",
+          "example_ko": "공주가 군중을 향해 손을 흔들었다.",
+          "exampleTarget": "The princess waved to the crowd.",
+          "exampleMeaning": "공주가 군중을 향해 손을 흔들었다."
         },
         {
           "id": "en_11318",
@@ -68551,14 +68551,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n2",
-          "meaning": "공중에",
+          "meaning": "나는 / 비행",
           "pronunciation": "[프르이이으]",
           "pron": "[프르이이으]",
           "phonetic": "[프르이이으]",
-          "example_en": "a flying school.",
-          "example_ko": "항공 학교.",
-          "exampleTarget": "a flying school.",
-          "exampleMeaning": "항공 학교."
+          "example_en": "The birds are flying over the lake.",
+          "example_ko": "새들이 호수 위를 날고 있다.",
+          "exampleTarget": "The birds are flying over the lake.",
+          "exampleMeaning": "새들이 호수 위를 날고 있다."
         },
         {
           "id": "en_11319",
@@ -68572,10 +68572,10 @@
           "pronunciation": "[느우이으]",
           "pron": "[느우이으]",
           "phonetic": "[느우이으]",
-          "example_en": "a knowing look.",
-          "example_ko": "알고 있다는 눈초리.",
-          "exampleTarget": "a knowing look.",
-          "exampleMeaning": "알고 있다는 눈초리."
+          "example_en": "He gave me a knowing smile.",
+          "example_ko": "그는 나에게 아는 듯한 미소를 지었다.",
+          "exampleTarget": "He gave me a knowing smile.",
+          "exampleMeaning": "그는 나에게 아는 듯한 미소를 지었다."
         },
         {
           "id": "en_11320",
@@ -68606,10 +68606,10 @@
           "pronunciation": "[어프아르어즈이즈]",
           "pron": "[어프아르어즈이즈]",
           "phonetic": "[어프아르어즈이즈]",
-          "example_en": "apologize for oneself.",
-          "example_ko": "자기의 행위를 해명하다.",
-          "exampleTarget": "apologize for oneself.",
-          "exampleMeaning": "자기의 행위를 해명하다."
+          "example_en": "You should apologize to her right now.",
+          "example_ko": "너는 지금 당장 그녀에게 사과해야 한다.",
+          "exampleTarget": "You should apologize to her right now.",
+          "exampleMeaning": "너는 지금 당장 그녀에게 사과해야 한다."
         },
         {
           "id": "en_11322",
@@ -68619,14 +68619,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n5",
-          "meaning": "빠른",
+          "meaning": "더 빠른",
           "pronunciation": "[프애스트]",
           "pron": "[프애스트]",
           "phonetic": "[프애스트]",
-          "example_en": "a fast speaker.",
-          "example_ko": "입이 잰 사람.",
-          "exampleTarget": "a fast speaker.",
-          "exampleMeaning": "입이 잰 사람."
+          "example_en": "This train is faster than the bus.",
+          "example_ko": "이 기차는 버스보다 빠르다.",
+          "exampleTarget": "This train is faster than the bus.",
+          "exampleMeaning": "이 기차는 버스보다 빠르다."
         },
         {
           "id": "en_11323",
@@ -68636,7 +68636,7 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n5",
-          "meaning": "별소리",
+          "meaning": "헛소리",
           "pronunciation": "[bullshit]",
           "pron": "[bullshit]",
           "phonetic": "[bullshit]",
@@ -68670,14 +68670,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n5",
-          "meaning": "굴지",
+          "meaning": "지도자 / 당수",
           "pronunciation": "[르드어르]",
           "pron": "[르드어르]",
           "phonetic": "[르드어르]",
-          "example_en": "the leader of a party.",
-          "example_ko": "정당의 당수.",
-          "exampleTarget": "the leader of a party.",
-          "exampleMeaning": "정당의 당수."
+          "example_en": "He is the leader of our team.",
+          "example_ko": "그는 우리 팀의 리더다.",
+          "exampleTarget": "He is the leader of our team.",
+          "exampleMeaning": "그는 우리 팀의 리더다."
         },
         {
           "id": "en_11326",
@@ -68725,10 +68725,10 @@
           "pronunciation": "[크아느브어르스이쉬어느]",
           "pron": "[크아느브어르스이쉬어느]",
           "phonetic": "[크아느브어르스이쉬어느]",
-          "example_en": "a brisk conversation.",
-          "example_ko": "활발한 대화.",
-          "exampleTarget": "a brisk conversation.",
-          "exampleMeaning": "활발한 대화."
+          "example_en": "We had a long conversation about our plans.",
+          "example_ko": "우리는 우리 계획에 대해 긴 대화를 나눴다.",
+          "exampleTarget": "We had a long conversation about our plans.",
+          "exampleMeaning": "우리는 우리 계획에 대해 긴 대화를 나눴다."
         },
         {
           "id": "en_11329",
@@ -68738,14 +68738,14 @@
           "level": "B2",
           "unitId": "unit_113",
           "nodeId": "en_u113_n5",
-          "meaning": "걸린",
+          "meaning": "걸린 / 교수형",
           "pronunciation": "[흐애으이으]",
           "pron": "[흐애으이으]",
           "phonetic": "[흐애으이으]",
-          "example_en": "put a person to death by hanging.",
-          "example_ko": "남을 교수형에 처하다.",
-          "exampleTarget": "put a person to death by hanging.",
-          "exampleMeaning": "남을 교수형에 처하다."
+          "example_en": "A picture is hanging on the wall.",
+          "example_ko": "벽에 그림이 걸려 있다.",
+          "exampleTarget": "A picture is hanging on the wall.",
+          "exampleMeaning": "벽에 그림이 걸려 있다."
         },
         {
           "id": "en_11330",
@@ -68759,10 +68759,10 @@
           "pronunciation": "[스트오르이]",
           "pron": "[스트오르이]",
           "phonetic": "[스트오르이]",
-          "example_en": "a house of one story.",
-          "example_ko": "단층집.",
-          "exampleTarget": "a house of one story.",
-          "exampleMeaning": "단층집."
+          "example_en": "Grandmother tells us funny stories.",
+          "example_ko": "할머니는 우리에게 재미있는 이야기를 해 주신다.",
+          "exampleTarget": "Grandmother tells us funny stories.",
+          "exampleMeaning": "할머니는 우리에게 재미있는 이야기를 해 주신다."
         }
       ],
       "nodes": [
@@ -68888,7 +68888,7 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "좀처럼",
+          "meaning": "거의 ~않다",
           "pronunciation": "[흐아르드르이]",
           "pron": "[흐아르드르이]",
           "phonetic": "[흐아르드르이]",
@@ -68905,14 +68905,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "까딱하면",
+          "meaning": "아마도 / 혹시",
           "pronunciation": "[프아스어브르이]",
           "pron": "[프아스어브르이]",
           "phonetic": "[프아스어브르이]",
-          "example_en": "Possibly you have forgotten all about me.",
-          "example_ko": "아마 내 일 같은 것은 잊으셨겠지요.",
-          "exampleTarget": "Possibly you have forgotten all about me.",
-          "exampleMeaning": "아마 내 일 같은 것은 잊으셨겠지요."
+          "example_en": "She is possibly the best singer here.",
+          "example_ko": "그녀는 아마 여기서 최고의 가수일 것이다.",
+          "exampleTarget": "She is possibly the best singer here.",
+          "exampleMeaning": "그녀는 아마 여기서 최고의 가수일 것이다."
         },
         {
           "id": "en_11404",
@@ -68939,14 +68939,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "시행",
+          "meaning": "재판 / 시험",
           "pronunciation": "[트르이어르]",
           "pron": "[트르이어르]",
           "phonetic": "[트르이어르]",
-          "example_en": "a criminal trial.",
-          "example_ko": "형사 재판.",
-          "exampleTarget": "a criminal trial.",
-          "exampleMeaning": "형사 재판."
+          "example_en": "The trial will start next month.",
+          "example_ko": "그 재판은 다음 달에 시작된다.",
+          "exampleTarget": "The trial will start next month.",
+          "exampleMeaning": "그 재판은 다음 달에 시작된다."
         },
         {
           "id": "en_11406",
@@ -68956,7 +68956,7 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "그럭저럭",
+          "meaning": "어떻게든",
           "pronunciation": "[스어므흐우]",
           "pron": "[스어므흐우]",
           "phonetic": "[스어므흐우]",
@@ -68973,14 +68973,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "가청거리",
+          "meaning": "듣기 / 청각",
           "pronunciation": "[흐어르이으]",
           "pron": "[흐어르이으]",
           "phonetic": "[흐어르이으]",
-          "example_en": "an attentive hearing.",
-          "example_ko": "경청.",
-          "exampleTarget": "an attentive hearing.",
-          "exampleMeaning": "경청."
+          "example_en": "Her hearing is excellent.",
+          "example_ko": "그녀의 청력은 아주 좋다.",
+          "exampleTarget": "Her hearing is excellent.",
+          "exampleMeaning": "그녀의 청력은 아주 좋다."
         },
         {
           "id": "en_11408",
@@ -68990,7 +68990,7 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n1",
-          "meaning": "가로장",
+          "meaning": "말했다 (speak의 과거형)",
           "pronunciation": "[스프오크]",
           "pron": "[스프오크]",
           "phonetic": "[스프오크]",
@@ -69028,10 +69028,10 @@
           "pronunciation": "[프우어르프어르]",
           "pron": "[프우어르프어르]",
           "phonetic": "[프우어르프어르]",
-          "example_en": "a powerful mind.",
-          "example_ko": "강한 정신.",
-          "exampleTarget": "a powerful mind.",
-          "exampleMeaning": "강한 정신."
+          "example_en": "This car has a powerful engine.",
+          "example_ko": "이 차는 강력한 엔진을 가지고 있다.",
+          "exampleTarget": "This car has a powerful engine.",
+          "exampleMeaning": "이 차는 강력한 엔진을 가지고 있다."
         },
         {
           "id": "en_11411",
@@ -69041,14 +69041,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n2",
-          "meaning": "교섭",
+          "meaning": "지배인 / 관리자",
           "pronunciation": "[므애느이즈어르]",
           "pron": "[므애느이즈어르]",
           "phonetic": "[므애느이즈어르]",
-          "example_en": "a general manager.",
-          "example_ko": "총지배인.",
-          "exampleTarget": "a general manager.",
-          "exampleMeaning": "총지배인."
+          "example_en": "Please ask the manager for a refund.",
+          "example_ko": "환불은 관리자에게 요청하세요.",
+          "exampleTarget": "Please ask the manager for a refund.",
+          "exampleMeaning": "환불은 관리자에게 요청하세요."
         },
         {
           "id": "en_11412",
@@ -69075,14 +69075,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n2",
-          "meaning": "국립의",
+          "meaning": "국가의 / 국립의",
           "pronunciation": "[느애쉬어느르]",
           "pron": "[느애쉬어느르]",
           "phonetic": "[느애쉬어느르]",
-          "example_en": "national affairs.",
-          "example_ko": "국사 국무.",
-          "exampleTarget": "national affairs.",
-          "exampleMeaning": "국사 국무."
+          "example_en": "The national team won the match.",
+          "example_ko": "국가대표팀이 경기에서 이겼다.",
+          "exampleTarget": "The national team won the match.",
+          "exampleMeaning": "국가대표팀이 경기에서 이겼다."
         },
         {
           "id": "en_11414",
@@ -69092,14 +69092,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n2",
-          "meaning": "각료",
+          "meaning": "장관 / 목사",
           "pronunciation": "[므느어스트어르]",
           "pron": "[므느어스트어르]",
           "phonetic": "[므느어스트어르]",
-          "example_en": "the Minister of Education.",
-          "example_ko": "교육부 장관.",
-          "exampleTarget": "the Minister of Education.",
-          "exampleMeaning": "교육부 장관."
+          "example_en": "The minister answered the reporter's question.",
+          "example_ko": "그 장관은 기자의 질문에 답했다.",
+          "exampleTarget": "The minister answered the reporter's question.",
+          "exampleMeaning": "그 장관은 기자의 질문에 답했다."
         },
         {
           "id": "en_11415",
@@ -69143,14 +69143,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n2",
-          "meaning": "가장큰",
+          "meaning": "가장 큰",
           "pronunciation": "[브이]",
           "pron": "[브이]",
           "phonetic": "[브이]",
-          "example_en": "a big tree.",
-          "example_ko": "큰 나무.",
-          "exampleTarget": "a big tree.",
-          "exampleMeaning": "큰 나무."
+          "example_en": "This is the biggest room in the house.",
+          "example_ko": "이것은 집에서 가장 큰 방이다.",
+          "exampleTarget": "This is the biggest room in the house.",
+          "exampleMeaning": "이것은 집에서 가장 큰 방이다."
         },
         {
           "id": "en_11418",
@@ -69164,10 +69164,10 @@
           "pronunciation": "[느애츠어르어르]",
           "pron": "[느애츠어르어르]",
           "phonetic": "[느애츠어르어르]",
-          "example_en": "natural rubber.",
-          "example_ko": "천연 고무.",
-          "exampleTarget": "natural rubber.",
-          "exampleMeaning": "천연 고무."
+          "example_en": "It is natural to feel tired after work.",
+          "example_ko": "일이 끝난 뒤 피곤한 것은 당연하다.",
+          "exampleTarget": "It is natural to feel tired after work.",
+          "exampleMeaning": "일이 끝난 뒤 피곤한 것은 당연하다."
         },
         {
           "id": "en_11419",
@@ -69215,10 +69215,10 @@
           "pronunciation": "[프르드어므]",
           "pron": "[프르드어므]",
           "phonetic": "[프르드어므]",
-          "example_en": "give a slave his freedom.",
-          "example_ko": "노예를 해방하다.",
-          "exampleTarget": "give a slave his freedom.",
-          "exampleMeaning": "노예를 해방하다."
+          "example_en": "Freedom of speech is important.",
+          "example_ko": "언론의 자유는 중요하다.",
+          "exampleTarget": "Freedom of speech is important.",
+          "exampleMeaning": "언론의 자유는 중요하다."
         },
         {
           "id": "en_11422",
@@ -69228,14 +69228,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "가동",
+          "meaning": "수술 / 작동",
           "pronunciation": "[아프어르이쉬어느]",
           "pron": "[아프어르이쉬어느]",
           "phonetic": "[아프어르이쉬어느]",
-          "example_en": "mental operations.",
-          "example_ko": "두뇌 작용.",
-          "exampleTarget": "mental operations.",
-          "exampleMeaning": "두뇌 작용."
+          "example_en": "The operation lasted three hours.",
+          "example_ko": "수술은 세 시간 동안 이어졌다.",
+          "exampleTarget": "The operation lasted three hours.",
+          "exampleMeaning": "수술은 세 시간 동안 이어졌다."
         },
         {
           "id": "en_11423",
@@ -69266,10 +69266,10 @@
           "pronunciation": "[브르이으]",
           "pron": "[브르이으]",
           "phonetic": "[브르이으]",
-          "example_en": "The dishes were brought to her.",
-          "example_ko": "접시가 그녀에게로 운반되어 왔다.",
-          "exampleTarget": "The dishes were brought to her.",
-          "exampleMeaning": "접시가 그녀에게로 운반되어 왔다."
+          "example_en": "Thank you for bringing me a glass of water.",
+          "example_ko": "물 한 잔 가져다줘서 고마워.",
+          "exampleTarget": "Thank you for bringing me a glass of water.",
+          "exampleMeaning": "물 한 잔 가져다줘서 고마워."
         },
         {
           "id": "en_11425",
@@ -69279,14 +69279,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "방울",
+          "meaning": "떨어뜨렸다 (drop의 과거형)",
           "pronunciation": "[드르아프]",
           "pron": "[드르아프]",
           "phonetic": "[드르아프]",
-          "example_en": "a drop of water.",
-          "example_ko": "물방울.",
-          "exampleTarget": "a drop of water.",
-          "exampleMeaning": "물방울."
+          "example_en": "I dropped my phone on the floor.",
+          "example_ko": "나는 휴대폰을 바닥에 떨어뜨렸다.",
+          "exampleTarget": "I dropped my phone on the floor.",
+          "exampleMeaning": "나는 휴대폰을 바닥에 떨어뜨렸다."
         },
         {
           "id": "en_11426",
@@ -69296,14 +69296,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "생도",
+          "meaning": "학생",
           "pronunciation": "[스트유드느트]",
           "pron": "[스트유드느트]",
           "phonetic": "[스트유드느트]",
-          "example_en": "a student movement.",
-          "example_ko": "학생 운동.",
-          "exampleTarget": "a student movement.",
-          "exampleMeaning": "학생 운동."
+          "example_en": "She is a student at the university.",
+          "example_ko": "그녀는 그 대학의 학생이다.",
+          "exampleTarget": "She is a student at the university.",
+          "exampleMeaning": "그녀는 그 대학의 학생이다."
         },
         {
           "id": "en_11427",
@@ -69313,14 +69313,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "강하기",
+          "meaning": "힘 / 강점",
           "pronunciation": "[스트르에으크스]",
           "pron": "[스트르에으크스]",
           "phonetic": "[스트르에으크스]",
-          "example_en": "a man of prodigious strength.",
-          "example_ko": "굉장한 힘을 가진 남자.",
-          "exampleTarget": "a man of prodigious strength.",
-          "exampleMeaning": "굉장한 힘을 가진 남자."
+          "example_en": "He has the strength to lift that box.",
+          "example_ko": "그는 그 상자를 들어 올릴 힘이 있다.",
+          "exampleTarget": "He has the strength to lift that box.",
+          "exampleMeaning": "그는 그 상자를 들어 올릴 힘이 있다."
         },
         {
           "id": "en_11428",
@@ -69330,14 +69330,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "광전자란",
+          "meaning": "사진",
           "pronunciation": "[프우트오]",
           "pron": "[프우트오]",
           "phonetic": "[프우트오]",
-          "example_en": "take a photo.",
-          "example_ko": "사진을 찍다 .",
-          "exampleTarget": "take a photo.",
-          "exampleMeaning": "사진을 찍다 ."
+          "example_en": "She took a photo of the sunset.",
+          "example_ko": "그녀는 노을 사진을 찍었다.",
+          "exampleTarget": "She took a photo of the sunset.",
+          "exampleMeaning": "그녀는 노을 사진을 찍었다."
         },
         {
           "id": "en_11429",
@@ -69351,10 +69351,10 @@
           "pronunciation": "[오]",
           "pron": "[오]",
           "phonetic": "[오]",
-          "example_en": "Aw gee why do that?",
-          "example_ko": "저런 그런 일을 다하다니?",
-          "exampleTarget": "Aw gee why do that?",
-          "exampleMeaning": "저런 그런 일을 다하다니?"
+          "example_en": "Aw, that puppy is so cute.",
+          "example_ko": "에이, 저 강아지 정말 귀엽다.",
+          "exampleTarget": "Aw, that puppy is so cute.",
+          "exampleMeaning": "에이, 저 강아지 정말 귀엽다."
         },
         {
           "id": "en_11430",
@@ -69364,14 +69364,14 @@
           "level": "B2",
           "unitId": "unit_114",
           "nodeId": "en_u114_n5",
-          "meaning": "가까스로",
+          "meaning": "거의",
           "pronunciation": "[느어르이]",
           "pron": "[느어르이]",
           "phonetic": "[느어르이]",
-          "example_en": "nearly a week ago.",
-          "example_ko": "약 1주일 전에.",
-          "exampleTarget": "nearly a week ago.",
-          "exampleMeaning": "약 1주일 전에."
+          "example_en": "We nearly missed the last train.",
+          "example_ko": "우리는 하마터면 막차를 놓칠 뻔했다.",
+          "exampleTarget": "We nearly missed the last train.",
+          "exampleMeaning": "우리는 하마터면 막차를 놓칠 뻔했다."
         }
       ],
       "nodes": [
@@ -69480,14 +69480,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "최대",
+          "meaning": "가장 위대한",
           "pronunciation": "[르에이트]",
           "pron": "[르에이트]",
           "phonetic": "[르에이트]",
-          "example_en": "a great city.",
-          "example_ko": "대도시.",
-          "exampleTarget": "a great city.",
-          "exampleMeaning": "대도시."
+          "example_en": "He is one of the greatest players in history.",
+          "example_ko": "그는 역사상 가장 위대한 선수 중 한 명이다.",
+          "exampleTarget": "He is one of the greatest players in history.",
+          "exampleMeaning": "그는 역사상 가장 위대한 선수 중 한 명이다."
         },
         {
           "id": "en_11502",
@@ -69497,14 +69497,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "무서운",
+          "meaning": "끔찍한",
           "pronunciation": "[흐오르어브르]",
           "pron": "[흐오르어브르]",
           "phonetic": "[흐오르어브르]",
-          "example_en": "a horrible accident.",
-          "example_ko": "끔찍한 사고.",
-          "exampleTarget": "a horrible accident.",
-          "exampleMeaning": "끔찍한 사고."
+          "example_en": "There was a horrible accident on the highway.",
+          "example_ko": "고속도로에서 끔찍한 사고가 있었다.",
+          "exampleTarget": "There was a horrible accident on the highway.",
+          "exampleMeaning": "고속도로에서 끔찍한 사고가 있었다."
         },
         {
           "id": "en_11503",
@@ -69514,14 +69514,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "계획화",
+          "meaning": "계획",
           "pronunciation": "[프르애느이으]",
           "pron": "[프르애느이으]",
           "phonetic": "[프르애느이으]",
-          "example_en": "financial planning.",
-          "example_ko": "자금 계획.",
-          "exampleTarget": "financial planning.",
-          "exampleMeaning": "자금 계획."
+          "example_en": "We are planning a trip to the coast.",
+          "example_ko": "우리는 해안으로 여행을 계획하고 있다.",
+          "exampleTarget": "We are planning a trip to the coast.",
+          "exampleMeaning": "우리는 해안으로 여행을 계획하고 있다."
         },
         {
           "id": "en_11504",
@@ -69531,14 +69531,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "단선",
+          "meaning": "깨는 / 부수는",
           "pronunciation": "[브르이크이으]",
           "pron": "[브르이크이으]",
           "phonetic": "[브르이크이으]",
-          "example_en": "breaking and entering.",
-          "example_ko": "가택 침입.",
-          "exampleTarget": "breaking and entering.",
-          "exampleMeaning": "가택 침입."
+          "example_en": "He is breaking the rules again.",
+          "example_ko": "그는 또 규칙을 어기고 있다.",
+          "exampleTarget": "He is breaking the rules again.",
+          "exampleMeaning": "그는 또 규칙을 어기고 있다."
         },
         {
           "id": "en_11505",
@@ -69548,14 +69548,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "수사",
+          "meaning": "조사 / 수사",
           "pronunciation": "[이느브스트어이쉬어느]",
           "pron": "[이느브스트어이쉬어느]",
           "phonetic": "[이느브스트어이쉬어느]",
-          "example_en": "under investigation.",
-          "example_ko": "조사중인.",
-          "exampleTarget": "under investigation.",
-          "exampleMeaning": "조사중인."
+          "example_en": "The police started an investigation into the accident.",
+          "example_ko": "경찰은 그 사고에 대한 수사에 착수했다.",
+          "exampleTarget": "The police started an investigation into the accident.",
+          "exampleMeaning": "경찰은 그 사고에 대한 수사에 착수했다."
         },
         {
           "id": "en_11506",
@@ -69569,10 +69569,10 @@
           "pronunciation": "[오르드]",
           "pron": "[오르드]",
           "phonetic": "[오르드]",
-          "example_en": "an old man.",
-          "example_ko": "노인.",
-          "exampleTarget": "an old man.",
-          "exampleMeaning": "노인."
+          "example_en": "My older brother lives in Madrid.",
+          "example_ko": "나의 형은 마드리드에 산다.",
+          "exampleTarget": "My older brother lives in Madrid.",
+          "exampleMeaning": "나의 형은 마드리드에 산다."
         },
         {
           "id": "en_11507",
@@ -69586,10 +69586,10 @@
           "pronunciation": "[느아느스에느스]",
           "pron": "[느아느스에느스]",
           "phonetic": "[느아느스에느스]",
-          "example_en": "Youre talking complete nonsense.",
-          "example_ko": "너는 순전한 허튼소리를 늘어놓고 있다.",
-          "exampleTarget": "Youre talking complete nonsense.",
-          "exampleMeaning": "너는 순전한 허튼소리를 늘어놓고 있다."
+          "example_en": "You're talking complete nonsense.",
+          "example_ko": "너는 순전한 헛소리를 늘어놓고 있다.",
+          "exampleTarget": "You're talking complete nonsense.",
+          "exampleMeaning": "너는 순전한 헛소리를 늘어놓고 있다."
         },
         {
           "id": "en_11508",
@@ -69599,7 +69599,7 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "선생님",
+          "meaning": "의사 (doctor의 구어체)",
           "pronunciation": "[드아크]",
           "pron": "[드아크]",
           "phonetic": "[드아크]",
@@ -69616,14 +69616,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n1",
-          "meaning": "조교",
+          "meaning": "훈련 / 교육",
           "pronunciation": "[트르이느이으]",
           "pron": "[트르이느이으]",
           "phonetic": "[트르이느이으]",
-          "example_en": "academic training.",
-          "example_ko": "학교 교육.",
-          "exampleTarget": "academic training.",
-          "exampleMeaning": "학교 교육."
+          "example_en": "The new employees receive a week of training.",
+          "example_ko": "신입 사원들은 일주일간 교육을 받는다.",
+          "exampleTarget": "The new employees receive a week of training.",
+          "exampleMeaning": "신입 사원들은 일주일간 교육을 받는다."
         },
         {
           "id": "en_11510",
@@ -69667,7 +69667,7 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n2",
-          "meaning": "지불",
+          "meaning": "지불하는",
           "pronunciation": "[프이이으]",
           "pron": "[프이이으]",
           "phonetic": "[프이이으]",
@@ -69701,14 +69701,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n2",
-          "meaning": "범인",
+          "meaning": "범죄자 / 범죄의",
           "pronunciation": "[크르므어느르]",
           "pron": "[크르므어느르]",
           "phonetic": "[크르므어느르]",
-          "example_en": "a criminal case.",
-          "example_ko": "형사 사건.",
-          "exampleTarget": "a criminal case.",
-          "exampleMeaning": "형사 사건."
+          "example_en": "The police caught the criminal last night.",
+          "example_ko": "경찰은 어젯밤 그 범죄자를 붙잡았다.",
+          "exampleTarget": "The police caught the criminal last night.",
+          "exampleMeaning": "경찰은 어젯밤 그 범죄자를 붙잡았다."
         },
         {
           "id": "en_11515",
@@ -69735,14 +69735,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n2",
-          "meaning": "고립어",
+          "meaning": "중국의 / 중국어",
           "pronunciation": "[츠이느즈]",
           "pron": "[츠이느즈]",
           "phonetic": "[츠이느즈]",
-          "example_en": "the Chinese Communist Party.",
-          "example_ko": "중국 공산당.",
-          "exampleTarget": "the Chinese Communist Party.",
-          "exampleMeaning": "중국 공산당."
+          "example_en": "She is learning Chinese for her new job.",
+          "example_ko": "그녀는 새 직장을 위해 중국어를 배우고 있다.",
+          "exampleTarget": "She is learning Chinese for her new job.",
+          "exampleMeaning": "그녀는 새 직장을 위해 중국어를 배우고 있다."
         },
         {
           "id": "en_11517",
@@ -69752,14 +69752,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n2",
-          "meaning": "성실히",
+          "meaning": "정말로 / 진실로",
           "pronunciation": "[트르이]",
           "pron": "[트르이]",
           "phonetic": "[트르이]",
-          "example_en": "testify truly.",
-          "example_ko": "사실대로 증언하다.",
-          "exampleTarget": "testify truly.",
-          "exampleMeaning": "사실대로 증언하다."
+          "example_en": "I am truly sorry for the mistake.",
+          "example_ko": "그 실수에 대해 정말 죄송합니다.",
+          "exampleTarget": "I am truly sorry for the mistake.",
+          "exampleMeaning": "그 실수에 대해 정말 죄송합니다."
         },
         {
           "id": "en_11518",
@@ -69807,10 +69807,10 @@
           "pronunciation": "[프에이크]",
           "pron": "[프에이크]",
           "phonetic": "[프에이크]",
-          "example_en": "fake an alibi.",
-          "example_ko": "알리바이를 조작하다.",
-          "exampleTarget": "fake an alibi.",
-          "exampleMeaning": "알리바이를 조작하다."
+          "example_en": "That watch is fake, not real gold.",
+          "example_ko": "그 시계는 진짜 금이 아니라 가짜다.",
+          "exampleTarget": "That watch is fake, not real gold.",
+          "exampleMeaning": "그 시계는 진짜 금이 아니라 가짜다."
         },
         {
           "id": "en_11521",
@@ -69820,7 +69820,7 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n5",
-          "meaning": "동경",
+          "meaning": "호흡",
           "pronunciation": "[브르드이으]",
           "pron": "[브르드이으]",
           "phonetic": "[브르드이으]",
@@ -69841,10 +69841,10 @@
           "pronunciation": "[스우트이]",
           "pron": "[스우트이]",
           "phonetic": "[스우트이]",
-          "example_en": "Good night sweetie and have very sweet dreams.",
-          "example_ko": "잘 자 얘야 그리고 정말 좋은 꿈 꿔.",
-          "exampleTarget": "Good night sweetie and have very sweet dreams.",
-          "exampleMeaning": "잘 자 얘야 그리고 정말 좋은 꿈 꿔."
+          "example_en": "Good night, sweetie. Have sweet dreams.",
+          "example_ko": "잘 자, 얘야. 좋은 꿈 꿔.",
+          "exampleTarget": "Good night, sweetie. Have sweet dreams.",
+          "exampleMeaning": "잘 자, 얘야. 좋은 꿈 꿔."
         },
         {
           "id": "en_11523",
@@ -69858,10 +69858,10 @@
           "pronunciation": "[후]",
           "pron": "[후]",
           "phonetic": "[후]",
-          "example_en": "Whoo that was exciting.",
-          "example_ko": "와우 그것은 정말 신나는 일이었습니다.",
-          "exampleTarget": "Whoo that was exciting.",
-          "exampleMeaning": "와우 그것은 정말 신나는 일이었습니다."
+          "example_en": "Whoo, that was an exciting game!",
+          "example_ko": "와우, 정말 신나는 경기였어!",
+          "exampleTarget": "Whoo, that was an exciting game!",
+          "exampleMeaning": "와우, 정말 신나는 경기였어!"
         },
         {
           "id": "en_11524",
@@ -69871,7 +69871,7 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n5",
-          "meaning": "더할",
+          "meaning": "완벽하게",
           "pronunciation": "[프어르프이크트르이]",
           "pron": "[프어르프이크트르이]",
           "phonetic": "[프어르프이크트르이]",
@@ -69905,7 +69905,7 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n5",
-          "meaning": "황무지",
+          "meaning": "잊혀진 (forget의 과거분사)",
           "pronunciation": "[프어르아트느]",
           "pron": "[프어르아트느]",
           "phonetic": "[프어르아트느]",
@@ -69922,14 +69922,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n5",
-          "meaning": "독창적",
+          "meaning": "원래의 / 독창적인",
           "pronunciation": "[어르즈어느르]",
           "pron": "[어르즈어느르]",
           "phonetic": "[어르즈어느르]",
-          "example_en": "an original meaning.",
-          "example_ko": "원뜻.",
-          "exampleTarget": "an original meaning.",
-          "exampleMeaning": "원뜻."
+          "example_en": "This is the original version of the song.",
+          "example_ko": "이것은 그 노래의 원래 버전이다.",
+          "exampleTarget": "This is the original version of the song.",
+          "exampleMeaning": "이것은 그 노래의 원래 버전이다."
         },
         {
           "id": "en_11528",
@@ -69943,9 +69943,9 @@
           "pronunciation": "[프아프어]",
           "pron": "[프아프어]",
           "phonetic": "[프아프어]",
-          "example_en": "Her papa taught her how to ride bicycle.",
+          "example_en": "Her papa taught her how to ride a bicycle.",
           "example_ko": "그녀의 아빠는 그녀에게 자전거 타는 법을 가르쳐 주셨습니다.",
-          "exampleTarget": "Her papa taught her how to ride bicycle.",
+          "exampleTarget": "Her papa taught her how to ride a bicycle.",
           "exampleMeaning": "그녀의 아빠는 그녀에게 자전거 타는 법을 가르쳐 주셨습니다."
         },
         {
@@ -69956,14 +69956,14 @@
           "level": "B2",
           "unitId": "unit_115",
           "nodeId": "en_u115_n5",
-          "meaning": "위로",
+          "meaning": "~위에(로)",
           "pronunciation": "[아느트어]",
           "pron": "[아느트어]",
           "phonetic": "[아느트어]",
-          "example_en": "get onto a horse.",
-          "example_ko": "말을 타다.",
-          "exampleTarget": "get onto a horse.",
-          "exampleMeaning": "말을 타다."
+          "example_en": "The cat jumped onto the table.",
+          "example_ko": "고양이가 탁자 위로 뛰어올랐다.",
+          "exampleTarget": "The cat jumped onto the table.",
+          "exampleMeaning": "고양이가 탁자 위로 뛰어올랐다."
         },
         {
           "id": "en_11530",
@@ -69977,10 +69977,10 @@
           "pronunciation": "[우]",
           "pron": "[우]",
           "phonetic": "[우]",
-          "example_en": "Ugh that boring meeting lasted for three hours.",
-          "example_ko": "으 그 지루한 회의가 세 시간 동안 이어졌습니다.",
-          "exampleTarget": "Ugh that boring meeting lasted for three hours.",
-          "exampleMeaning": "으 그 지루한 회의가 세 시간 동안 이어졌습니다."
+          "example_en": "Ugh, that boring meeting lasted three hours.",
+          "example_ko": "으, 그 지루한 회의가 세 시간 동안 이어졌다.",
+          "exampleTarget": "Ugh, that boring meeting lasted three hours.",
+          "exampleMeaning": "으, 그 지루한 회의가 세 시간 동안 이어졌다."
         }
       ],
       "nodes": [
@@ -70089,14 +70089,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n1",
-          "meaning": "쉬운",
+          "meaning": "더 쉬운",
           "pronunciation": "[즈이]",
           "pron": "[즈이]",
           "phonetic": "[즈이]",
-          "example_en": "an easy trick to master.",
-          "example_ko": "쉽게 습득할 수 있는 재주.",
-          "exampleTarget": "an easy trick to master.",
-          "exampleMeaning": "쉽게 습득할 수 있는 재주."
+          "example_en": "This exercise is easier than the last one.",
+          "example_ko": "이 운동은 지난번 것보다 쉽다.",
+          "exampleTarget": "This exercise is easier than the last one.",
+          "exampleMeaning": "이 운동은 지난번 것보다 쉽다."
         },
         {
           "id": "en_11602",
@@ -70144,10 +70144,10 @@
           "pronunciation": "[쉬르이프]",
           "pron": "[쉬르이프]",
           "phonetic": "[쉬르이프]",
-          "example_en": "a deputy sheriff.",
-          "example_ko": "군 보안관 대리.",
-          "exampleTarget": "a deputy sheriff.",
-          "exampleMeaning": "군 보안관 대리."
+          "example_en": "The sheriff arrested the thief.",
+          "example_ko": "보안관이 그 도둑을 체포했다.",
+          "exampleTarget": "The sheriff arrested the thief.",
+          "exampleMeaning": "보안관이 그 도둑을 체포했다."
         },
         {
           "id": "en_11605",
@@ -70174,7 +70174,7 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n1",
-          "meaning": "굴곡",
+          "meaning": "돌기 / 모퉁이",
           "pronunciation": "[트어르느이으]",
           "pron": "[트어르느이으]",
           "phonetic": "[트어르느이으]",
@@ -70195,10 +70195,10 @@
           "pronunciation": "[즈르어스]",
           "pron": "[즈르어스]",
           "phonetic": "[즈르어스]",
-          "example_en": "He is jealous of his friends success.",
-          "example_ko": "그는 친구의 성공을 시샘하고 있다.",
-          "exampleTarget": "He is jealous of his friends success.",
-          "exampleMeaning": "그는 친구의 성공을 시샘하고 있다."
+          "example_en": "He is jealous of his friend's success.",
+          "example_ko": "그는 친구의 성공을 시기하고 있다.",
+          "exampleTarget": "He is jealous of his friend's success.",
+          "exampleMeaning": "그는 친구의 성공을 시기하고 있다."
         },
         {
           "id": "en_11608",
@@ -70212,10 +70212,10 @@
           "pronunciation": "[프이느드이으]",
           "pron": "[프이느드이으]",
           "phonetic": "[프이느드이으]",
-          "example_en": "the findings of the committee.",
-          "example_ko": "위원회의 답신.",
-          "exampleTarget": "the findings of the committee.",
-          "exampleMeaning": "위원회의 답신."
+          "example_en": "The findings show that the water is clean.",
+          "example_ko": "조사 결과 물이 깨끗하다는 것이 밝혀졌다.",
+          "exampleTarget": "The findings show that the water is clean.",
+          "exampleMeaning": "조사 결과 물이 깨끗하다는 것이 밝혀졌다."
         },
         {
           "id": "en_11609",
@@ -70225,14 +70225,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n1",
-          "meaning": "기분이",
+          "meaning": "편안한",
           "pronunciation": "[크어므프어르트어브르]",
           "pron": "[크어므프어르트어브르]",
           "phonetic": "[크어므프어르트어브르]",
-          "example_en": "a comfortable sofa.",
-          "example_ko": "편안한 소파.",
-          "exampleTarget": "a comfortable sofa.",
-          "exampleMeaning": "편안한 소파."
+          "example_en": "This sofa is very comfortable.",
+          "example_ko": "이 소파는 아주 편안하다.",
+          "exampleTarget": "This sofa is very comfortable.",
+          "exampleMeaning": "이 소파는 아주 편안하다."
         },
         {
           "id": "en_11610",
@@ -70246,10 +70246,10 @@
           "pronunciation": "[므느이으]",
           "pron": "[므느이으]",
           "phonetic": "[므느이으]",
-          "example_en": "a figurative meaning.",
-          "example_ko": "비유적 의미.",
-          "exampleTarget": "a figurative meaning.",
-          "exampleMeaning": "비유적 의미."
+          "example_en": "What is the meaning of this word?",
+          "example_ko": "이 단어의 뜻은 무엇인가요?",
+          "exampleTarget": "What is the meaning of this word?",
+          "exampleMeaning": "이 단어의 뜻은 무엇인가요?"
         },
         {
           "id": "en_11611",
@@ -70259,7 +70259,7 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "임대",
+          "meaning": "허락함 / 빌려줌",
           "pronunciation": "[르트이으]",
           "pron": "[르트이으]",
           "phonetic": "[르트이으]",
@@ -70293,14 +70293,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "예",
+          "meaning": "찬성 / 예 (찬성 표)",
           "pronunciation": "[아이]",
           "pron": "[아이]",
           "phonetic": "[아이]",
-          "example_en": "vote aye.",
-          "example_ko": "찬성 투표하다.",
-          "exampleTarget": "vote aye.",
-          "exampleMeaning": "찬성 투표하다."
+          "example_en": "All in favor say aye.",
+          "example_ko": "찬성하는 분은 '예'라고 말하세요.",
+          "exampleTarget": "All in favor say aye.",
+          "exampleMeaning": "찬성하는 분은 '예'라고 말하세요."
         },
         {
           "id": "en_11614",
@@ -70327,14 +70327,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "호",
+          "meaning": "호 (웃음소리)",
           "pronunciation": "[흐오]",
           "pron": "[흐오]",
           "phonetic": "[흐오]",
-          "example_en": "Westward ho!",
-          "example_ko": "이봐 서쪽이야!",
-          "exampleTarget": "Westward ho!",
-          "exampleMeaning": "이봐 서쪽이야!"
+          "example_en": "Ho ho, that's a good joke.",
+          "example_ko": "호호, 그건 좋은 농담이야.",
+          "exampleTarget": "Ho ho, that's a good joke.",
+          "exampleMeaning": "호호, 그건 좋은 농담이야."
         },
         {
           "id": "en_11616",
@@ -70361,14 +70361,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "심상하다",
+          "meaning": "평소의",
           "pronunciation": "[이지우어르]",
           "pron": "[이지우어르]",
           "phonetic": "[이지우어르]",
-          "example_en": "the usual time for dinner.",
-          "example_ko": "평소의 저녁 식사 시간.",
-          "exampleTarget": "the usual time for dinner.",
-          "exampleMeaning": "평소의 저녁 식사 시간."
+          "example_en": "He arrived at the usual time.",
+          "example_ko": "그는 평소 시간에 도착했다.",
+          "exampleTarget": "He arrived at the usual time.",
+          "exampleMeaning": "그는 평소 시간에 도착했다."
         },
         {
           "id": "en_11618",
@@ -70382,10 +70382,10 @@
           "pronunciation": "[스트우르어느]",
           "pron": "[스트우르어느]",
           "phonetic": "[스트우르어느]",
-          "example_en": "stolen goods.",
-          "example_ko": "장물.",
-          "exampleTarget": "stolen goods.",
-          "exampleMeaning": "장물."
+          "example_en": "My bicycle was stolen last night.",
+          "example_ko": "내 자전거가 어젯밤에 도난당했다.",
+          "exampleTarget": "My bicycle was stolen last night.",
+          "exampleMeaning": "내 자전거가 어젯밤에 도난당했다."
         },
         {
           "id": "en_11619",
@@ -70395,7 +70395,7 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "기필코",
+          "meaning": "분명히 / 틀림없이",
           "pronunciation": "[쉬어르이]",
           "pron": "[쉬어르이]",
           "phonetic": "[쉬어르이]",
@@ -70412,7 +70412,7 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n2",
-          "meaning": "노동",
+          "meaning": "실험실",
           "pronunciation": "[르애브]",
           "pron": "[르애브]",
           "phonetic": "[르애브]",
@@ -70429,14 +70429,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "팔리는",
+          "meaning": "파는 / 판매",
           "pronunciation": "[스르이으]",
           "pron": "[스르이으]",
           "phonetic": "[스르이으]",
-          "example_en": "our fast-selling model.",
-          "example_ko": "우리 가게에서 가장 잘 팔리는 형.",
-          "exampleTarget": "our fast-selling model.",
-          "exampleMeaning": "우리 가게에서 가장 잘 팔리는 형."
+          "example_en": "They are selling their old car.",
+          "example_ko": "그들은 낡은 차를 팔고 있다.",
+          "exampleTarget": "They are selling their old car.",
+          "exampleMeaning": "그들은 낡은 차를 팔고 있다."
         },
         {
           "id": "en_11622",
@@ -70446,14 +70446,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "안식일",
+          "meaning": "일요일",
           "pronunciation": "[스어느드에이]",
           "pron": "[스어느드에이]",
           "phonetic": "[스어느드에이]",
-          "example_en": "on a Sunday.",
-          "example_ko": "어느 일요일에.",
-          "exampleTarget": "on a Sunday.",
-          "exampleMeaning": "어느 일요일에."
+          "example_en": "We go hiking every Sunday.",
+          "example_ko": "우리는 일요일마다 등산을 간다.",
+          "exampleTarget": "We go hiking every Sunday.",
+          "exampleMeaning": "우리는 일요일마다 등산을 간다."
         },
         {
           "id": "en_11623",
@@ -70463,7 +70463,7 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "깜작",
+          "meaning": "멍청한 / 벙어리의",
           "pronunciation": "[dumb]",
           "pron": "[dumb]",
           "phonetic": "[dumb]",
@@ -70514,14 +70514,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "깨닫다",
+          "meaning": "깨달았다 (realize의 과거형)",
           "pronunciation": "[르어르이즈]",
           "pron": "[르어르이즈]",
           "phonetic": "[르어르이즈]",
-          "example_en": "realize ones errors.",
-          "example_ko": "자기의 실패를 깨닫다.",
-          "exampleTarget": "realize ones errors.",
-          "exampleMeaning": "자기의 실패를 깨닫다."
+          "example_en": "I realized that I had left my bag at home.",
+          "example_ko": "나는 가방을 집에 두고 왔다는 것을 깨달았다.",
+          "exampleTarget": "I realized that I had left my bag at home.",
+          "exampleMeaning": "나는 가방을 집에 두고 왔다는 것을 깨달았다."
         },
         {
           "id": "en_11627",
@@ -70548,14 +70548,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "학생",
+          "meaning": "학생들",
           "pronunciation": "[스트유드느트]",
           "pron": "[스트유드느트]",
           "phonetic": "[스트유드느트]",
-          "example_en": "a student movement.",
-          "example_ko": "학생 운동.",
-          "exampleTarget": "a student movement.",
-          "exampleMeaning": "학생 운동."
+          "example_en": "The students are preparing for the exam.",
+          "example_ko": "학생들은 시험을 준비하고 있다.",
+          "exampleTarget": "The students are preparing for the exam.",
+          "exampleMeaning": "학생들은 시험을 준비하고 있다."
         },
         {
           "id": "en_11629",
@@ -70565,14 +70565,14 @@
           "level": "B2",
           "unitId": "unit_116",
           "nodeId": "en_u116_n5",
-          "meaning": "신체들",
+          "meaning": "몸 (body의 복수)",
           "pronunciation": "[브아드이]",
           "pron": "[브아드이]",
           "phonetic": "[브아드이]",
-          "example_en": "the strength of the body.",
-          "example_ko": "체력.",
-          "exampleTarget": "the strength of the body.",
-          "exampleMeaning": "체력."
+          "example_en": "Exercise keeps our bodies healthy.",
+          "example_ko": "운동은 우리 몸을 건강하게 유지한다.",
+          "exampleTarget": "Exercise keeps our bodies healthy.",
+          "exampleMeaning": "운동은 우리 몸을 건강하게 유지한다."
         },
         {
           "id": "en_11630",
@@ -70698,7 +70698,7 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n1",
-          "meaning": "수사슴",
+          "meaning": "달러 (구어체) / 수사슴",
           "pronunciation": "[브어크]",
           "pron": "[브어크]",
           "phonetic": "[브어크]",
@@ -70715,14 +70715,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n1",
-          "meaning": "선생님",
+          "meaning": "씨 / 아저씨 (호칭)",
           "pronunciation": "[므스트어르]",
           "pron": "[므스트어르]",
           "phonetic": "[므스트어르]",
-          "example_en": "Mr. Chairman.",
-          "example_ko": "의장님.",
-          "exampleTarget": "Mr. Chairman.",
-          "exampleMeaning": "의장님."
+          "example_en": "Excuse me, mister, you dropped your hat.",
+          "example_ko": "저기요, 아저씨, 모자 떨어뜨리셨어요.",
+          "exampleTarget": "Excuse me, mister, you dropped your hat.",
+          "exampleMeaning": "저기요, 아저씨, 모자 떨어뜨리셨어요."
         },
         {
           "id": "en_11703",
@@ -70737,9 +70737,9 @@
           "pron": "[라이언]",
           "phonetic": "[라이언]",
           "example_en": "Ryan is my classmate.",
-          "example_ko": "라이언은 나의 친절한 반 친구입니다.",
+          "example_ko": "라이언은 내 반 친구다.",
           "exampleTarget": "Ryan is my classmate.",
-          "exampleMeaning": "라이언은 나의 친절한 반 친구입니다."
+          "exampleMeaning": "라이언은 내 반 친구다."
         },
         {
           "id": "en_11704",
@@ -70800,14 +70800,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n1",
-          "meaning": "개시",
+          "meaning": "열기 / 개막",
           "pronunciation": "[우프어느이으]",
           "pron": "[우프어느이으]",
           "phonetic": "[우프어느이으]",
-          "example_en": "the opening of a new freeway.",
-          "example_ko": "새 고속도로의 개통.",
-          "exampleTarget": "the opening of a new freeway.",
-          "exampleMeaning": "새 고속도로의 개통."
+          "example_en": "The opening of the new store is tomorrow.",
+          "example_ko": "새 가게의 개점은 내일이다.",
+          "exampleTarget": "The opening of the new store is tomorrow.",
+          "exampleMeaning": "새 가게의 개점은 내일이다."
         },
         {
           "id": "en_11708",
@@ -70821,10 +70821,10 @@
           "pronunciation": "[브르이트]",
           "pron": "[브르이트]",
           "phonetic": "[브르이트]",
-          "example_en": "bullet wounds.",
-          "example_ko": "총상.",
-          "exampleTarget": "bullet wounds.",
-          "exampleMeaning": "총상."
+          "example_en": "The bullet missed him by inches.",
+          "example_ko": "그 총알은 그를 아슬아슬하게 빗나갔다.",
+          "exampleTarget": "The bullet missed him by inches.",
+          "exampleMeaning": "그 총알은 그를 아슬아슬하게 빗나갔다."
         },
         {
           "id": "en_11709",
@@ -70838,10 +70838,10 @@
           "pronunciation": "[아느어]",
           "pron": "[아느어]",
           "phonetic": "[아느어]",
-          "example_en": "Anna recommended a wonderful Italian restaurant nearby us.",
-          "example_ko": "안나는 우리 근처에 있는 멋진 이탈리아 식당을 추천해 주었습니다.",
-          "exampleTarget": "Anna recommended a wonderful Italian restaurant nearby us.",
-          "exampleMeaning": "안나는 우리 근처에 있는 멋진 이탈리아 식당을 추천해 주었습니다."
+          "example_en": "Anna recommended a wonderful Italian restaurant near us.",
+          "example_ko": "안나는 우리 근처에 있는 멋진 이탈리아 식당을 추천해 주었다.",
+          "exampleTarget": "Anna recommended a wonderful Italian restaurant near us.",
+          "exampleMeaning": "안나는 우리 근처에 있는 멋진 이탈리아 식당을 추천해 주었다."
         },
         {
           "id": "en_11710",
@@ -70851,14 +70851,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n1",
-          "meaning": "요새",
+          "meaning": "요즘 / 최근에",
           "pronunciation": "[르이트르이]",
           "pron": "[르이트르이]",
           "phonetic": "[르이트르이]",
-          "example_en": "Mr. A lately the ambassador to Korea.",
-          "example_ko": "얼마 전까지 주한 대사였던 A씨.",
-          "exampleTarget": "Mr. A lately the ambassador to Korea.",
-          "exampleMeaning": "얼마 전까지 주한 대사였던 A씨."
+          "example_en": "I haven't seen him lately.",
+          "example_ko": "나는 요즘 그를 보지 못했다.",
+          "exampleTarget": "I haven't seen him lately.",
+          "exampleMeaning": "나는 요즘 그를 보지 못했다."
         },
         {
           "id": "en_11711",
@@ -70868,14 +70868,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "감퇴하는",
+          "meaning": "떨어지는",
           "pronunciation": "[프오르이으]",
           "pron": "[프오르이으]",
           "phonetic": "[프오르이으]",
-          "example_en": "a falling body.",
-          "example_ko": "낙하체.",
-          "exampleTarget": "a falling body.",
-          "exampleMeaning": "낙하체."
+          "example_en": "The leaves are falling from the trees.",
+          "example_ko": "나뭇잎이 나무에서 떨어지고 있다.",
+          "exampleTarget": "The leaves are falling from the trees.",
+          "exampleMeaning": "나뭇잎이 나무에서 떨어지고 있다."
         },
         {
           "id": "en_11712",
@@ -70885,14 +70885,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "부담",
+          "meaning": "책임",
           "pronunciation": "[르이스프아느스어브르어트이]",
           "pron": "[르이스프아느스어브르어트이]",
           "phonetic": "[르이스프아느스어브르어트이]",
-          "example_en": "moral responsibility.",
-          "example_ko": "도의적 책임.",
-          "exampleTarget": "moral responsibility.",
-          "exampleMeaning": "도의적 책임."
+          "example_en": "Taking care of the dog is your responsibility.",
+          "example_ko": "그 개를 돌보는 것은 네 책임이다.",
+          "exampleTarget": "Taking care of the dog is your responsibility.",
+          "exampleMeaning": "그 개를 돌보는 것은 네 책임이다."
         },
         {
           "id": "en_11713",
@@ -70902,7 +70902,7 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "할때마다",
+          "meaning": "~할 때마다",
           "pronunciation": "[흐우에느브어르]",
           "pron": "[흐우에느브어르]",
           "phonetic": "[흐우에느브어르]",
@@ -70923,10 +70923,10 @@
           "pronunciation": "[스오르드발음에주의]",
           "pron": "[스오르드발음에주의]",
           "phonetic": "[스오르드발음에주의]",
-          "example_en": "a court sword.",
-          "example_ko": "예복용 검.",
-          "exampleTarget": "a court sword.",
-          "exampleMeaning": "예복용 검."
+          "example_en": "The knight carried a long sword.",
+          "example_ko": "그 기사는 긴 검을 차고 있었다.",
+          "exampleTarget": "The knight carried a long sword.",
+          "exampleMeaning": "그 기사는 긴 검을 차고 있었다."
         },
         {
           "id": "en_11715",
@@ -70936,7 +70936,7 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "지쳐버린",
+          "meaning": "망친 / 지친 (fuck의 과거형, 속어)",
           "pronunciation": "[프어크트]",
           "pron": "[프어크트]",
           "phonetic": "[프어크트]",
@@ -70953,14 +70953,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "고독하다",
+          "meaning": "외로운",
           "pronunciation": "[르우느르이]",
           "pron": "[르우느르이]",
           "phonetic": "[르우느르이]",
-          "example_en": "a lonely life.",
-          "example_ko": "고독한 생활.",
-          "exampleTarget": "a lonely life.",
-          "exampleMeaning": "고독한 생활."
+          "example_en": "She feels lonely in the big city.",
+          "example_ko": "그녀는 큰 도시에서 외로움을 느낀다.",
+          "exampleTarget": "She feels lonely in the big city.",
+          "exampleMeaning": "그녀는 큰 도시에서 외로움을 느낀다."
         },
         {
           "id": "en_11717",
@@ -70974,10 +70974,10 @@
           "pronunciation": "[흐애프이느이스]",
           "pron": "[흐애프이느이스]",
           "phonetic": "[흐애프이느이스]",
-          "example_en": "bring a person happiness.",
-          "example_ko": "남을 행복하게 해주다.",
-          "exampleTarget": "bring a person happiness.",
-          "exampleMeaning": "남을 행복하게 해주다."
+          "example_en": "Money cannot buy happiness.",
+          "example_ko": "돈으로 행복을 살 수는 없다.",
+          "exampleTarget": "Money cannot buy happiness.",
+          "exampleMeaning": "돈으로 행복을 살 수는 없다."
         },
         {
           "id": "en_11718",
@@ -70987,14 +70987,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "몽롱하다",
+          "meaning": "흐릿한",
           "pronunciation": "[느드이스트으크트]",
           "pron": "[느드이스트으크트]",
           "phonetic": "[느드이스트으크트]",
-          "example_en": "an indistinct image.",
-          "example_ko": "흐릿한 이미지.",
-          "exampleTarget": "an indistinct image.",
-          "exampleMeaning": "흐릿한 이미지."
+          "example_en": "The photo was indistinct and dark.",
+          "example_ko": "그 사진은 흐릿하고 어두웠다.",
+          "exampleTarget": "The photo was indistinct and dark.",
+          "exampleMeaning": "그 사진은 흐릿하고 어두웠다."
         },
         {
           "id": "en_11719",
@@ -71008,10 +71008,10 @@
           "pronunciation": "[프르이드에이]",
           "pron": "[프르이드에이]",
           "phonetic": "[프르이드에이]",
-          "example_en": "Friday the thirteenth13.",
-          "example_ko": "일의 금요일.",
-          "exampleTarget": "Friday the thirteenth13.",
-          "exampleMeaning": "일의 금요일."
+          "example_en": "We will meet again on Friday.",
+          "example_ko": "우리는 금요일에 다시 만날 것이다.",
+          "exampleTarget": "We will meet again on Friday.",
+          "exampleMeaning": "우리는 금요일에 다시 만날 것이다."
         },
         {
           "id": "en_11720",
@@ -71021,14 +71021,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n2",
-          "meaning": "사라지다",
+          "meaning": "사라졌다 (disappear의 과거형)",
           "pronunciation": "[드스어프어르]",
           "pron": "[드스어프어르]",
           "phonetic": "[드스어프어르]",
-          "example_en": "disappear from sight.",
-          "example_ko": "시계에서 사라지다.",
-          "exampleTarget": "disappear from sight.",
-          "exampleMeaning": "시계에서 사라지다."
+          "example_en": "The sun disappeared behind the clouds.",
+          "example_ko": "해가 구름 뒤로 사라졌다.",
+          "exampleTarget": "The sun disappeared behind the clouds.",
+          "exampleMeaning": "해가 구름 뒤로 사라졌다."
         },
         {
           "id": "en_11721",
@@ -71038,14 +71038,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n5",
-          "meaning": "대담",
+          "meaning": "면접 / 인터뷰",
           "pronunciation": "[느트어르브이]",
           "pron": "[느트어르브이]",
           "phonetic": "[느트어르브이]",
-          "example_en": "a man-in-the-street interview.",
-          "example_ko": "가두 인터뷰.",
-          "exampleTarget": "a man-in-the-street interview.",
-          "exampleMeaning": "가두 인터뷰."
+          "example_en": "She has a job interview tomorrow morning.",
+          "example_ko": "그녀는 내일 아침 면접이 있다.",
+          "exampleTarget": "She has a job interview tomorrow morning.",
+          "exampleMeaning": "그녀는 내일 아침 면접이 있다."
         },
         {
           "id": "en_11722",
@@ -71055,14 +71055,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n5",
-          "meaning": "예기하다",
+          "meaning": "기대하는 / 임신한",
           "pronunciation": "[이크스프크트]",
           "pron": "[이크스프크트]",
           "phonetic": "[이크스프크트]",
-          "example_en": "expect to find a good job.",
-          "example_ko": "좋은 일자리를 얻으리라고 생각하다.",
-          "exampleTarget": "expect to find a good job.",
-          "exampleMeaning": "좋은 일자리를 얻으리라고 생각하다."
+          "example_en": "We are expecting many guests tonight.",
+          "example_ko": "우리는 오늘 밤 많은 손님을 기대하고 있다.",
+          "exampleTarget": "We are expecting many guests tonight.",
+          "exampleMeaning": "우리는 오늘 밤 많은 손님을 기대하고 있다."
         },
         {
           "id": "en_11723",
@@ -71089,14 +71089,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n5",
-          "meaning": "숫보기",
+          "meaning": "자기야 / 아가",
           "pronunciation": "[브에이브]",
           "pron": "[브에이브]",
           "phonetic": "[브에이브]",
-          "example_en": "Whatre you doing tonight babe?",
-          "example_ko": "너 오늘밤에 뭐 할 거야?",
-          "exampleTarget": "Whatre you doing tonight babe?",
-          "exampleMeaning": "너 오늘밤에 뭐 할 거야?"
+          "example_en": "What're you doing tonight, babe?",
+          "example_ko": "자기야, 오늘 밤에 뭐 할 거야?",
+          "exampleTarget": "What're you doing tonight, babe?",
+          "exampleMeaning": "자기야, 오늘 밤에 뭐 할 거야?"
         },
         {
           "id": "en_11725",
@@ -71123,14 +71123,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n5",
-          "meaning": "토요",
+          "meaning": "토요일",
           "pronunciation": "[스애트어르드이]",
           "pron": "[스애트어르드이]",
           "phonetic": "[스애트어르드이]",
           "example_en": "We do our shopping on Saturdays.",
-          "example_ko": "우리는 토요일마다 쇼핑을 한다. 부사 토요일에.",
+          "example_ko": "우리는 토요일마다 쇼핑을 한다.",
           "exampleTarget": "We do our shopping on Saturdays.",
-          "exampleMeaning": "우리는 토요일마다 쇼핑을 한다. 부사 토요일에."
+          "exampleMeaning": "우리는 토요일마다 쇼핑을 한다."
         },
         {
           "id": "en_11727",
@@ -71144,10 +71144,10 @@
           "pronunciation": "[르스느트르이]",
           "pron": "[르스느트르이]",
           "phonetic": "[르스느트르이]",
-          "example_en": "recently published autobiography.",
-          "example_ko": "최근에 출판된 자서전.",
-          "exampleTarget": "recently published autobiography.",
-          "exampleMeaning": "최근에 출판된 자서전."
+          "example_en": "I have been very busy recently.",
+          "example_ko": "나는 최근에 아주 바빴다.",
+          "exampleTarget": "I have been very busy recently.",
+          "exampleMeaning": "나는 최근에 아주 바빴다."
         },
         {
           "id": "en_11728",
@@ -71157,14 +71157,14 @@
           "level": "B2",
           "unitId": "unit_117",
           "nodeId": "en_u117_n5",
-          "meaning": "굼뜨다",
+          "meaning": "느리게",
           "pronunciation": "[스르우르이]",
           "pron": "[스르우르이]",
           "phonetic": "[스르우르이]",
-          "example_en": "slowly but surely.",
-          "example_ko": "느리지만 확실하게.",
-          "exampleTarget": "slowly but surely.",
-          "exampleMeaning": "느리지만 확실하게."
+          "example_en": "Please speak more slowly.",
+          "example_ko": "더 천천히 말해 주세요.",
+          "exampleTarget": "Please speak more slowly.",
+          "exampleMeaning": "더 천천히 말해 주세요."
         },
         {
           "id": "en_11729",
@@ -71307,7 +71307,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "가히",
+          "meaning": "쉽게",
           "pronunciation": "[즈이르이]",
           "pron": "[즈이르이]",
           "phonetic": "[즈이르이]",
@@ -71328,10 +71328,10 @@
           "pronunciation": "[드이스크어브어르]",
           "pron": "[드이스크어브어르]",
           "phonetic": "[드이스크어브어르]",
-          "example_en": "discover the New World.",
-          "example_ko": "신세계를 발견하다.",
-          "exampleTarget": "discover the New World.",
-          "exampleMeaning": "신세계를 발견하다."
+          "example_en": "Scientists discovered a new planet.",
+          "example_ko": "과학자들이 새로운 행성을 발견했다.",
+          "exampleTarget": "Scientists discovered a new planet.",
+          "exampleMeaning": "과학자들이 새로운 행성을 발견했다."
         },
         {
           "id": "en_11803",
@@ -71341,14 +71341,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "광기의",
+          "meaning": "미친 / 정신 이상의",
           "pronunciation": "[이느스이느]",
           "pron": "[이느스이느]",
           "phonetic": "[이느스이느]",
-          "example_en": "go insane with rage.",
-          "example_ko": "화가 나서 미치다.",
-          "exampleTarget": "go insane with rage.",
-          "exampleMeaning": "화가 나서 미치다."
+          "example_en": "It is insane to drive without lights.",
+          "example_ko": "불을 켜지 않고 운전하는 것은 미친 짓이다.",
+          "exampleTarget": "It is insane to drive without lights.",
+          "exampleMeaning": "불을 켜지 않고 운전하는 것은 미친 짓이다."
         },
         {
           "id": "en_11804",
@@ -71358,7 +71358,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "성인",
+          "meaning": "샌 (지명 접두어)",
           "pronunciation": "[스애느]",
           "pron": "[스애느]",
           "phonetic": "[스애느]",
@@ -71379,10 +71379,10 @@
           "pronunciation": "[브이스이크어르이]",
           "pron": "[브이스이크어르이]",
           "phonetic": "[브이스이크어르이]",
-          "example_en": "Hes basically nice.",
-          "example_ko": "그는 원래 친절하다.",
-          "exampleTarget": "Hes basically nice.",
-          "exampleMeaning": "그는 원래 친절하다."
+          "example_en": "He's basically a nice person.",
+          "example_ko": "그는 기본적으로 좋은 사람이다.",
+          "exampleTarget": "He's basically a nice person.",
+          "exampleMeaning": "그는 기본적으로 좋은 사람이다."
         },
         {
           "id": "en_11806",
@@ -71392,7 +71392,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "알 (인명)",
+          "meaning": "앨 (인명)",
           "pronunciation": "[어르]",
           "pron": "[어르]",
           "phonetic": "[어르]",
@@ -71409,14 +71409,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "군호",
+          "meaning": "신호",
           "pronunciation": "[스느어르]",
           "pron": "[스느어르]",
           "phonetic": "[스느어르]",
-          "example_en": "a traffic signal.",
-          "example_ko": "교통 신호.",
-          "exampleTarget": "a traffic signal.",
-          "exampleMeaning": "교통 신호."
+          "example_en": "The phone signal is weak here.",
+          "example_ko": "여기는 휴대폰 신호가 약하다.",
+          "exampleTarget": "The phone signal is weak here.",
+          "exampleMeaning": "여기는 휴대폰 신호가 약하다."
         },
         {
           "id": "en_11808",
@@ -71430,10 +71430,10 @@
           "pronunciation": "[느오프]",
           "pron": "[느오프]",
           "phonetic": "[느오프]",
-          "example_en": "Nope nobody saw your wallet on the table.",
-          "example_ko": "아니요 탁자 위에서 당신의 지갑을 본 사람은 없습니다.",
-          "exampleTarget": "Nope nobody saw your wallet on the table.",
-          "exampleMeaning": "아니요 탁자 위에서 당신의 지갑을 본 사람은 없습니다."
+          "example_en": "Nope, nobody saw your wallet on the table.",
+          "example_ko": "아니, 탁자 위에서 네 지갑을 본 사람은 없어.",
+          "exampleTarget": "Nope, nobody saw your wallet on the table.",
+          "exampleMeaning": "아니, 탁자 위에서 네 지갑을 본 사람은 없어."
         },
         {
           "id": "en_11809",
@@ -71443,14 +71443,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n1",
-          "meaning": "러시아의",
+          "meaning": "러시아의 / 러시아어",
           "pronunciation": "[르어쉬어느]",
           "pron": "[르어쉬어느]",
           "phonetic": "[르어쉬어느]",
-          "example_en": "Russian dancing.",
-          "example_ko": "러시아 무용.",
-          "exampleTarget": "Russian dancing.",
-          "exampleMeaning": "러시아 무용."
+          "example_en": "She is studying Russian at the university.",
+          "example_ko": "그녀는 대학에서 러시아어를 공부하고 있다.",
+          "exampleTarget": "She is studying Russian at the university.",
+          "exampleMeaning": "그녀는 대학에서 러시아어를 공부하고 있다."
         },
         {
           "id": "en_11810",
@@ -71464,10 +71464,10 @@
           "pronunciation": "[ohh]",
           "pron": "[ohh]",
           "phonetic": "[ohh]",
-          "example_en": "Ohh now I clearly understand what happened yesterday.",
-          "example_ko": "아 이제 어제 무슨 일이 있었는지 확실히 알겠네요.",
-          "exampleTarget": "Ohh now I clearly understand what happened yesterday.",
-          "exampleMeaning": "아 이제 어제 무슨 일이 있었는지 확실히 알겠네요."
+          "example_en": "Ohh, now I clearly understand what happened yesterday.",
+          "example_ko": "아, 이제 어제 무슨 일이 있었는지 확실히 알겠네요.",
+          "exampleTarget": "Ohh, now I clearly understand what happened yesterday.",
+          "exampleMeaning": "아, 이제 어제 무슨 일이 있었는지 확실히 알겠네요."
         },
         {
           "id": "en_11811",
@@ -71477,7 +71477,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "송달",
+          "meaning": "보내는 / 발송",
           "pronunciation": "[스에느드]",
           "pron": "[스에느드]",
           "phonetic": "[스에느드]",
@@ -71494,14 +71494,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "짝패",
+          "meaning": "친구 / 짝",
           "pronunciation": "[프애르]",
           "pron": "[프애르]",
           "phonetic": "[프애르]",
-          "example_en": "a pen pal.",
-          "example_ko": "펜팔 편지 친구.",
-          "exampleTarget": "a pen pal.",
-          "exampleMeaning": "펜팔 편지 친구."
+          "example_en": "He is my old pal from school.",
+          "example_ko": "그는 내 학교 시절 오랜 친구다.",
+          "exampleTarget": "He is my old pal from school.",
+          "exampleMeaning": "그는 내 학교 시절 오랜 친구다."
         },
         {
           "id": "en_11813",
@@ -71511,7 +71511,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "비행방향",
+          "meaning": "향하는 / 방향",
           "pronunciation": "[흐드이으]",
           "pron": "[흐드이으]",
           "phonetic": "[흐드이으]",
@@ -71528,14 +71528,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "무소식",
+          "meaning": "침묵 / 정적",
           "pronunciation": "[스이르어느스]",
           "pron": "[스이르어느스]",
           "phonetic": "[스이르어느스]",
-          "example_en": "Silence reigned in the cemetery.",
-          "example_ko": "공동 묘지는 정적이 지배하고 있었다.",
-          "exampleTarget": "Silence reigned in the cemetery.",
-          "exampleMeaning": "공동 묘지는 정적이 지배하고 있었다."
+          "example_en": "A long silence followed his question.",
+          "example_ko": "그의 질문 뒤에 긴 침묵이 이어졌다.",
+          "exampleTarget": "A long silence followed his question.",
+          "exampleMeaning": "그의 질문 뒤에 긴 침묵이 이어졌다."
         },
         {
           "id": "en_11815",
@@ -71562,14 +71562,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "접미사규칙",
+          "meaning": "에드 (에드워드의 애칭)",
           "pronunciation": "[ed]",
           "pron": "[ed]",
           "phonetic": "[ed]",
-          "example_en": "The word ended with the letters ed.",
-          "example_ko": "그 단어는 ed 철자로 끝났다.",
-          "exampleTarget": "The word ended with the letters ed.",
-          "exampleMeaning": "그 단어는 ed 철자로 끝났다."
+          "example_en": "Ed is short for Edward.",
+          "example_ko": "에드는 에드워드의 줄임말이다.",
+          "exampleTarget": "Ed is short for Edward.",
+          "exampleMeaning": "에드는 에드워드의 줄임말이다."
         },
         {
           "id": "en_11817",
@@ -71583,10 +71583,10 @@
           "pronunciation": "[느애]",
           "pron": "[느애]",
           "phonetic": "[느애]",
-          "example_en": "Nah I would rather stay home tonight instead.",
-          "example_ko": "아니 나는 오늘 밤 차라리 집에 있을래.",
-          "exampleTarget": "Nah I would rather stay home tonight instead.",
-          "exampleMeaning": "아니 나는 오늘 밤 차라리 집에 있을래."
+          "example_en": "Nah, I'd rather stay home tonight.",
+          "example_ko": "아니, 나는 오늘 밤 차라리 집에 있을래.",
+          "exampleTarget": "Nah, I'd rather stay home tonight.",
+          "exampleMeaning": "아니, 나는 오늘 밤 차라리 집에 있을래."
         },
         {
           "id": "en_11818",
@@ -71613,14 +71613,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "안부",
+          "meaning": "안전",
           "pronunciation": "[스이프트이]",
           "pron": "[스이프트이]",
           "phonetic": "[스이프트이]",
-          "example_en": "traffic safety.",
-          "example_ko": "교통 안전.",
-          "exampleTarget": "traffic safety.",
-          "exampleMeaning": "교통 안전."
+          "example_en": "Safety comes first at this factory.",
+          "example_ko": "이 공장에서는 안전이 최우선이다.",
+          "exampleTarget": "Safety comes first at this factory.",
+          "exampleMeaning": "이 공장에서는 안전이 최우선이다."
         },
         {
           "id": "en_11820",
@@ -71630,7 +71630,7 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n2",
-          "meaning": "숭어",
+          "meaning": "더 열심히 / 더 단단한",
           "pronunciation": "[흐아르드어르]",
           "pron": "[흐아르드어르]",
           "phonetic": "[흐아르드어르]",
@@ -71664,14 +71664,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n5",
-          "meaning": "명시",
+          "meaning": "보여주기 / 상영",
           "pronunciation": "[쉬우이으]",
           "pron": "[쉬우이으]",
           "phonetic": "[쉬우이으]",
-          "example_en": "make a good showing.",
-          "example_ko": "좋은 성과를 거두다.",
-          "exampleTarget": "make a good showing.",
-          "exampleMeaning": "좋은 성과를 거두다."
+          "example_en": "She is showing me her new photos.",
+          "example_ko": "그녀는 나에게 새 사진을 보여주고 있다.",
+          "exampleTarget": "She is showing me her new photos.",
+          "exampleMeaning": "그녀는 나에게 새 사진을 보여주고 있다."
         },
         {
           "id": "en_11823",
@@ -71732,14 +71732,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n5",
-          "meaning": "박진성",
+          "meaning": "현실",
           "pronunciation": "[르이애르어트이]",
           "pron": "[르이애르어트이]",
           "phonetic": "[르이애르어트이]",
-          "example_en": "the reality of God.",
-          "example_ko": "신의 실재.",
-          "exampleTarget": "the reality of God.",
-          "exampleMeaning": "신의 실재."
+          "example_en": "In reality, the job is much harder.",
+          "example_ko": "실제로 그 일은 훨씬 힘들다.",
+          "exampleTarget": "In reality, the job is much harder.",
+          "exampleMeaning": "실제로 그 일은 훨씬 힘들다."
         },
         {
           "id": "en_11827",
@@ -71749,14 +71749,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n5",
-          "meaning": "기필코",
+          "meaning": "이런 / 맙소사 (감탄사)",
           "pronunciation": "[아쉬]",
           "pron": "[아쉬]",
           "phonetic": "[아쉬]",
-          "example_en": "Oh gosh!",
-          "example_ko": "이거 야단났군!",
-          "exampleTarget": "Oh gosh!",
-          "exampleMeaning": "이거 야단났군!"
+          "example_en": "Oh gosh, I forgot my umbrella again.",
+          "example_ko": "이런, 또 우산을 두고 왔네.",
+          "exampleTarget": "Oh gosh, I forgot my umbrella again.",
+          "exampleMeaning": "이런, 또 우산을 두고 왔네."
         },
         {
           "id": "en_11828",
@@ -71800,14 +71800,14 @@
           "level": "B2",
           "unitId": "unit_118",
           "nodeId": "en_u118_n5",
-          "meaning": "일본말의",
+          "meaning": "일본의 / 일본어",
           "pronunciation": "[즈애프어느즈]",
           "pron": "[즈애프어느즈]",
           "phonetic": "[즈애프어느즈]",
-          "example_en": "the Japanese language.",
-          "example_ko": "일본어.",
-          "exampleTarget": "the Japanese language.",
-          "exampleMeaning": "일본어."
+          "example_en": "She is learning Japanese for work.",
+          "example_ko": "그녀는 일 때문에 일본어를 배우고 있다.",
+          "exampleTarget": "She is learning Japanese for work.",
+          "exampleMeaning": "그녀는 일 때문에 일본어를 배우고 있다."
         }
       ],
       "nodes": [
@@ -71916,14 +71916,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n1",
-          "meaning": "선손",
+          "meaning": "더 일찍",
           "pronunciation": "[스느어르]",
           "pron": "[스느어르]",
           "phonetic": "[스느어르]",
-          "example_en": "We should start the project sooner than later.",
-          "example_ko": "우리는 그 프로젝트를 늦기 전에 더 일찍 시작해야 합니다.",
-          "exampleTarget": "We should start the project sooner than later.",
-          "exampleMeaning": "우리는 그 프로젝트를 늦기 전에 더 일찍 시작해야 합니다."
+          "example_en": "We should start the project sooner rather than later.",
+          "example_ko": "우리는 가능하면 더 일찍 프로젝트를 시작해야 한다.",
+          "exampleTarget": "We should start the project sooner rather than later.",
+          "exampleMeaning": "우리는 가능하면 더 일찍 프로젝트를 시작해야 한다."
         },
         {
           "id": "en_11902",
@@ -71950,14 +71950,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n1",
-          "meaning": "숨겨놓다",
+          "meaning": "숨겨진",
           "pronunciation": "[흐드느]",
           "pron": "[흐드느]",
           "phonetic": "[흐드느]",
-          "example_en": "a hidden tax.",
-          "example_ko": "간접세.",
-          "exampleTarget": "a hidden tax.",
-          "exampleMeaning": "간접세."
+          "example_en": "There is a hidden camera in the room.",
+          "example_ko": "그 방에는 숨겨진 카메라가 있다.",
+          "exampleTarget": "There is a hidden camera in the room.",
+          "exampleMeaning": "그 방에는 숨겨진 카메라가 있다."
         },
         {
           "id": "en_11904",
@@ -71984,14 +71984,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n1",
-          "meaning": "손수",
+          "meaning": "개인적으로",
           "pronunciation": "[프어르스어느어르이]",
           "pron": "[프어르스어느어르이]",
           "phonetic": "[프어르스어느어르이]",
-          "example_en": "Personally Im not convinced hes the right man for the job.",
-          "example_ko": "나로서는 그가 그 일에 적임자라는 확신이 서지 않습니다 .",
-          "exampleTarget": "Personally Im not convinced hes the right man for the job.",
-          "exampleMeaning": "나로서는 그가 그 일에 적임자라는 확신이 서지 않습니다 ."
+          "example_en": "Personally, I'm not convinced he's the right man for the job.",
+          "example_ko": "개인적으로 나는 그가 그 일에 적임자라는 확신이 서지 않는다.",
+          "exampleTarget": "Personally, I'm not convinced he's the right man for the job.",
+          "exampleMeaning": "개인적으로 나는 그가 그 일에 적임자라는 확신이 서지 않는다."
         },
         {
           "id": "en_11906",
@@ -72005,10 +72005,10 @@
           "pronunciation": "[아르트이스트]",
           "pron": "[아르트이스트]",
           "phonetic": "[아르트이스트]",
-          "example_en": "a professional artist.",
-          "example_ko": "전문 예술가.",
-          "exampleTarget": "a professional artist.",
-          "exampleMeaning": "전문 예술가."
+          "example_en": "She is a talented artist.",
+          "example_ko": "그녀는 재능 있는 예술가다.",
+          "exampleTarget": "She is a talented artist.",
+          "exampleMeaning": "그녀는 재능 있는 예술가다."
         },
         {
           "id": "en_11907",
@@ -72022,10 +72022,10 @@
           "pronunciation": "[이크스이트이으]",
           "pron": "[이크스이트이으]",
           "phonetic": "[이크스이트이으]",
-          "example_en": "an exciting trip.",
-          "example_ko": "아주 신나는 여행.",
-          "exampleTarget": "an exciting trip.",
-          "exampleMeaning": "아주 신나는 여행."
+          "example_en": "The final match was really exciting.",
+          "example_ko": "결승전은 정말 흥미진진했다.",
+          "exampleTarget": "The final match was really exciting.",
+          "exampleMeaning": "결승전은 정말 흥미진진했다."
         },
         {
           "id": "en_11908",
@@ -72052,14 +72052,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n1",
-          "meaning": "값비싸다",
+          "meaning": "비싼",
           "pronunciation": "[이크스프느스이브]",
           "pron": "[이크스프느스이브]",
           "phonetic": "[이크스프느스이브]",
-          "example_en": "an expensive mode of living.",
-          "example_ko": "사치스러운 생활 양식.",
-          "exampleTarget": "an expensive mode of living.",
-          "exampleMeaning": "사치스러운 생활 양식."
+          "example_en": "That watch is too expensive for me.",
+          "example_ko": "그 시계는 나에게 너무 비싸다.",
+          "exampleTarget": "That watch is too expensive for me.",
+          "exampleMeaning": "그 시계는 나에게 너무 비싸다."
         },
         {
           "id": "en_11910",
@@ -72107,10 +72107,10 @@
           "pronunciation": "[르어브어르]",
           "pron": "[르어브어르]",
           "phonetic": "[르어브어르]",
-          "example_en": "a beautiful lover.",
-          "example_ko": "섹스 테크닉이 능숙한 사람.",
-          "exampleTarget": "a beautiful lover.",
-          "exampleMeaning": "섹스 테크닉이 능숙한 사람."
+          "example_en": "She is a great lover of classical music.",
+          "example_ko": "그녀는 클래식 음악을 아주 좋아하는 사람이다.",
+          "exampleTarget": "She is a great lover of classical music.",
+          "exampleMeaning": "그녀는 클래식 음악을 아주 좋아하는 사람이다."
         },
         {
           "id": "en_11913",
@@ -72137,14 +72137,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "발육",
+          "meaning": "자라는 / 늘어나는",
           "pronunciation": "[르우이으]",
           "pron": "[르우이으]",
           "phonetic": "[르우이으]",
-          "example_en": "her growing reputation as a dancer.",
-          "example_ko": "무용가로서 높아지고 있는 그녀의 명성.",
-          "exampleTarget": "her growing reputation as a dancer.",
-          "exampleMeaning": "무용가로서 높아지고 있는 그녀의 명성."
+          "example_en": "Business is growing fast this year.",
+          "example_ko": "올해 사업이 빠르게 성장하고 있다.",
+          "exampleTarget": "Business is growing fast this year.",
+          "exampleMeaning": "올해 사업이 빠르게 성장하고 있다."
         },
         {
           "id": "en_11915",
@@ -72154,14 +72154,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "임자",
+          "meaning": "주인 / 소유자",
           "pronunciation": "[우느어르]",
           "pron": "[우느어르]",
           "phonetic": "[우느어르]",
-          "example_en": "an owner of lost property.",
-          "example_ko": "분실물의 임자.",
-          "exampleTarget": "an owner of lost property.",
-          "exampleMeaning": "분실물의 임자."
+          "example_en": "The owner of the shop is very kind.",
+          "example_ko": "그 가게 주인은 아주 친절하다.",
+          "exampleTarget": "The owner of the shop is very kind.",
+          "exampleMeaning": "그 가게 주인은 아주 친절하다."
         },
         {
           "id": "en_11916",
@@ -72171,14 +72171,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "경적",
+          "meaning": "삐 소리",
           "pronunciation": "[브이프]",
           "pron": "[브이프]",
           "phonetic": "[브이프]",
-          "example_en": "Please leave a message after the beep.",
-          "example_ko": "발신음 후에 용건을 말하시오 .",
-          "exampleTarget": "Please leave a message after the beep.",
-          "exampleMeaning": "발신음 후에 용건을 말하시오 ."
+          "example_en": "The broken smoke alarm kept beeping all night.",
+          "example_ko": "고장 난 화재 경보기가 밤새 삐 소리를 냈다.",
+          "exampleTarget": "The broken smoke alarm kept beeping all night.",
+          "exampleMeaning": "고장 난 화재 경보기가 밤새 삐 소리를 냈다."
         },
         {
           "id": "en_11917",
@@ -72188,7 +72188,7 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "날짜기입",
+          "meaning": "데이트 / 연애",
           "pronunciation": "[드이트이으]",
           "pron": "[드이트이으]",
           "phonetic": "[드이트이으]",
@@ -72205,7 +72205,7 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "성녀",
+          "meaning": "산타클로스",
           "pronunciation": "[스애느트어]",
           "pron": "[스애느트어]",
           "phonetic": "[스애느트어]",
@@ -72239,14 +72239,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n2",
-          "meaning": "단골",
+          "meaning": "연결 / 관련",
           "pronunciation": "[크어느크쉬어느]",
           "pron": "[크어느크쉬어느]",
           "phonetic": "[크어느크쉬어느]",
-          "example_en": "the connection between crime and poverty.",
-          "example_ko": "범죄와 빈곤의 관련성.",
-          "exampleTarget": "the connection between crime and poverty.",
-          "exampleMeaning": "범죄와 빈곤의 관련성."
+          "example_en": "There is a clear connection between the two events.",
+          "example_ko": "그 두 사건 사이에는 분명한 연관이 있다.",
+          "exampleTarget": "There is a clear connection between the two events.",
+          "exampleMeaning": "그 두 사건 사이에는 분명한 연관이 있다."
         },
         {
           "id": "en_11921",
@@ -72256,14 +72256,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n5",
-          "meaning": "보좌의",
+          "meaning": "조수 / 비서",
           "pronunciation": "[어스트어느트]",
           "pron": "[어스트어느트]",
           "phonetic": "[어스트어느트]",
-          "example_en": "an assistant to the president.",
-          "example_ko": "회장 보좌역.",
-          "exampleTarget": "an assistant to the president.",
-          "exampleMeaning": "회장 보좌역."
+          "example_en": "She works as an assistant to the director.",
+          "example_ko": "그녀는 이사의 비서로 일한다.",
+          "exampleTarget": "She works as an assistant to the director.",
+          "exampleMeaning": "그녀는 이사의 비서로 일한다."
         },
         {
           "id": "en_11922",
@@ -72273,14 +72273,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n5",
-          "meaning": "호통",
+          "meaning": "소리치기",
           "pronunciation": "[이에르]",
           "pron": "[이에르]",
           "phonetic": "[이에르]",
-          "example_en": "yell for help.",
-          "example_ko": "큰 소리로 도움을 청하다.",
-          "exampleTarget": "yell for help.",
-          "exampleMeaning": "큰 소리로 도움을 청하다."
+          "example_en": "The coach is yelling at the players.",
+          "example_ko": "코치가 선수들에게 소리치고 있다.",
+          "exampleTarget": "The coach is yelling at the players.",
+          "exampleMeaning": "코치가 선수들에게 소리치고 있다."
         },
         {
           "id": "en_11923",
@@ -72294,10 +72294,10 @@
           "pronunciation": "[프이느트이으]",
           "pron": "[프이느트이으]",
           "phonetic": "[프이느트이으]",
-          "example_en": "a painting of Marys.",
-          "example_ko": "메리가 그린 그림.",
-          "exampleTarget": "a painting of Marys.",
-          "exampleMeaning": "메리가 그린 그림."
+          "example_en": "She is painting the kitchen wall.",
+          "example_ko": "그녀는 부엌 벽에 페인트를 칠하고 있다.",
+          "exampleTarget": "She is painting the kitchen wall.",
+          "exampleMeaning": "그녀는 부엌 벽에 페인트를 칠하고 있다."
         },
         {
           "id": "en_11924",
@@ -72375,14 +72375,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n5",
-          "meaning": "지적",
+          "meaning": "전문적인 / 직업의",
           "pronunciation": "[프르어프쉬어느르]",
           "pron": "[프르어프쉬어느르]",
           "phonetic": "[프르어프쉬어느르]",
-          "example_en": "professional jealousy.",
-          "example_ko": "동업자끼리의 질시.",
-          "exampleTarget": "professional jealousy.",
-          "exampleMeaning": "동업자끼리의 질시."
+          "example_en": "He is a professional photographer.",
+          "example_ko": "그는 전문 사진작가다.",
+          "exampleTarget": "He is a professional photographer.",
+          "exampleMeaning": "그는 전문 사진작가다."
         },
         {
           "id": "en_11929",
@@ -72409,14 +72409,14 @@
           "level": "B2",
           "unitId": "unit_119",
           "nodeId": "en_u119_n5",
-          "meaning": "미덕",
+          "meaning": "선함 / 세상에 (감탄)",
           "pronunciation": "[드느이스]",
           "pron": "[드느이스]",
           "phonetic": "[드느이스]",
-          "example_en": "the goodness of man.",
-          "example_ko": "인간의 선량함.",
-          "exampleTarget": "the goodness of man.",
-          "exampleMeaning": "인간의 선량함."
+          "example_en": "I believe in the goodness of people.",
+          "example_ko": "나는 사람들의 선함을 믿는다.",
+          "exampleTarget": "I believe in the goodness of people.",
+          "exampleMeaning": "나는 사람들의 선함을 믿는다."
         }
       ],
       "nodes": [
@@ -72546,10 +72546,10 @@
           "pronunciation": "[이어르어프]",
           "pron": "[이어르어프]",
           "phonetic": "[이어르어프]",
-          "example_en": "go into Europe EU.",
-          "example_ko": "의 가맹국이 된다.",
-          "exampleTarget": "go into Europe EU.",
-          "exampleMeaning": "의 가맹국이 된다."
+          "example_en": "They traveled across Europe by train.",
+          "example_ko": "그들은 기차로 유럽을 여행했다.",
+          "exampleTarget": "They traveled across Europe by train.",
+          "exampleMeaning": "그들은 기차로 유럽을 여행했다."
         },
         {
           "id": "en_12003",
@@ -72563,10 +72563,10 @@
           "pronunciation": "[므므어르이]",
           "pron": "[므므어르이]",
           "phonetic": "[므므어르이]",
-          "example_en": "a photographic memory.",
-          "example_ko": "사진과 같이 정확한 기억.",
-          "exampleTarget": "a photographic memory.",
-          "exampleMeaning": "사진과 같이 정확한 기억."
+          "example_en": "I have happy memories of my childhood.",
+          "example_ko": "나는 어린 시절의 행복한 기억을 가지고 있다.",
+          "exampleTarget": "I have happy memories of my childhood.",
+          "exampleMeaning": "나는 어린 시절의 행복한 기억을 가지고 있다."
         },
         {
           "id": "en_12004",
@@ -72597,10 +72597,10 @@
           "pronunciation": "[브아이]",
           "pron": "[브아이]",
           "phonetic": "[브아이]",
-          "example_en": "buy a thing cheap.",
-          "example_ko": "물건을 싸게 사다.",
-          "exampleTarget": "buy a thing cheap.",
-          "exampleMeaning": "물건을 싸게 사다."
+          "example_en": "She is buying a gift for her mother.",
+          "example_ko": "그녀는 어머니를 위한 선물을 사고 있다.",
+          "exampleTarget": "She is buying a gift for her mother.",
+          "exampleMeaning": "그녀는 어머니를 위한 선물을 사고 있다."
         },
         {
           "id": "en_12006",
@@ -72631,10 +72631,10 @@
           "pronunciation": "[르이어르]",
           "pron": "[르이어르]",
           "phonetic": "[르이어르]",
-          "example_en": "a bad liar.",
-          "example_ko": "거짓말에 서투른 사람.",
-          "exampleTarget": "a bad liar.",
-          "exampleMeaning": "거짓말에 서투른 사람."
+          "example_en": "He is a liar and nobody trusts him.",
+          "example_ko": "그는 거짓말쟁이라 아무도 그를 믿지 않는다.",
+          "exampleTarget": "He is a liar and nobody trusts him.",
+          "exampleMeaning": "그는 거짓말쟁이라 아무도 그를 믿지 않는다."
         },
         {
           "id": "en_12008",
@@ -72682,10 +72682,10 @@
           "pronunciation": "[이느크르드이으]",
           "pron": "[이느크르드이으]",
           "phonetic": "[이느크르드이으]",
-          "example_en": "an international group including two Americans five Chinese and three Koreans.",
-          "example_ko": "미국인 2명 중국인 5명 한국인 3명을 포함한 국제적 그룹.",
-          "exampleTarget": "an international group including two Americans five Chinese and three Koreans.",
-          "exampleMeaning": "미국인 2명 중국인 5명 한국인 3명을 포함한 국제적 그룹."
+          "example_en": "Everyone, including the children, enjoyed the trip.",
+          "example_ko": "아이들을 포함해 모두가 그 여행을 즐겼다.",
+          "exampleTarget": "Everyone, including the children, enjoyed the trip.",
+          "exampleMeaning": "아이들을 포함해 모두가 그 여행을 즐겼다."
         },
         {
           "id": "en_12011",
@@ -72695,14 +72695,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "각축",
+          "meaning": "경쟁 / 대회",
           "pronunciation": "[크아므프어트쉬어느]",
           "pron": "[크아므프어트쉬어느]",
           "phonetic": "[크아므프어트쉬어느]",
-          "example_en": "the competition for good marks.",
-          "example_ko": "좋은 성적을 거두기 위한 경쟁.",
-          "exampleTarget": "the competition for good marks.",
-          "exampleMeaning": "좋은 성적을 거두기 위한 경쟁."
+          "example_en": "She won first prize in the singing competition.",
+          "example_ko": "그녀는 노래 대회에서 일등상을 받았다.",
+          "exampleTarget": "She won first prize in the singing competition.",
+          "exampleMeaning": "그녀는 노래 대회에서 일등상을 받았다."
         },
         {
           "id": "en_12012",
@@ -72716,10 +72716,10 @@
           "pronunciation": "[스므이스]",
           "pron": "[스므이스]",
           "phonetic": "[스므이스]",
-          "example_en": "Mr Smith teaches world history at our highschool.",
-          "example_ko": "스미스 선생님은 우리 고등학교에서 세계사를 가르치십니다.",
-          "exampleTarget": "Mr Smith teaches world history at our highschool.",
-          "exampleMeaning": "스미스 선생님은 우리 고등학교에서 세계사를 가르치십니다."
+          "example_en": "Mr. Smith teaches world history at our high school.",
+          "example_ko": "스미스 선생님은 우리 고등학교에서 세계사를 가르치신다.",
+          "exampleTarget": "Mr. Smith teaches world history at our high school.",
+          "exampleMeaning": "스미스 선생님은 우리 고등학교에서 세계사를 가르치신다."
         },
         {
           "id": "en_12013",
@@ -72729,7 +72729,7 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "계획되다",
+          "meaning": "계획했다 / 계획된",
           "pronunciation": "[프르애느드]",
           "pron": "[프르애느드]",
           "phonetic": "[프르애느드]",
@@ -72763,7 +72763,7 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "구멍뚫기",
+          "meaning": "지루한",
           "pronunciation": "[브오르이으]",
           "pron": "[브오르이으]",
           "phonetic": "[브오르이으]",
@@ -72780,14 +72780,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "경계",
+          "meaning": "경고",
           "pronunciation": "[우오르느이으]",
           "pron": "[우오르느이으]",
           "phonetic": "[우오르느이으]",
-          "example_en": "a hurricane warning.",
-          "example_ko": "허리케인 경보.",
-          "exampleTarget": "a hurricane warning.",
-          "exampleMeaning": "허리케인 경보."
+          "example_en": "He ignored the warning and went out.",
+          "example_ko": "그는 경고를 무시하고 밖으로 나갔다.",
+          "exampleTarget": "He ignored the warning and went out.",
+          "exampleMeaning": "그는 경고를 무시하고 밖으로 나갔다."
         },
         {
           "id": "en_12017",
@@ -72797,7 +72797,7 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "노킹",
+          "meaning": "두드리는 / 노크",
           "pronunciation": "[느아크이으]",
           "pron": "[느아크이으]",
           "phonetic": "[느아크이으]",
@@ -72848,14 +72848,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n2",
-          "meaning": "내리다",
+          "meaning": "더 낮은 / 내리다",
           "pronunciation": "[르우어르]",
           "pron": "[르우어르]",
           "phonetic": "[르우어르]",
-          "example_en": "lower a window shade.",
-          "example_ko": "블라인드를 내리다.",
-          "exampleTarget": "lower a window shade.",
-          "exampleMeaning": "블라인드를 내리다."
+          "example_en": "Please lower your voice in the library.",
+          "example_ko": "도서관에서는 목소리를 낮춰 주세요.",
+          "exampleTarget": "Please lower your voice in the library.",
+          "exampleMeaning": "도서관에서는 목소리를 낮춰 주세요."
         },
         {
           "id": "en_12021",
@@ -72865,14 +72865,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n5",
-          "meaning": "꽁꽁",
+          "meaning": "신음하는",
           "pronunciation": "[르오느]",
           "pron": "[르오느]",
           "phonetic": "[르오느]",
-          "example_en": "give a groan of dismay.",
-          "example_ko": "낙심하여 신음 소리를 내다.",
-          "exampleTarget": "give a groan of dismay.",
-          "exampleMeaning": "낙심하여 신음 소리를 내다."
+          "example_en": "He was groaning in pain after the fall.",
+          "example_ko": "그는 넘어진 뒤 통증에 신음하고 있었다.",
+          "exampleTarget": "He was groaning in pain after the fall.",
+          "exampleMeaning": "그는 넘어진 뒤 통증에 신음하고 있었다."
         },
         {
           "id": "en_12022",
@@ -72899,14 +72899,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n5",
-          "meaning": "아래층",
+          "meaning": "아래층에",
           "pronunciation": "[드우느스트에어르즈]",
           "pron": "[드우느스트에어르즈]",
           "phonetic": "[드우느스트에어르즈]",
-          "example_en": "go downstairs.",
-          "example_ko": "아래층에 내려가다.",
-          "exampleTarget": "go downstairs.",
-          "exampleMeaning": "아래층에 내려가다."
+          "example_en": "The kitchen is downstairs.",
+          "example_ko": "부엌은 아래층에 있다.",
+          "exampleTarget": "The kitchen is downstairs.",
+          "exampleMeaning": "부엌은 아래층에 있다."
         },
         {
           "id": "en_12024",
@@ -72916,14 +72916,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n5",
-          "meaning": "고등의",
+          "meaning": "더 높은",
           "pronunciation": "[흐이어르]",
           "pron": "[흐이어르]",
           "phonetic": "[흐이어르]",
-          "example_en": "higher mathematics.",
-          "example_ko": "고등 수학.",
-          "exampleTarget": "higher mathematics.",
-          "exampleMeaning": "고등 수학."
+          "example_en": "This building is higher than that one.",
+          "example_ko": "이 건물은 저 건물보다 높다.",
+          "exampleTarget": "This building is higher than that one.",
+          "exampleMeaning": "이 건물은 저 건물보다 높다."
         },
         {
           "id": "en_12025",
@@ -72933,14 +72933,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n5",
-          "meaning": "연소",
+          "meaning": "타는 / 불타는",
           "pronunciation": "[브어르느이으]",
           "pron": "[브어르느이으]",
           "phonetic": "[브어르느이으]",
-          "example_en": "burning hot water.",
-          "example_ko": "열탕.",
-          "exampleTarget": "burning hot water.",
-          "exampleMeaning": "열탕."
+          "example_en": "The fire is burning brightly.",
+          "example_ko": "불이 환하게 타고 있다.",
+          "exampleTarget": "The fire is burning brightly.",
+          "exampleMeaning": "불이 환하게 타고 있다."
         },
         {
           "id": "en_12026",
@@ -72954,10 +72954,10 @@
           "pronunciation": "[애르이스]",
           "pron": "[애르이스]",
           "phonetic": "[애르이스]",
-          "example_en": "Alice found her missing car keys under sofa.",
-          "example_ko": "앨리스는 소파 밑에서 잃어버린 차 열쇠를 찾았습니다.",
-          "exampleTarget": "Alice found her missing car keys under sofa.",
-          "exampleMeaning": "앨리스는 소파 밑에서 잃어버린 차 열쇠를 찾았습니다."
+          "example_en": "Alice found her missing car keys under the sofa.",
+          "example_ko": "앨리스는 소파 밑에서 잃어버린 차 열쇠를 찾았다.",
+          "exampleTarget": "Alice found her missing car keys under the sofa.",
+          "exampleMeaning": "앨리스는 소파 밑에서 잃어버린 차 열쇠를 찾았다."
         },
         {
           "id": "en_12027",
@@ -72971,9 +72971,9 @@
           "pronunciation": "[르오느]",
           "pron": "[르오느]",
           "phonetic": "[르오느]",
-          "example_en": "A grown man wouldnt do things like that.",
+          "example_en": "A grown man wouldn't do things like that.",
           "example_ko": "어른은 그런 일은 하지 않는다.",
-          "exampleTarget": "A grown man wouldnt do things like that.",
+          "exampleTarget": "A grown man wouldn't do things like that.",
           "exampleMeaning": "어른은 그런 일은 하지 않는다."
         },
         {
@@ -73005,10 +73005,10 @@
           "pronunciation": "[이느쉬어르어느스]",
           "pron": "[이느쉬어르어느스]",
           "phonetic": "[이느쉬어르어느스]",
-          "example_en": "insurance against loss by fire.",
-          "example_ko": "화재로 인한 손해에 대한 보험.",
-          "exampleTarget": "insurance against loss by fire.",
-          "exampleMeaning": "화재로 인한 손해에 대한 보험."
+          "example_en": "He bought insurance for his new car.",
+          "example_ko": "그는 새 차에 보험을 들었다.",
+          "exampleTarget": "He bought insurance for his new car.",
+          "exampleMeaning": "그는 새 차에 보험을 들었다."
         },
         {
           "id": "en_12030",
@@ -73018,14 +73018,14 @@
           "level": "B2",
           "unitId": "unit_120",
           "nodeId": "en_u120_n5",
-          "meaning": "당략의",
+          "meaning": "정치의 / 정치적인",
           "pronunciation": "[프어르트이크어르]",
           "pron": "[프어르트이크어르]",
           "phonetic": "[프어르트이크어르]",
-          "example_en": "political theory.",
-          "example_ko": "정치학 이론.",
-          "exampleTarget": "political theory.",
-          "exampleMeaning": "정치학 이론."
+          "example_en": "They discussed the political situation.",
+          "example_ko": "그들은 정치 상황에 대해 논의했다.",
+          "exampleTarget": "They discussed the political situation.",
+          "exampleMeaning": "그들은 정치 상황에 대해 논의했다."
         }
       ],
       "nodes": [
@@ -73134,14 +73134,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "경기자",
+          "meaning": "선수 / 경기자",
           "pronunciation": "[프르이어르]",
           "pron": "[프르이어르]",
           "phonetic": "[프르이어르]",
-          "example_en": "a football player.",
-          "example_ko": "축구 선수.",
-          "exampleTarget": "a football player.",
-          "exampleMeaning": "축구 선수."
+          "example_en": "He is the best player on the team.",
+          "example_ko": "그는 팀에서 최고의 선수다.",
+          "exampleTarget": "He is the best player on the team.",
+          "exampleMeaning": "그는 팀에서 최고의 선수다."
         },
         {
           "id": "en_12102",
@@ -73172,10 +73172,10 @@
           "pronunciation": "[프우트오]",
           "pron": "[프우트오]",
           "phonetic": "[프우트오]",
-          "example_en": "take a photo.",
-          "example_ko": "사진을 찍다 .",
-          "exampleTarget": "take a photo.",
-          "exampleMeaning": "사진을 찍다 ."
+          "example_en": "She showed me photos from her trip.",
+          "example_ko": "그녀는 나에게 여행 사진을 보여주었다.",
+          "exampleTarget": "She showed me photos from her trip.",
+          "exampleMeaning": "그녀는 나에게 여행 사진을 보여주었다."
         },
         {
           "id": "en_12104",
@@ -73185,14 +73185,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "성명",
+          "meaning": "성명 / 진술",
           "pronunciation": "[스트이트므어느트]",
           "pron": "[스트이트므어느트]",
           "phonetic": "[스트이트므어느트]",
-          "example_en": "a statement that the contract is illegal.",
-          "example_ko": "그 계약이 위법이라는 성명.",
-          "exampleTarget": "a statement that the contract is illegal.",
-          "exampleMeaning": "그 계약이 위법이라는 성명."
+          "example_en": "The police released a short statement.",
+          "example_ko": "경찰은 짧은 성명을 발표했다.",
+          "exampleTarget": "The police released a short statement.",
+          "exampleMeaning": "경찰은 짧은 성명을 발표했다."
         },
         {
           "id": "en_12105",
@@ -73202,14 +73202,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "나이",
+          "meaning": "더 어린",
           "pronunciation": "[이어으어르]",
           "pron": "[이어으어르]",
           "phonetic": "[이어으어르]",
-          "example_en": "the younger generation.",
-          "example_ko": "젊은 세대 청년층.",
-          "exampleTarget": "the younger generation.",
-          "exampleMeaning": "젊은 세대 청년층."
+          "example_en": "My younger sister is still in school.",
+          "example_ko": "내 여동생은 아직 학교에 다닌다.",
+          "exampleTarget": "My younger sister is still in school.",
+          "exampleMeaning": "내 여동생은 아직 학교에 다닌다."
         },
         {
           "id": "en_12106",
@@ -73219,7 +73219,7 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "도자기의",
+          "meaning": "중국 / 도자기",
           "pronunciation": "[츠이느어]",
           "pron": "[츠이느어]",
           "phonetic": "[츠이느어]",
@@ -73253,7 +73253,7 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "발광",
+          "meaning": "이끌었다 (lead의 과거형)",
           "pronunciation": "[르에드]",
           "pron": "[르에드]",
           "phonetic": "[르에드]",
@@ -73270,14 +73270,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "뿔",
+          "meaning": "뿔 / 경적",
           "pronunciation": "[흐오르느]",
           "pron": "[흐오르느]",
           "phonetic": "[흐오르느]",
-          "example_en": "get on the horn.",
-          "example_ko": "전화를 걸다.",
-          "exampleTarget": "get on the horn.",
-          "exampleMeaning": "전화를 걸다."
+          "example_en": "The driver sounded his horn twice.",
+          "example_ko": "그 운전자는 경적을 두 번 울렸다.",
+          "exampleTarget": "The driver sounded his horn twice.",
+          "exampleMeaning": "그 운전자는 경적을 두 번 울렸다."
         },
         {
           "id": "en_12110",
@@ -73287,7 +73287,7 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n1",
-          "meaning": "필경에는",
+          "meaning": "결국 / 마침내",
           "pronunciation": "[이브느츠우어르이]",
           "pron": "[이브느츠우어르이]",
           "phonetic": "[이브느츠우어르이]",
@@ -73304,14 +73304,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n2",
-          "meaning": "낯을",
+          "meaning": "부끄러운",
           "pronunciation": "[어쉬이므드]",
           "pron": "[어쉬이므드]",
           "phonetic": "[어쉬이므드]",
-          "example_en": "be ashamed for a person.",
-          "example_ko": "어떤 사람의 일로 창피하게 여기다.",
-          "exampleTarget": "be ashamed for a person.",
-          "exampleMeaning": "어떤 사람의 일로 창피하게 여기다."
+          "example_en": "He was ashamed of his rude words.",
+          "example_ko": "그는 자신의 무례한 말을 부끄러워했다.",
+          "exampleTarget": "He was ashamed of his rude words.",
+          "exampleMeaning": "그는 자신의 무례한 말을 부끄러워했다."
         },
         {
           "id": "en_12112",
@@ -73342,10 +73342,10 @@
           "pronunciation": "[드이트어]",
           "pron": "[드이트어]",
           "phonetic": "[드이트어]",
-          "example_en": "hard data.",
-          "example_ko": "확실한 데이터.",
-          "exampleTarget": "hard data.",
-          "exampleMeaning": "확실한 데이터."
+          "example_en": "The data shows a clear increase.",
+          "example_ko": "그 데이터는 분명한 증가를 보여준다.",
+          "exampleTarget": "The data shows a clear increase.",
+          "exampleMeaning": "그 데이터는 분명한 증가를 보여준다."
         },
         {
           "id": "en_12114",
@@ -73372,14 +73372,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n2",
-          "meaning": "양수",
+          "meaning": "긍정적인 / 확실한",
           "pronunciation": "[프아즈어트이브]",
           "pron": "[프아즈어트이브]",
           "phonetic": "[프아즈어트이브]",
-          "example_en": "positive proof.",
-          "example_ko": "확증.",
-          "exampleTarget": "positive proof.",
-          "exampleMeaning": "확증."
+          "example_en": "Try to keep a positive attitude.",
+          "example_ko": "긍정적인 태도를 유지하도록 해라.",
+          "exampleTarget": "Try to keep a positive attitude.",
+          "exampleMeaning": "긍정적인 태도를 유지하도록 해라."
         },
         {
           "id": "en_12116",
@@ -73393,10 +73393,10 @@
           "pronunciation": "[어트어르느이]",
           "pron": "[어트어르느이]",
           "phonetic": "[어트어르느이]",
-          "example_en": "a letter of attorney.",
-          "example_ko": "위임장.",
-          "exampleTarget": "a letter of attorney.",
-          "exampleMeaning": "위임장."
+          "example_en": "She hired an attorney for the case.",
+          "example_ko": "그녀는 그 사건을 위해 변호사를 선임했다.",
+          "exampleTarget": "She hired an attorney for the case.",
+          "exampleMeaning": "그녀는 그 사건을 위해 변호사를 선임했다."
         },
         {
           "id": "en_12117",
@@ -73406,14 +73406,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n2",
-          "meaning": "방면",
+          "meaning": "방향",
           "pronunciation": "[드이르크쉬어느]",
           "pron": "[드이르크쉬어느]",
           "phonetic": "[드이르크쉬어느]",
-          "example_en": "in the opposite direction.",
-          "example_ko": "반대 방향에.",
-          "exampleTarget": "in the opposite direction.",
-          "exampleMeaning": "반대 방향에."
+          "example_en": "We walked in the opposite direction.",
+          "example_ko": "우리는 반대 방향으로 걸었다.",
+          "exampleTarget": "We walked in the opposite direction.",
+          "exampleMeaning": "우리는 반대 방향으로 걸었다."
         },
         {
           "id": "en_12118",
@@ -73427,10 +73427,10 @@
           "pronunciation": "[프애므어르이]",
           "pron": "[프애므어르이]",
           "phonetic": "[프애므어르이]",
-          "example_en": "a family of two.",
-          "example_ko": "부부 두 사람만의 가정.",
-          "exampleTarget": "a family of two.",
-          "exampleMeaning": "부부 두 사람만의 가정."
+          "example_en": "Many families live in this building.",
+          "example_ko": "많은 가족이 이 건물에 산다.",
+          "exampleTarget": "Many families live in this building.",
+          "exampleMeaning": "많은 가족이 이 건물에 산다."
         },
         {
           "id": "en_12119",
@@ -73461,10 +73461,10 @@
           "pronunciation": "[르오크이쉬어느]",
           "pron": "[르오크이쉬어느]",
           "phonetic": "[르오크이쉬어느]",
-          "example_en": "an attractive location for a camp.",
-          "example_ko": "캠프하기에 안성맞춤인 장소.",
-          "exampleTarget": "an attractive location for a camp.",
-          "exampleMeaning": "캠프하기에 안성맞춤인 장소."
+          "example_en": "The shop is in a good location.",
+          "example_ko": "그 가게는 좋은 위치에 있다.",
+          "exampleTarget": "The shop is in a good location.",
+          "exampleMeaning": "그 가게는 좋은 위치에 있다."
         },
         {
           "id": "en_12121",
@@ -73491,14 +73491,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "구제",
+          "meaning": "절약 / 저축",
           "pronunciation": "[스이브이으]",
           "pron": "[스이브이으]",
           "phonetic": "[스이브이으]",
-          "example_en": "a saving virtue.",
-          "example_ko": "다른 결점을 메우고도 남는 장점.",
-          "exampleTarget": "a saving virtue.",
-          "exampleMeaning": "다른 결점을 메우고도 남는 장점."
+          "example_en": "Saving money every month is important.",
+          "example_ko": "매달 돈을 저축하는 것은 중요하다.",
+          "exampleTarget": "Saving money every month is important.",
+          "exampleMeaning": "매달 돈을 저축하는 것은 중요하다."
         },
         {
           "id": "en_12123",
@@ -73525,14 +73525,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "바꾸다",
+          "meaning": "바꾸는 / 변하는",
           "pronunciation": "[츠에이느즈]",
           "pron": "[츠에이느즈]",
           "phonetic": "[츠에이느즈]",
-          "example_en": "change ones character.",
-          "example_ko": "성격을 바꾸다.",
-          "exampleTarget": "change ones character.",
-          "exampleMeaning": "성격을 바꾸다."
+          "example_en": "The weather is changing quickly today.",
+          "example_ko": "오늘 날씨가 빠르게 변하고 있다.",
+          "exampleTarget": "The weather is changing quickly today.",
+          "exampleMeaning": "오늘 날씨가 빠르게 변하고 있다."
         },
         {
           "id": "en_12125",
@@ -73559,7 +73559,7 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "운송",
+          "meaning": "나르기 / 운반",
           "pronunciation": "[크애르이이으]",
           "pron": "[크애르이이으]",
           "phonetic": "[크애르이이으]",
@@ -73576,14 +73576,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "공의",
+          "meaning": "공식적인 / 공무원",
           "pronunciation": "[어프쉬어르]",
           "pron": "[어프쉬어르]",
           "phonetic": "[어프쉬어르]",
-          "example_en": "a public official.",
-          "example_ko": "공무원.",
-          "exampleTarget": "a public official.",
-          "exampleMeaning": "공무원."
+          "example_en": "The official results will come out tomorrow.",
+          "example_ko": "공식 결과는 내일 나온다.",
+          "exampleTarget": "The official results will come out tomorrow.",
+          "exampleMeaning": "공식 결과는 내일 나온다."
         },
         {
           "id": "en_12128",
@@ -73593,14 +73593,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "농염하다",
+          "meaning": "섹시한",
           "pronunciation": "[스크스이]",
           "pron": "[스크스이]",
           "phonetic": "[스크스이]",
-          "example_en": "sexy picture.",
-          "example_ko": "성적 충동을 일으키는 그림.",
-          "exampleTarget": "sexy picture.",
-          "exampleMeaning": "성적 충동을 일으키는 그림."
+          "example_en": "She looked sexy in that red dress.",
+          "example_ko": "그녀는 그 빨간 드레스를 입고 섹시해 보였다.",
+          "exampleTarget": "She looked sexy in that red dress.",
+          "exampleMeaning": "그녀는 그 빨간 드레스를 입고 섹시해 보였다."
         },
         {
           "id": "en_12129",
@@ -73610,14 +73610,14 @@
           "level": "B2",
           "unitId": "unit_121",
           "nodeId": "en_u121_n5",
-          "meaning": "나쁘게",
+          "meaning": "나쁘게 / 심하게",
           "pronunciation": "[브애드르이]",
           "pron": "[브애드르이]",
           "phonetic": "[브애드르이]",
-          "example_en": "a badly phrased statement.",
-          "example_ko": "서투른 표현의 성명서.",
-          "exampleTarget": "a badly phrased statement.",
-          "exampleMeaning": "서투른 표현의 성명서."
+          "example_en": "He behaved badly at the party.",
+          "example_ko": "그는 파티에서 나쁘게 행동했다.",
+          "exampleTarget": "He behaved badly at the party.",
+          "exampleMeaning": "그는 파티에서 나쁘게 행동했다."
         },
         {
           "id": "en_12130",
@@ -73743,14 +73743,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "가장",
+          "meaning": "금빛의 / 황금의",
           "pronunciation": "[우르드어느]",
           "pron": "[우르드어느]",
           "phonetic": "[우르드어느]",
-          "example_en": "golden hair.",
-          "example_ko": "금발 .",
-          "exampleTarget": "golden hair.",
-          "exampleMeaning": "금발 ."
+          "example_en": "Her golden hair shone in the sun.",
+          "example_ko": "그녀의 금발이 햇빛에 빛났다.",
+          "exampleTarget": "Her golden hair shone in the sun.",
+          "exampleMeaning": "그녀의 금발이 햇빛에 빛났다."
         },
         {
           "id": "en_12202",
@@ -73760,7 +73760,7 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "꼼짝",
+          "meaning": "전념하는 / 저지른 (commit의 과거분사)",
           "pronunciation": "[크어므트이드]",
           "pron": "[크어므트이드]",
           "phonetic": "[크어므트이드]",
@@ -73781,10 +73781,10 @@
           "pronunciation": "[스크쉬우어르]",
           "pron": "[스크쉬우어르]",
           "phonetic": "[스크쉬우어르]",
-          "example_en": "a sexual relationship.",
-          "example_ko": "성관계.",
-          "exampleTarget": "a sexual relationship.",
-          "exampleMeaning": "성관계."
+          "example_en": "They discussed sexual education at school.",
+          "example_ko": "그들은 학교에서 성교육에 대해 논의했다.",
+          "exampleTarget": "They discussed sexual education at school.",
+          "exampleMeaning": "그들은 학교에서 성교육에 대해 논의했다."
         },
         {
           "id": "en_12204",
@@ -73811,14 +73811,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "대체",
+          "meaning": "어디든지",
           "pronunciation": "[흐우어르브어르]",
           "pron": "[흐우어르브어르]",
           "phonetic": "[흐우어르브어르]",
-          "example_en": "Wherever I go I always carry some extra cash.",
-          "example_ko": "나는 어디에 가든지 늘 여분의 현찰을 얼마간 갖고 다닌다.",
-          "exampleTarget": "Wherever I go I always carry some extra cash.",
-          "exampleMeaning": "나는 어디에 가든지 늘 여분의 현찰을 얼마간 갖고 다닌다."
+          "example_en": "Wherever I go, I always carry some extra cash.",
+          "example_ko": "어디에 가든지 나는 늘 여분의 현금을 조금 갖고 다닌다.",
+          "exampleTarget": "Wherever I go, I always carry some extra cash.",
+          "exampleMeaning": "어디에 가든지 나는 늘 여분의 현금을 조금 갖고 다닌다."
         },
         {
           "id": "en_12206",
@@ -73828,14 +73828,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "헥토미터",
+          "meaning": "흠 (생각할 때 내는 소리)",
           "pronunciation": "[흐크트어므트어르]",
           "pron": "[흐크트어므트어르]",
           "phonetic": "[흐크트어므트어르]",
-          "example_en": "Hm that sounds like a very good idea.",
-          "example_ko": "흠 그거 꽤 좋은 생각처럼 들리네요.",
-          "exampleTarget": "Hm that sounds like a very good idea.",
-          "exampleMeaning": "흠 그거 꽤 좋은 생각처럼 들리네요."
+          "example_en": "Hm, that sounds like a very good idea.",
+          "example_ko": "흠, 그거 꽤 좋은 생각처럼 들리네요.",
+          "exampleTarget": "Hm, that sounds like a very good idea.",
+          "exampleMeaning": "흠, 그거 꽤 좋은 생각처럼 들리네요."
         },
         {
           "id": "en_12207",
@@ -73845,14 +73845,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "고마움",
+          "meaning": "자비 / 용서",
           "pronunciation": "[므어르스이]",
           "pron": "[므어르스이]",
           "phonetic": "[므어르스이]",
-          "example_en": "without mercy.",
-          "example_ko": "가차없이.",
-          "exampleTarget": "without mercy.",
-          "exampleMeaning": "가차없이."
+          "example_en": "They showed no mercy to the enemy.",
+          "example_ko": "그들은 적에게 자비를 보이지 않았다.",
+          "exampleTarget": "They showed no mercy to the enemy.",
+          "exampleMeaning": "그들은 적에게 자비를 보이지 않았다."
         },
         {
           "id": "en_12208",
@@ -73866,10 +73866,10 @@
           "pronunciation": "[쉬아트]",
           "pron": "[쉬아트]",
           "phonetic": "[쉬아트]",
-          "example_en": "The shot echoed through the hills.",
-          "example_ko": "총성이 언덕에 울려 퍼졌다.",
-          "exampleTarget": "The shot echoed through the hills.",
-          "exampleMeaning": "총성이 언덕에 울려 퍼졌다."
+          "example_en": "We heard three shots in the distance.",
+          "example_ko": "우리는 멀리서 세 발의 총성을 들었다.",
+          "exampleTarget": "We heard three shots in the distance.",
+          "exampleMeaning": "우리는 멀리서 세 발의 총성을 들었다."
         },
         {
           "id": "en_12209",
@@ -73879,14 +73879,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n1",
-          "meaning": "교제",
+          "meaning": "거래 / 대응",
           "pronunciation": "[드르이으]",
           "pron": "[드르이으]",
           "phonetic": "[드르이으]",
-          "example_en": "business dealings.",
-          "example_ko": "상거래.",
-          "exampleTarget": "business dealings.",
-          "exampleMeaning": "상거래."
+          "example_en": "He is dealing with a difficult problem.",
+          "example_ko": "그는 어려운 문제를 다루고 있다.",
+          "exampleTarget": "He is dealing with a difficult problem.",
+          "exampleMeaning": "그는 어려운 문제를 다루고 있다."
         },
         {
           "id": "en_12210",
@@ -73913,14 +73913,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "꽁초",
+          "meaning": "엉덩이 / 꽁초",
           "pronunciation": "[브어트]",
           "pron": "[브어트]",
           "phonetic": "[브어트]",
-          "example_en": "a cigar butt.",
-          "example_ko": "엽궐련 꽁초.",
-          "exampleTarget": "a cigar butt.",
-          "exampleMeaning": "엽궐련 꽁초."
+          "example_en": "He put out the cigarette butt in the ashtray.",
+          "example_ko": "그는 재떨이에 담배꽁초를 끄었다.",
+          "exampleTarget": "He put out the cigarette butt in the ashtray.",
+          "exampleMeaning": "그는 재떨이에 담배꽁초를 끄었다."
         },
         {
           "id": "en_12212",
@@ -73964,14 +73964,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "아기",
+          "meaning": "아기들 (baby의 복수)",
           "pronunciation": "[브이브이]",
           "pron": "[브이브이]",
           "phonetic": "[브이브이]",
-          "example_en": "weak as a baby.",
-          "example_ko": "무력하여.",
-          "exampleTarget": "weak as a baby.",
-          "exampleMeaning": "무력하여."
+          "example_en": "The babies are sleeping in the next room.",
+          "example_ko": "아기들이 옆방에서 자고 있다.",
+          "exampleTarget": "The babies are sleeping in the next room.",
+          "exampleMeaning": "아기들이 옆방에서 자고 있다."
         },
         {
           "id": "en_12215",
@@ -73981,14 +73981,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "채집물",
+          "meaning": "고르기 / 따기",
           "pronunciation": "[프크이으]",
           "pron": "[프크이으]",
           "phonetic": "[프크이으]",
-          "example_en": "rich pickings.",
-          "example_ko": "큰 벌이.",
-          "exampleTarget": "rich pickings.",
-          "exampleMeaning": "큰 벌이."
+          "example_en": "She is picking apples in the garden.",
+          "example_ko": "그녀는 정원에서 사과를 따고 있다.",
+          "exampleTarget": "She is picking apples in the garden.",
+          "exampleMeaning": "그녀는 정원에서 사과를 따고 있다."
         },
         {
           "id": "en_12216",
@@ -73998,14 +73998,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "학력",
+          "meaning": "앉았다 (sit의 과거형)",
           "pronunciation": "[스애트]",
           "pron": "[스애트]",
           "phonetic": "[스애트]",
-          "example_en": "We were sat.",
-          "example_ko": "우리는 술이 취해 있었다.",
-          "exampleTarget": "We were sat.",
-          "exampleMeaning": "우리는 술이 취해 있었다."
+          "example_en": "We sat by the fire and talked.",
+          "example_ko": "우리는 불 옆에 앉아 이야기했다.",
+          "exampleTarget": "We sat by the fire and talked.",
+          "exampleMeaning": "우리는 불 옆에 앉아 이야기했다."
         },
         {
           "id": "en_12217",
@@ -74015,14 +74015,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "인도거주",
+          "meaning": "인도의 / 인도인",
           "pronunciation": "[느드이어느]",
           "pron": "[느드이어느]",
           "phonetic": "[느드이어느]",
-          "example_en": "Indian philosophy.",
-          "example_ko": "인도 철학.",
-          "exampleTarget": "Indian philosophy.",
-          "exampleMeaning": "인도 철학."
+          "example_en": "We had dinner at an Indian restaurant.",
+          "example_ko": "우리는 인도 식당에서 저녁을 먹었다.",
+          "exampleTarget": "We had dinner at an Indian restaurant.",
+          "exampleMeaning": "우리는 인도 식당에서 저녁을 먹었다."
         },
         {
           "id": "en_12218",
@@ -74066,14 +74066,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n2",
-          "meaning": "방지",
+          "meaning": "확인하기 / 점검",
           "pronunciation": "[츠에크]",
           "pron": "[츠에크]",
           "phonetic": "[츠에크]",
-          "example_en": "check ones steps.",
-          "example_ko": "급히 걸음을 멈추다.",
-          "exampleTarget": "check ones steps.",
-          "exampleMeaning": "급히 걸음을 멈추다."
+          "example_en": "She is checking her email right now.",
+          "example_ko": "그녀는 지금 이메일을 확인하고 있다.",
+          "exampleTarget": "She is checking her email right now.",
+          "exampleMeaning": "그녀는 지금 이메일을 확인하고 있다."
         },
         {
           "id": "en_12221",
@@ -74087,10 +74087,10 @@
           "pronunciation": "[드이즈즈]",
           "pron": "[드이즈즈]",
           "phonetic": "[드이즈즈]",
-          "example_en": "an acute disease.",
-          "example_ko": "급성 질환.",
-          "exampleTarget": "an acute disease.",
-          "exampleMeaning": "급성 질환."
+          "example_en": "The disease spread quickly through the town.",
+          "example_ko": "그 질병은 마을에 빠르게 퍼졌다.",
+          "exampleTarget": "The disease spread quickly through the town.",
+          "exampleMeaning": "그 질병은 마을에 빠르게 퍼졌다."
         },
         {
           "id": "en_12222",
@@ -74117,14 +74117,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n5",
-          "meaning": "배정",
+          "meaning": "약속 / 임명",
           "pronunciation": "[어프오이느트므어느트]",
           "pron": "[어프오이느트므어느트]",
           "phonetic": "[어프오이느트므어느트]",
-          "example_en": "the appointment of a person as ambassador.",
-          "example_ko": "남을 대사에 임명하기.",
-          "exampleTarget": "the appointment of a person as ambassador.",
-          "exampleMeaning": "남을 대사에 임명하기."
+          "example_en": "I have a dentist appointment at three.",
+          "example_ko": "나는 세 시에 치과 예약이 있다.",
+          "exampleTarget": "I have a dentist appointment at three.",
+          "exampleMeaning": "나는 세 시에 치과 예약이 있다."
         },
         {
           "id": "en_12224",
@@ -74185,14 +74185,14 @@
           "level": "B2",
           "unitId": "unit_122",
           "nodeId": "en_u122_n5",
-          "meaning": "건실",
+          "meaning": "건강한",
           "pronunciation": "[흐르스이]",
           "pron": "[흐르스이]",
           "phonetic": "[흐르스이]",
-          "example_en": "a healthy mind.",
-          "example_ko": "건전한 정신.",
-          "exampleTarget": "a healthy mind.",
-          "exampleMeaning": "건전한 정신."
+          "example_en": "Eating vegetables keeps you healthy.",
+          "example_ko": "채소를 먹으면 건강을 유지할 수 있다.",
+          "exampleTarget": "Eating vegetables keeps you healthy.",
+          "exampleMeaning": "채소를 먹으면 건강을 유지할 수 있다."
         },
         {
           "id": "en_12228",
@@ -74352,14 +74352,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "메스꺼운",
+          "meaning": "역겨운",
           "pronunciation": "[드이스어스트이으]",
           "pron": "[드이스어스트이으]",
           "phonetic": "[드이스어스트이으]",
           "example_en": "What a disgusting smell!",
-          "example_ko": "메스꺼운 냄새!",
+          "example_ko": "정말 역겨운 냄새야!",
           "exampleTarget": "What a disgusting smell!",
-          "exampleMeaning": "메스꺼운 냄새!"
+          "exampleMeaning": "정말 역겨운 냄새야!"
         },
         {
           "id": "en_12302",
@@ -74369,14 +74369,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "물건사기",
+          "meaning": "쇼핑",
           "pronunciation": "[쉬아프이으]",
           "pron": "[쉬아프이으]",
           "phonetic": "[쉬아프이으]",
-          "example_en": "home shopping.",
-          "example_ko": "홈 쇼핑.",
-          "exampleTarget": "home shopping.",
-          "exampleMeaning": "홈 쇼핑."
+          "example_en": "We went shopping for new shoes.",
+          "example_ko": "우리는 새 신발을 사러 쇼핑을 갔다.",
+          "exampleTarget": "We went shopping for new shoes.",
+          "exampleMeaning": "우리는 새 신발을 사러 쇼핑을 갔다."
         },
         {
           "id": "en_12303",
@@ -74386,14 +74386,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "그지역의",
+          "meaning": "이웃 / 동네",
           "pronunciation": "[느이브어르흐드]",
           "pron": "[느이브어르흐드]",
           "phonetic": "[느이브어르흐드]",
-          "example_en": "the neighborhood children.",
-          "example_ko": "이웃 아이들.",
-          "exampleTarget": "the neighborhood children.",
-          "exampleMeaning": "이웃 아이들."
+          "example_en": "Our neighborhood is very quiet.",
+          "example_ko": "우리 동네는 아주 조용하다.",
+          "exampleTarget": "Our neighborhood is very quiet.",
+          "exampleMeaning": "우리 동네는 아주 조용하다."
         },
         {
           "id": "en_12304",
@@ -74403,14 +74403,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "분열",
+          "meaning": "행진 / 3월",
           "pronunciation": "[므아르츠]",
           "pron": "[므아르츠]",
           "phonetic": "[므아르츠]",
-          "example_en": "march bravely.",
-          "example_ko": "용감히 진군하다.",
-          "exampleTarget": "march bravely.",
-          "exampleMeaning": "용감히 진군하다."
+          "example_en": "The soldiers marched through the city.",
+          "example_ko": "군인들이 도시를 가로질러 행진했다.",
+          "exampleTarget": "The soldiers marched through the city.",
+          "exampleMeaning": "군인들이 도시를 가로질러 행진했다."
         },
         {
           "id": "en_12305",
@@ -74420,14 +74420,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "밤중",
+          "meaning": "자정",
           "pronunciation": "[midnight]",
           "pron": "[midnight]",
           "phonetic": "[midnight]",
-          "example_en": "at midnight.",
-          "example_ko": "한밤중에.",
-          "exampleTarget": "at midnight.",
-          "exampleMeaning": "한밤중에."
+          "example_en": "The train leaves at midnight.",
+          "example_ko": "그 기차는 자정에 출발한다.",
+          "exampleTarget": "The train leaves at midnight.",
+          "exampleMeaning": "그 기차는 자정에 출발한다."
         },
         {
           "id": "en_12306",
@@ -74437,14 +74437,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "오줌",
+          "meaning": "오줌 / 오줌 누다",
           "pronunciation": "[프이스]",
           "pron": "[프이스]",
           "phonetic": "[프이스]",
-          "example_en": "have a piss.",
-          "example_ko": "오줌누다.",
-          "exampleTarget": "have a piss.",
-          "exampleMeaning": "오줌누다."
+          "example_en": "I really need to piss.",
+          "example_ko": "나 정말 오줌이 마려워.",
+          "exampleTarget": "I really need to piss.",
+          "exampleMeaning": "나 정말 오줌이 마려워."
         },
         {
           "id": "en_12307",
@@ -74471,14 +74471,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "얼간이",
+          "meaning": "얼간이 / 홱 당기기",
           "pronunciation": "[즈어르크]",
           "pron": "[즈어르크]",
           "phonetic": "[즈어르크]",
-          "example_en": "give the rope a jerk.",
-          "example_ko": "밧줄을 갑자기 당기다.",
-          "exampleTarget": "give the rope a jerk.",
-          "exampleMeaning": "밧줄을 갑자기 당기다."
+          "example_en": "He gave the rope a strong jerk.",
+          "example_ko": "그는 밧줄을 세게 홱 당겼다.",
+          "exampleTarget": "He gave the rope a strong jerk.",
+          "exampleMeaning": "그는 밧줄을 세게 홱 당겼다."
         },
         {
           "id": "en_12309",
@@ -74488,14 +74488,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n1",
-          "meaning": "괴물",
+          "meaning": "변칙 현상 / 괴물",
           "pronunciation": "[프르이크]",
           "pron": "[프르이크]",
           "phonetic": "[프르이크]",
-          "example_en": "a freak of nature.",
-          "example_ko": "변종 기형 돌연변이.",
-          "exampleTarget": "a freak of nature.",
-          "exampleMeaning": "변종 기형 돌연변이."
+          "example_en": "That storm was a freak of nature.",
+          "example_ko": "그 폭풍은 자연의 변칙 현상이었다.",
+          "exampleTarget": "That storm was a freak of nature.",
+          "exampleMeaning": "그 폭풍은 자연의 변칙 현상이었다."
         },
         {
           "id": "en_12310",
@@ -74509,10 +74509,10 @@
           "pronunciation": "[느어므이]",
           "pron": "[느어므이]",
           "phonetic": "[느어므이]",
-          "example_en": "a natural enemy.",
-          "example_ko": "천적.",
-          "exampleTarget": "a natural enemy.",
-          "exampleMeaning": "천적."
+          "example_en": "His enemies tried to ruin his reputation.",
+          "example_ko": "그의 적들이 그의 명성을 훼손하려 했다.",
+          "exampleTarget": "His enemies tried to ruin his reputation.",
+          "exampleMeaning": "그의 적들이 그의 명성을 훼손하려 했다."
         },
         {
           "id": "en_12311",
@@ -74526,10 +74526,10 @@
           "pronunciation": "[츠어크르]",
           "pron": "[츠어크르]",
           "phonetic": "[츠어크르]",
-          "example_en": "give a chuckle.",
-          "example_ko": "킬킬 웃다.",
-          "exampleTarget": "give a chuckle.",
-          "exampleMeaning": "킬킬 웃다."
+          "example_en": "He was chuckling at his own joke.",
+          "example_ko": "그는 자기 농담에 혼자 킬킬 웃고 있었다.",
+          "exampleTarget": "He was chuckling at his own joke.",
+          "exampleMeaning": "그는 자기 농담에 혼자 킬킬 웃고 있었다."
         },
         {
           "id": "en_12312",
@@ -74539,7 +74539,7 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n2",
-          "meaning": "휴정기",
+          "meaning": "휴가",
           "pronunciation": "[브에이크이쉬어느]",
           "pron": "[브에이크이쉬어느]",
           "phonetic": "[브에이크이쉬어느]",
@@ -74556,14 +74556,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n2",
-          "meaning": "난폭",
+          "meaning": "폭력",
           "pronunciation": "[브이어르어느스]",
           "pron": "[브이어르어느스]",
           "phonetic": "[브이어르어느스]",
-          "example_en": "an act of violence.",
-          "example_ko": "폭력 행위.",
-          "exampleTarget": "an act of violence.",
-          "exampleMeaning": "폭력 행위."
+          "example_en": "The police are trying to stop the violence.",
+          "example_ko": "경찰은 폭력을 막으려 하고 있다.",
+          "exampleTarget": "The police are trying to stop the violence.",
+          "exampleMeaning": "경찰은 폭력을 막으려 하고 있다."
         },
         {
           "id": "en_12314",
@@ -74624,14 +74624,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n2",
-          "meaning": "엣!경멸",
+          "meaning": "헤 (비웃는 소리)",
           "pronunciation": "[흐에]",
           "pron": "[흐에]",
           "phonetic": "[흐에]",
-          "example_en": "Heh heh heh fooled you.",
-          "example_ko": "헤 헤 헤 속았지.",
-          "exampleTarget": "Heh heh heh fooled you.",
-          "exampleMeaning": "헤 헤 헤 속았지."
+          "example_en": "Heh heh, I fooled you.",
+          "example_ko": "헤헤, 내가 너를 속였지.",
+          "exampleTarget": "Heh heh, I fooled you.",
+          "exampleMeaning": "헤헤, 내가 너를 속였지."
         },
         {
           "id": "en_12318",
@@ -74641,14 +74641,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n2",
-          "meaning": "매춘",
+          "meaning": "창녀 (비속어)",
           "pronunciation": "[흐오르]",
           "pron": "[흐오르]",
           "phonetic": "[흐오르]",
-          "example_en": "Do not use that offensive whore insult ever.",
-          "example_ko": "그런 불쾌한 창녀 욕설은 절대로 쓰지 마세요.",
-          "exampleTarget": "Do not use that offensive whore insult ever.",
-          "exampleMeaning": "그런 불쾌한 창녀 욕설은 절대로 쓰지 마세요."
+          "example_en": "Don't ever call a woman a whore.",
+          "example_ko": "여자에게 절대 창녀라고 부르지 마라.",
+          "exampleTarget": "Don't ever call a woman a whore.",
+          "exampleMeaning": "여자에게 절대 창녀라고 부르지 마라."
         },
         {
           "id": "en_12319",
@@ -74662,10 +74662,10 @@
           "pronunciation": "[크크이으]",
           "pron": "[크크이으]",
           "phonetic": "[크크이으]",
-          "example_en": "be good at cooking.",
-          "example_ko": "요리를 잘하다.",
-          "exampleTarget": "be good at cooking.",
-          "exampleMeaning": "요리를 잘하다."
+          "example_en": "My father is good at cooking.",
+          "example_ko": "우리 아버지는 요리를 잘하신다.",
+          "exampleTarget": "My father is good at cooking.",
+          "exampleMeaning": "우리 아버지는 요리를 잘하신다."
         },
         {
           "id": "en_12320",
@@ -74692,14 +74692,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n5",
-          "meaning": "가용",
+          "meaning": "이용 가능한",
           "pronunciation": "[어브이르어브르]",
           "pron": "[어브이르어브르]",
           "phonetic": "[어브이르어브르]",
-          "example_en": "be readily available.",
-          "example_ko": "쉽게 입수하다.",
-          "exampleTarget": "be readily available.",
-          "exampleMeaning": "쉽게 입수하다."
+          "example_en": "Tickets are still available for tonight.",
+          "example_ko": "오늘 밤 표는 아직 구할 수 있다.",
+          "exampleTarget": "Tickets are still available for tonight.",
+          "exampleMeaning": "오늘 밤 표는 아직 구할 수 있다."
         },
         {
           "id": "en_12322",
@@ -74709,14 +74709,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n5",
-          "meaning": "미주",
+          "meaning": "중심의 / 중앙의",
           "pronunciation": "[스느트르어르]",
           "pron": "[스느트르어르]",
           "phonetic": "[스느트르어르]",
-          "example_en": "in the central part of the city.",
-          "example_ko": "시의 중심부에.",
-          "exampleTarget": "in the central part of the city.",
-          "exampleMeaning": "시의 중심부에."
+          "example_en": "The hotel is in the central part of the city.",
+          "example_ko": "그 호텔은 도시 중심부에 있다.",
+          "exampleTarget": "The hotel is in the central part of the city.",
+          "exampleMeaning": "그 호텔은 도시 중심부에 있다."
         },
         {
           "id": "en_12323",
@@ -74726,14 +74726,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n5",
-          "meaning": "결합",
+          "meaning": "연합 / 조합",
           "pronunciation": "[이느이어느]",
           "pron": "[이느이어느]",
           "phonetic": "[이느이어느]",
-          "example_en": "the union of two states.",
-          "example_ko": "두 나라의 합병.",
-          "exampleTarget": "the union of two states.",
-          "exampleMeaning": "두 나라의 합병."
+          "example_en": "The workers formed a union last year.",
+          "example_ko": "노동자들은 작년에 노동조합을 결성했다.",
+          "exampleTarget": "The workers formed a union last year.",
+          "exampleMeaning": "노동자들은 작년에 노동조합을 결성했다."
         },
         {
           "id": "en_12324",
@@ -74815,10 +74815,10 @@
           "pronunciation": "[즈오크]",
           "pron": "[즈오크]",
           "phonetic": "[즈오크]",
-          "example_en": "a dirty joke.",
-          "example_ko": "외설스런 농담.",
-          "exampleTarget": "a dirty joke.",
-          "exampleMeaning": "외설스런 농담."
+          "example_en": "I was only joking about your hair.",
+          "example_ko": "나는 네 머리카락에 대해 그냥 농담한 거야.",
+          "exampleTarget": "I was only joking about your hair.",
+          "exampleMeaning": "나는 네 머리카락에 대해 그냥 농담한 거야."
         },
         {
           "id": "en_12329",
@@ -74828,14 +74828,14 @@
           "level": "B2",
           "unitId": "unit_123",
           "nodeId": "en_u123_n5",
-          "meaning": "기독교도",
+          "meaning": "기독교의 / 기독교인",
           "pronunciation": "[크르스츠어느]",
           "pron": "[크르스츠어느]",
           "phonetic": "[크르스츠어느]",
-          "example_en": "Christian art.",
-          "example_ko": "기독교 예술.",
-          "exampleTarget": "Christian art.",
-          "exampleMeaning": "기독교 예술."
+          "example_en": "She is a Christian and goes to church every Sunday.",
+          "example_ko": "그녀는 기독교인이라 일요일마다 교회에 간다.",
+          "exampleTarget": "She is a Christian and goes to church every Sunday.",
+          "exampleMeaning": "그녀는 기독교인이라 일요일마다 교회에 간다."
         },
         {
           "id": "en_12330",
@@ -74849,10 +74849,10 @@
           "pronunciation": "[브르드이으]",
           "pron": "[브르드이으]",
           "phonetic": "[브르드이으]",
-          "example_en": "bleeding to death.",
-          "example_ko": "출혈사.",
-          "exampleTarget": "bleeding to death.",
-          "exampleMeaning": "출혈사."
+          "example_en": "His nose was bleeding after the fall.",
+          "example_ko": "그는 넘어진 뒤 코피가 나고 있었다.",
+          "exampleTarget": "His nose was bleeding after the fall.",
+          "exampleMeaning": "그는 넘어진 뒤 코피가 나고 있었다."
         }
       ],
       "nodes": [
@@ -74961,14 +74961,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "고동",
+          "meaning": "때리기 / 두드림",
           "pronunciation": "[브트이으]",
           "pron": "[브트이으]",
           "phonetic": "[브트이으]",
-          "example_en": "give a person a sound beating.",
-          "example_ko": "남을 호되게 때리다.",
-          "exampleTarget": "give a person a sound beating.",
-          "exampleMeaning": "남을 호되게 때리다."
+          "example_en": "My heart was beating fast.",
+          "example_ko": "내 심장이 빠르게 뛰고 있었다.",
+          "exampleTarget": "My heart was beating fast.",
+          "exampleMeaning": "내 심장이 빠르게 뛰고 있었다."
         },
         {
           "id": "en_12402",
@@ -74982,10 +74982,10 @@
           "pronunciation": "[프르어트크쉬어느]",
           "pron": "[프르어트크쉬어느]",
           "phonetic": "[프르어트크쉬어느]",
-          "example_en": "several methods of protection.",
-          "example_ko": "몇 가지 보호 방법.",
-          "exampleTarget": "several methods of protection.",
-          "exampleMeaning": "몇 가지 보호 방법."
+          "example_en": "Sunscreen gives protection from the sun.",
+          "example_ko": "자외선 차단제는 햇빛으로부터 피부를 보호한다.",
+          "exampleTarget": "Sunscreen gives protection from the sun.",
+          "exampleMeaning": "자외선 차단제는 햇빛으로부터 피부를 보호한다."
         },
         {
           "id": "en_12403",
@@ -74995,14 +74995,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "대우",
+          "meaning": "치료 / 대우",
           "pronunciation": "[트르트므어느트]",
           "pron": "[트르트므어느트]",
           "phonetic": "[트르트므어느트]",
-          "example_en": "special treatment.",
-          "example_ko": "특별 대우.",
-          "exampleTarget": "special treatment.",
-          "exampleMeaning": "특별 대우."
+          "example_en": "He is receiving treatment at the hospital.",
+          "example_ko": "그는 병원에서 치료를 받고 있다.",
+          "exampleTarget": "He is receiving treatment at the hospital.",
+          "exampleMeaning": "그는 병원에서 치료를 받고 있다."
         },
         {
           "id": "en_12404",
@@ -75033,10 +75033,10 @@
           "pronunciation": "[드스어프어르]",
           "pron": "[드스어프어르]",
           "phonetic": "[드스어프어르]",
-          "example_en": "disappear from sight.",
-          "example_ko": "시계에서 사라지다.",
-          "exampleTarget": "disappear from sight.",
-          "exampleMeaning": "시계에서 사라지다."
+          "example_en": "The fog will disappear by noon.",
+          "example_ko": "안개는 정오쯤 사라질 것이다.",
+          "exampleTarget": "The fog will disappear by noon.",
+          "exampleMeaning": "안개는 정오쯤 사라질 것이다."
         },
         {
           "id": "en_12406",
@@ -75046,13 +75046,13 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "가뜩",
+          "meaning": "극도로 / 매우",
           "pronunciation": "[이크스트르므르이]",
           "pron": "[이크스트르므르이]",
           "phonetic": "[이크스트르므르이]",
-          "example_en": "Im extremely sorry.",
+          "example_en": "I'm extremely sorry.",
           "example_ko": "정말 미안합니다.",
-          "exampleTarget": "Im extremely sorry.",
+          "exampleTarget": "I'm extremely sorry.",
           "exampleMeaning": "정말 미안합니다."
         },
         {
@@ -75063,14 +75063,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "목전의",
+          "meaning": "지나가는 / 통과",
           "pronunciation": "[프애스이으]",
           "pron": "[프애스이으]",
           "phonetic": "[프애스이으]",
-          "example_en": "the passing years.",
-          "example_ko": "흘러가는 세월.",
-          "exampleTarget": "the passing years.",
-          "exampleMeaning": "흘러가는 세월."
+          "example_en": "The passing of time heals many wounds.",
+          "example_ko": "시간이 흐르면 많은 상처가 낫는다.",
+          "exampleTarget": "The passing of time heals many wounds.",
+          "exampleMeaning": "시간이 흐르면 많은 상처가 낫는다."
         },
         {
           "id": "en_12408",
@@ -75080,7 +75080,7 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "끽끽",
+          "meaning": "재잘거림 / 수다",
           "pronunciation": "[츠애트어르]",
           "pron": "[츠애트어르]",
           "phonetic": "[츠애트어르]",
@@ -75097,14 +75097,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n1",
-          "meaning": "수난",
+          "meaning": "고통 / 괴로움",
           "pronunciation": "[스어프어르이으]",
           "pron": "[스어프어르이으]",
           "phonetic": "[스어프어르이으]",
-          "example_en": "bear suffering.",
-          "example_ko": "고통에 견디다.",
-          "exampleTarget": "bear suffering.",
-          "exampleMeaning": "고통에 견디다."
+          "example_en": "The war caused terrible suffering.",
+          "example_ko": "그 전쟁은 끔찍한 고통을 불러일으켰다.",
+          "exampleTarget": "The war caused terrible suffering.",
+          "exampleMeaning": "그 전쟁은 끔찍한 고통을 불러일으켰다."
         },
         {
           "id": "en_12410",
@@ -75131,14 +75131,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "조절기",
+          "meaning": "주지사 / 총재",
           "pronunciation": "[어브어르느어르]",
           "pron": "[어브어르느어르]",
           "phonetic": "[어브어르느어르]",
-          "example_en": "the central bank governors of the G7G7.",
-          "example_ko": "의 중앙 은행 충재.",
-          "exampleTarget": "the central bank governors of the G7G7.",
-          "exampleMeaning": "의 중앙 은행 충재."
+          "example_en": "The governor visited the flooded town.",
+          "example_ko": "주지사가 홍수로 피해를 입은 마을을 방문했다.",
+          "exampleTarget": "The governor visited the flooded town.",
+          "exampleMeaning": "주지사가 홍수로 피해를 입은 마을을 방문했다."
         },
         {
           "id": "en_12412",
@@ -75153,9 +75153,9 @@
           "pron": "[르이스]",
           "phonetic": "[르이스]",
           "example_en": "Louis gave a helpful presentation on budget management.",
-          "example_ko": "루이스는 예산 관리에 대한 유익한 발표를 했습니다.",
+          "example_ko": "루이는 예산 관리에 대한 유익한 발표를 했다.",
           "exampleTarget": "Louis gave a helpful presentation on budget management.",
-          "exampleMeaning": "루이스는 예산 관리에 대한 유익한 발표를 했습니다."
+          "exampleMeaning": "루이는 예산 관리에 대한 유익한 발표를 했다."
         },
         {
           "id": "en_12413",
@@ -75165,14 +75165,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "글자뜻대로",
+          "meaning": "말 그대로",
           "pronunciation": "[르트어르어르이]",
           "pron": "[르트어르어르이]",
           "phonetic": "[르트어르어르이]",
-          "example_en": "translate literally.",
-          "example_ko": "축어역하다.",
-          "exampleTarget": "translate literally.",
-          "exampleMeaning": "축어역하다."
+          "example_en": "He literally ran all the way home.",
+          "example_ko": "그는 말 그대로 집까지 내내 뛰었다.",
+          "exampleTarget": "He literally ran all the way home.",
+          "exampleMeaning": "그는 말 그대로 집까지 내내 뛰었다."
         },
         {
           "id": "en_12414",
@@ -75186,10 +75186,10 @@
           "pronunciation": "[브이크어므이으]",
           "pron": "[브이크어므이으]",
           "phonetic": "[브이크어므이으]",
-          "example_en": "a hairdo becoming to her.",
-          "example_ko": "그녀에게 어울리는 머리형.",
-          "exampleTarget": "a hairdo becoming to her.",
-          "exampleMeaning": "그녀에게 어울리는 머리형."
+          "example_en": "That color is very becoming on you.",
+          "example_ko": "그 색은 너에게 아주 잘 어울린다.",
+          "exampleTarget": "That color is very becoming on you.",
+          "exampleMeaning": "그 색은 너에게 아주 잘 어울린다."
         },
         {
           "id": "en_12415",
@@ -75199,14 +75199,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "공적",
+          "meaning": "공연 / 성과",
           "pronunciation": "[프어르프오르므어느스]",
           "pron": "[프어르프오르므어느스]",
           "phonetic": "[프어르프오르므어느스]",
-          "example_en": "give a performance of Othello.",
-          "example_ko": "오셀로를 상연하다.",
-          "exampleTarget": "give a performance of Othello.",
-          "exampleMeaning": "오셀로를 상연하다."
+          "example_en": "Her performance in the play was excellent.",
+          "example_ko": "그 연극에서 그녀의 연기는 훌륭했다.",
+          "exampleTarget": "Her performance in the play was excellent.",
+          "exampleMeaning": "그 연극에서 그녀의 연기는 훌륭했다."
         },
         {
           "id": "en_12416",
@@ -75216,14 +75216,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "더강한",
+          "meaning": "더 강한",
           "pronunciation": "[스트르오으]",
           "pron": "[스트르오으]",
           "phonetic": "[스트르오으]",
-          "example_en": "the stronger sex.",
-          "example_ko": "남성.",
-          "exampleTarget": "the stronger sex.",
-          "exampleMeaning": "남성."
+          "example_en": "He is stronger than his brother.",
+          "example_ko": "그는 그의 형보다 힘이 세다.",
+          "exampleTarget": "He is stronger than his brother.",
+          "exampleMeaning": "그는 그의 형보다 힘이 세다."
         },
         {
           "id": "en_12417",
@@ -75237,10 +75237,10 @@
           "pronunciation": "[드프르이]",
           "pron": "[드프르이]",
           "phonetic": "[드프르이]",
-          "example_en": "dig deeply.",
-          "example_ko": "깊이 파다.",
-          "exampleTarget": "dig deeply.",
-          "exampleMeaning": "깊이 파다."
+          "example_en": "She was deeply moved by the story.",
+          "example_ko": "그녀는 그 이야기에 깊이 감동했다.",
+          "exampleTarget": "She was deeply moved by the story.",
+          "exampleMeaning": "그녀는 그 이야기에 깊이 감동했다."
         },
         {
           "id": "en_12418",
@@ -75250,14 +75250,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "불법",
+          "meaning": "불법의",
           "pronunciation": "[이르어르]",
           "pron": "[이르어르]",
           "phonetic": "[이르어르]",
-          "example_en": "illegal seizure.",
-          "example_ko": "불법 점유.",
-          "exampleTarget": "illegal seizure.",
-          "exampleMeaning": "불법 점유."
+          "example_en": "It is illegal to park here.",
+          "example_ko": "여기에 주차하는 것은 불법이다.",
+          "exampleTarget": "It is illegal to park here.",
+          "exampleMeaning": "여기에 주차하는 것은 불법이다."
         },
         {
           "id": "en_12419",
@@ -75267,14 +75267,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n2",
-          "meaning": "끌어",
+          "meaning": "당기는 (pull의 현재분사)",
           "pronunciation": "[프우르]",
           "pron": "[프우르]",
           "phonetic": "[프우르]",
-          "example_en": "pull the trigger.",
-          "example_ko": "방아쇠를 당기다.",
-          "exampleTarget": "pull the trigger.",
-          "exampleMeaning": "방아쇠를 당기다."
+          "example_en": "He is pulling the heavy cart.",
+          "example_ko": "그는 무거운 수레를 끌고 있다.",
+          "exampleTarget": "He is pulling the heavy cart.",
+          "exampleMeaning": "그는 무거운 수레를 끌고 있다."
         },
         {
           "id": "en_12420",
@@ -75306,9 +75306,9 @@
           "pron": "[즈아쉬]",
           "phonetic": "[즈아쉬]",
           "example_en": "Josh brought fresh donuts for the morning meeting.",
-          "example_ko": "조쉬가 아침 회의를 위해 신선한 도넛을 가져왔습니다.",
+          "example_ko": "조시가 아침 회의를 위해 갓 만든 도넛을 가져왔습니다.",
           "exampleTarget": "Josh brought fresh donuts for the morning meeting.",
-          "exampleMeaning": "조쉬가 아침 회의를 위해 신선한 도넛을 가져왔습니다."
+          "exampleMeaning": "조시가 아침 회의를 위해 갓 만든 도넛을 가져왔습니다."
         },
         {
           "id": "en_12422",
@@ -75318,14 +75318,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n5",
-          "meaning": "믿기",
+          "meaning": "믿을 수 없는",
           "pronunciation": "[unbelievable]",
           "pron": "[unbelievable]",
           "phonetic": "[unbelievable]",
-          "example_en": "a woman of almost unbelievable beauty.",
-          "example_ko": "거의 믿을 수 없을 정도로 아름다운 여자.",
-          "exampleTarget": "a woman of almost unbelievable beauty.",
-          "exampleMeaning": "거의 믿을 수 없을 정도로 아름다운 여자."
+          "example_en": "The view from the top was unbelievable.",
+          "example_ko": "꼭대기에서 보는 경치는 믿을 수 없을 만큼 멋졌다.",
+          "exampleTarget": "The view from the top was unbelievable.",
+          "exampleMeaning": "꼭대기에서 보는 경치는 믿을 수 없을 만큼 멋졌다."
         },
         {
           "id": "en_12423",
@@ -75352,7 +75352,7 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n5",
-          "meaning": "대학의",
+          "meaning": "학장",
           "pronunciation": "[드이느]",
           "pron": "[드이느]",
           "phonetic": "[드이느]",
@@ -75407,10 +75407,10 @@
           "pronunciation": "[아]",
           "pron": "[아]",
           "phonetic": "[아]",
-          "example_en": "Ahh a hot cup of tea feels wonderful.",
-          "example_ko": "아 따뜻한 차 한 잔을 마시니 정말 좋네요.",
-          "exampleTarget": "Ahh a hot cup of tea feels wonderful.",
-          "exampleMeaning": "아 따뜻한 차 한 잔을 마시니 정말 좋네요."
+          "example_en": "Ahh, a hot cup of tea feels wonderful.",
+          "example_ko": "아, 따뜻한 차 한 잔을 마시니 정말 좋네요.",
+          "exampleTarget": "Ahh, a hot cup of tea feels wonderful.",
+          "exampleMeaning": "아, 따뜻한 차 한 잔을 마시니 정말 좋네요."
         },
         {
           "id": "en_12428",
@@ -75424,10 +75424,10 @@
           "pronunciation": "[르이드이으]",
           "pron": "[르이드이으]",
           "phonetic": "[르이드이으]",
-          "example_en": "riding boots.",
-          "example_ko": "승마화.",
-          "exampleTarget": "riding boots.",
-          "exampleMeaning": "승마화."
+          "example_en": "She is riding a bicycle to school.",
+          "example_ko": "그녀는 자전거를 타고 학교에 간다.",
+          "exampleTarget": "She is riding a bicycle to school.",
+          "exampleMeaning": "그녀는 자전거를 타고 학교에 간다."
         },
         {
           "id": "en_12429",
@@ -75454,14 +75454,14 @@
           "level": "B2",
           "unitId": "unit_124",
           "nodeId": "en_u124_n5",
-          "meaning": "쌍놈",
+          "meaning": "쌍놈 (비속어)",
           "pronunciation": "[므어드어르프어크어르]",
           "pron": "[므어드어르프어크어르]",
           "phonetic": "[므어드어르프어크어르]",
-          "example_en": "The angry customer yelled that offensive motherfucker insult.",
-          "example_ko": "화가 난 손님은 그 불쾌한 욕설을 크게 내질렀습니다.",
-          "exampleTarget": "The angry customer yelled that offensive motherfucker insult.",
-          "exampleMeaning": "화가 난 손님은 그 불쾌한 욕설을 크게 내질렀습니다."
+          "example_en": "That motherfucker cut in front of me.",
+          "example_ko": "저 자식이 내 앞에 새치기 했어.",
+          "exampleTarget": "That motherfucker cut in front of me.",
+          "exampleMeaning": "저 자식이 내 앞에 새치기 했어."
         }
       ],
       "nodes": [
@@ -75604,14 +75604,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n1",
-          "meaning": "새색시",
+          "meaning": "신부",
           "pronunciation": "[브르아이드]",
           "pron": "[브르아이드]",
           "phonetic": "[브르아이드]",
-          "example_en": "a bride of Christ.",
-          "example_ko": "수녀.",
-          "exampleTarget": "a bride of Christ.",
-          "exampleMeaning": "수녀."
+          "example_en": "The bride wore a white dress.",
+          "example_ko": "신부는 하얀 드레스를 입었다.",
+          "exampleTarget": "The bride wore a white dress.",
+          "exampleMeaning": "신부는 하얀 드레스를 입었다."
         },
         {
           "id": "en_12504",
@@ -75626,9 +75626,9 @@
           "pron": "[프이스트]",
           "phonetic": "[프이스트]",
           "example_en": "I was pissed at him.",
-          "example_ko": "그에게 화를 냈다.",
+          "example_ko": "나는 그에게 화가 났다.",
           "exampleTarget": "I was pissed at him.",
-          "exampleMeaning": "그에게 화를 냈다."
+          "exampleMeaning": "나는 그에게 화가 났다."
         },
         {
           "id": "en_12505",
@@ -75655,14 +75655,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n1",
-          "meaning": "정교",
+          "meaning": "우정",
           "pronunciation": "[프르느드쉬이프]",
           "pron": "[프르느드쉬이프]",
           "phonetic": "[프르느드쉬이프]",
-          "example_en": "break up a friendship.",
-          "example_ko": "우정을 깨다 절교하다.",
-          "exampleTarget": "break up a friendship.",
-          "exampleMeaning": "우정을 깨다 절교하다."
+          "example_en": "Their friendship lasted for fifty years.",
+          "example_ko": "그들의 우정은 50년 동안 이어졌다.",
+          "exampleTarget": "Their friendship lasted for fifty years.",
+          "exampleMeaning": "그들의 우정은 50년 동안 이어졌다."
         },
         {
           "id": "en_12507",
@@ -75676,10 +75676,10 @@
           "pronunciation": "[드르어므애트이크]",
           "pron": "[드르어므애트이크]",
           "phonetic": "[드르어므애트이크]",
-          "example_en": "a dramatic event.",
-          "example_ko": "극적인 사건.",
-          "exampleTarget": "a dramatic event.",
-          "exampleMeaning": "극적인 사건."
+          "example_en": "The match had a dramatic ending.",
+          "example_ko": "그 경기는 극적인 결말을 맞았다.",
+          "exampleTarget": "The match had a dramatic ending.",
+          "exampleMeaning": "그 경기는 극적인 결말을 맞았다."
         },
         {
           "id": "en_12508",
@@ -75693,10 +75693,10 @@
           "pronunciation": "[르어브이으]",
           "pron": "[르어브이으]",
           "phonetic": "[르어브이으]",
-          "example_en": "a loving smile.",
-          "example_ko": "부드러운 미소.",
-          "exampleTarget": "a loving smile.",
-          "exampleMeaning": "부드러운 미소."
+          "example_en": "She comes from a loving family.",
+          "example_ko": "그녀는 사랑이 넘치는 가정에서 자랐다.",
+          "exampleTarget": "She comes from a loving family.",
+          "exampleMeaning": "그녀는 사랑이 넘치는 가정에서 자랐다."
         },
         {
           "id": "en_12509",
@@ -75706,14 +75706,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n1",
-          "meaning": "마땅히",
+          "meaning": "제대로 / 적절히",
           "pronunciation": "[프르아프어르이]",
           "pron": "[프르아프어르이]",
           "phonetic": "[프르아프어르이]",
-          "example_en": "The fax machine didnt work properly.",
-          "example_ko": "팩스가 잘 작동하지 않았다.",
-          "exampleTarget": "The fax machine didnt work properly.",
-          "exampleMeaning": "팩스가 잘 작동하지 않았다."
+          "example_en": "The fax machine didn't work properly.",
+          "example_ko": "팩스가 제대로 작동하지 않았다.",
+          "exampleTarget": "The fax machine didn't work properly.",
+          "exampleMeaning": "팩스가 제대로 작동하지 않았다."
         },
         {
           "id": "en_12510",
@@ -75740,7 +75740,7 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n2",
-          "meaning": "다분히",
+          "meaning": "대부분",
           "pronunciation": "[므우스트르이]",
           "pron": "[므우스트르이]",
           "phonetic": "[므우스트르이]",
@@ -75761,10 +75761,10 @@
           "pronunciation": "[츠어크]",
           "pron": "[츠어크]",
           "phonetic": "[츠어크]",
-          "example_en": "He chucked the cat under the chin.",
-          "example_ko": "그는 고양이의 턱 밑을 어루만졌다.",
-          "exampleTarget": "He chucked the cat under the chin.",
-          "exampleMeaning": "그는 고양이의 턱 밑을 어루만졌다."
+          "example_en": "He chucked the old shirt into the bin.",
+          "example_ko": "그는 낡은 셔츠를 쓰레기통에 버렸다.",
+          "exampleTarget": "He chucked the old shirt into the bin.",
+          "exampleMeaning": "그는 낡은 셔츠를 쓰레기통에 버렸다."
         },
         {
           "id": "en_12513",
@@ -75778,10 +75778,10 @@
           "pronunciation": "[드이르크트르이]",
           "pron": "[드이르크트르이]",
           "phonetic": "[드이르크트르이]",
-          "example_en": "go directly to the heart of the problem.",
-          "example_ko": "단숨에 문제의 핵심에 다가가다.",
-          "exampleTarget": "go directly to the heart of the problem.",
-          "exampleMeaning": "단숨에 문제의 핵심에 다가가다."
+          "example_en": "Please come directly to my office.",
+          "example_ko": "내 사무실로 곧바로 오세요.",
+          "exampleTarget": "Please come directly to my office.",
+          "exampleMeaning": "내 사무실로 곧바로 오세요."
         },
         {
           "id": "en_12514",
@@ -75795,10 +75795,10 @@
           "pronunciation": "[흐어느트이으]",
           "pron": "[흐어느트이으]",
           "phonetic": "[흐어느트이으]",
-          "example_en": "ban deer hunting.",
-          "example_ko": "사슴 사냥을 금지하다.",
-          "exampleTarget": "ban deer hunting.",
-          "exampleMeaning": "사슴 사냥을 금지하다."
+          "example_en": "He goes hunting every autumn.",
+          "example_ko": "그는 가을마다 사냥을 간다.",
+          "exampleTarget": "He goes hunting every autumn.",
+          "exampleMeaning": "그는 가을마다 사냥을 간다."
         },
         {
           "id": "en_12515",
@@ -75812,10 +75812,10 @@
           "pronunciation": "[드아우]",
           "pron": "[드아우]",
           "phonetic": "[드아우]",
-          "example_en": "Honor thy parents and cherish all thou hast.",
-          "example_ko": "부모를 공경하고 네가 가진 모든 것을 소중히 여겨라.",
-          "exampleTarget": "Honor thy parents and cherish all thou hast.",
-          "exampleMeaning": "부모를 공경하고 네가 가진 모든 것을 소중히 여겨라."
+          "example_en": "Thou shalt not steal.",
+          "example_ko": "너는 도둑질하지 말지니라.",
+          "exampleTarget": "Thou shalt not steal.",
+          "exampleMeaning": "너는 도둑질하지 말지니라."
         },
         {
           "id": "en_12516",
@@ -75876,14 +75876,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n2",
-          "meaning": "사고력",
+          "meaning": "지능 / 정보",
           "pronunciation": "[이느트르어즈어느스]",
           "pron": "[이느트르어즈어느스]",
           "phonetic": "[이느트르어즈어느스]",
-          "example_en": "human intelligence.",
-          "example_ko": "인지.",
-          "exampleTarget": "human intelligence.",
-          "exampleMeaning": "인지."
+          "example_en": "Artificial intelligence is changing our jobs.",
+          "example_ko": "인공지능이 우리의 일자리를 바꾸고 있다.",
+          "exampleTarget": "Artificial intelligence is changing our jobs.",
+          "exampleMeaning": "인공지능이 우리의 일자리를 바꾸고 있다."
         },
         {
           "id": "en_12520",
@@ -75893,14 +75893,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n2",
-          "meaning": "결승의",
+          "meaning": "이기는 / 우승한",
           "pronunciation": "[우느이으]",
           "pron": "[우느이으]",
           "phonetic": "[우느이으]",
-          "example_en": "the winning hit.",
-          "example_ko": "승리의 일타 결승타.",
-          "exampleTarget": "the winning hit.",
-          "exampleMeaning": "승리의 일타 결승타."
+          "example_en": "Our team is winning by two points.",
+          "example_ko": "우리 팀이 두 점 차로 이기고 있다.",
+          "exampleTarget": "Our team is winning by two points.",
+          "exampleMeaning": "우리 팀이 두 점 차로 이기고 있다."
         },
         {
           "id": "en_12521",
@@ -75914,10 +75914,10 @@
           "pronunciation": "[우이츠]",
           "pron": "[우이츠]",
           "phonetic": "[우이츠]",
-          "example_en": "witches Sabbath.",
-          "example_ko": "마녀 집회.",
-          "exampleTarget": "witches Sabbath.",
-          "exampleMeaning": "마녀 집회."
+          "example_en": "The witch flew away on her broom.",
+          "example_ko": "마녀는 빗자루를 타고 날아갔다.",
+          "exampleTarget": "The witch flew away on her broom.",
+          "exampleMeaning": "마녀는 빗자루를 타고 날아갔다."
         },
         {
           "id": "en_12522",
@@ -75948,10 +75948,10 @@
           "pronunciation": "[쉬애므프이느]",
           "pron": "[쉬애므프이느]",
           "phonetic": "[쉬애므프이느]",
-          "example_en": "People drank champagne to celebrate New Years Eve.",
-          "example_ko": "사람들은 신년 전야를 축하하기 위해 샴페인을 마셨다.",
-          "exampleTarget": "People drank champagne to celebrate New Years Eve.",
-          "exampleMeaning": "사람들은 신년 전야를 축하하기 위해 샴페인을 마셨다."
+          "example_en": "People drank champagne to celebrate New Year's Eve.",
+          "example_ko": "사람들은 연말 전야를 축하하기 위해 샴페인을 마셨다.",
+          "exampleTarget": "People drank champagne to celebrate New Year's Eve.",
+          "exampleMeaning": "사람들은 연말 전야를 축하하기 위해 샴페인을 마셨다."
         },
         {
           "id": "en_12524",
@@ -75978,14 +75978,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n5",
-          "meaning": "멀지",
+          "meaning": "언젠가",
           "pronunciation": "[someday]",
           "pron": "[someday]",
           "phonetic": "[someday]",
-          "example_en": "Someday somewhere well meet again.",
-          "example_ko": "언제 어디에선가 우리는 다시 만날 것이다.",
-          "exampleTarget": "Someday somewhere well meet again.",
-          "exampleMeaning": "언제 어디에선가 우리는 다시 만날 것이다."
+          "example_en": "Someday we will meet again.",
+          "example_ko": "언젠가 우리는 다시 만날 것이다.",
+          "exampleTarget": "Someday we will meet again.",
+          "exampleMeaning": "언젠가 우리는 다시 만날 것이다."
         },
         {
           "id": "en_12526",
@@ -75999,10 +75999,10 @@
           "pronunciation": "[프오르어느]",
           "pron": "[프오르어느]",
           "phonetic": "[프오르어느]",
-          "example_en": "fallen leaves.",
-          "example_ko": "낙엽.",
-          "exampleTarget": "fallen leaves.",
-          "exampleMeaning": "낙엽."
+          "example_en": "The fallen leaves covered the road.",
+          "example_ko": "떨어진 나뭇잎이 길을 덮었다.",
+          "exampleTarget": "The fallen leaves covered the road.",
+          "exampleMeaning": "떨어진 나뭇잎이 길을 덮었다."
         },
         {
           "id": "en_12527",
@@ -76012,14 +76012,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n5",
-          "meaning": "낯선",
+          "meaning": "낯선 사람",
           "pronunciation": "[스트르이느즈어르]",
           "pron": "[스트르이느즈어르]",
           "phonetic": "[스트르이느즈어르]",
-          "example_en": "make a stranger of a person.",
-          "example_ko": "사람을 남 취급하다.",
-          "exampleTarget": "make a stranger of a person.",
-          "exampleMeaning": "사람을 남 취급하다."
+          "example_en": "A stranger asked me for directions.",
+          "example_ko": "낯선 사람이 나에게 길을 물었다.",
+          "exampleTarget": "A stranger asked me for directions.",
+          "exampleMeaning": "낯선 사람이 나에게 길을 물었다."
         },
         {
           "id": "en_12528",
@@ -76063,14 +76063,14 @@
           "level": "B2",
           "unitId": "unit_125",
           "nodeId": "en_u125_n5",
-          "meaning": "미국",
+          "meaning": "미국인들",
           "pronunciation": "[어므르이크어느]",
           "pron": "[어므르이크어느]",
           "phonetic": "[어므르이크어느]",
-          "example_en": "the American flag.",
-          "example_ko": "미국 국기.",
-          "exampleTarget": "the American flag.",
-          "exampleMeaning": "미국 국기."
+          "example_en": "Many Americans travel abroad in summer.",
+          "example_ko": "많은 미국인들이 여름에 해외로 여행한다.",
+          "exampleTarget": "Many Americans travel abroad in summer.",
+          "exampleMeaning": "많은 미국인들이 여름에 해외로 여행한다."
         }
       ],
       "nodes": [
@@ -76179,7 +76179,7 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n1",
-          "meaning": "그을림",
+          "meaning": "흡연 / 담배 피우기",
           "pronunciation": "[스므우크이으]",
           "pron": "[스므우크이으]",
           "phonetic": "[스므우크이으]",
@@ -76234,10 +76234,10 @@
           "pronunciation": "[이프르어르]",
           "pron": "[이프르어르]",
           "phonetic": "[이프르어르]",
-          "example_en": "April is the cruelest month.4.",
-          "example_ko": "4월은 가장 잔인한 달.",
-          "exampleTarget": "April is the cruelest month.4.",
-          "exampleMeaning": "4월은 가장 잔인한 달."
+          "example_en": "The cherry trees bloom in April.",
+          "example_ko": "벚나무는 4월에 꽃이 핀다.",
+          "exampleTarget": "The cherry trees bloom in April.",
+          "exampleMeaning": "벚나무는 4월에 꽃이 핀다."
         },
         {
           "id": "en_12605",
@@ -76268,10 +76268,10 @@
           "pronunciation": "[프르쉬어스]",
           "pron": "[프르쉬어스]",
           "phonetic": "[프르쉬어스]",
-          "example_en": "precious garments.",
-          "example_ko": "값비싼 의상.",
-          "exampleTarget": "precious garments.",
-          "exampleMeaning": "값비싼 의상."
+          "example_en": "Time is more precious than money.",
+          "example_ko": "시간은 돈보다 귀하다.",
+          "exampleTarget": "Time is more precious than money.",
+          "exampleMeaning": "시간은 돈보다 귀하다."
         },
         {
           "id": "en_12607",
@@ -76281,14 +76281,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n1",
-          "meaning": "물적",
+          "meaning": "재료 / 물질",
           "pronunciation": "[므어트어르이어르]",
           "pron": "[므어트어르이어르]",
           "phonetic": "[므어트어르이어르]",
-          "example_en": "construction materials.",
-          "example_ko": "건축 재료.",
-          "exampleTarget": "construction materials.",
-          "exampleMeaning": "건축 재료."
+          "example_en": "The dress is made of soft material.",
+          "example_ko": "그 드레스는 부드러운 재료로 만들어졌다.",
+          "exampleTarget": "The dress is made of soft material.",
+          "exampleMeaning": "그 드레스는 부드러운 재료로 만들어졌다."
         },
         {
           "id": "en_12608",
@@ -76315,7 +76315,7 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n1",
-          "meaning": "기관사실",
+          "meaning": "택시",
           "pronunciation": "[크애브]",
           "pron": "[크애브]",
           "phonetic": "[크애브]",
@@ -76349,7 +76349,7 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n2",
-          "meaning": "운반된",
+          "meaning": "날랐다 / 들었다 (carry의 과거형)",
           "pronunciation": "[크애르이드]",
           "pron": "[크애르이드]",
           "phonetic": "[크애르이드]",
@@ -76366,14 +76366,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n2",
-          "meaning": "대성공의",
+          "meaning": "성공한",
           "pronunciation": "[스어크스프어르]",
           "pron": "[스어크스프어르]",
           "phonetic": "[스어크스프어르]",
-          "example_en": "a successful entrant.",
-          "example_ko": "당선 입후보자.",
-          "exampleTarget": "a successful entrant.",
-          "exampleMeaning": "당선 입후보자."
+          "example_en": "She is a successful businesswoman.",
+          "example_ko": "그녀는 성공한 사업가다.",
+          "exampleTarget": "She is a successful businesswoman.",
+          "exampleMeaning": "그녀는 성공한 사업가다."
         },
         {
           "id": "en_12613",
@@ -76383,14 +76383,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n2",
-          "meaning": "이브",
+          "meaning": "전날 밤 / 이브",
           "pronunciation": "[이브]",
           "pron": "[이브]",
           "phonetic": "[이브]",
-          "example_en": "Christmas Eve.",
-          "example_ko": "크리스마스 이브.",
-          "exampleTarget": "Christmas Eve.",
-          "exampleMeaning": "크리스마스 이브."
+          "example_en": "We stayed home on New Year's Eve.",
+          "example_ko": "우리는 연말 전야에 집에 머물렀다.",
+          "exampleTarget": "We stayed home on New Year's Eve.",
+          "exampleMeaning": "우리는 연말 전야에 집에 머물렀다."
         },
         {
           "id": "en_12614",
@@ -76400,14 +76400,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n2",
-          "meaning": "잘못",
+          "meaning": "실수들",
           "pronunciation": "[므이스트이크]",
           "pron": "[므이스트이크]",
           "phonetic": "[므이스트이크]",
-          "example_en": "Theres no mistake about it.",
-          "example_ko": "그 일은 틀림이 없다 그 일은 분명하다.",
-          "exampleTarget": "Theres no mistake about it.",
-          "exampleMeaning": "그 일은 틀림이 없다 그 일은 분명하다."
+          "example_en": "Everyone makes mistakes sometimes.",
+          "example_ko": "누구나 가끔 실수를 한다.",
+          "exampleTarget": "Everyone makes mistakes sometimes.",
+          "exampleMeaning": "누구나 가끔 실수를 한다."
         },
         {
           "id": "en_12615",
@@ -76451,14 +76451,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n2",
-          "meaning": "가축",
+          "meaning": "생물 / 동물",
           "pronunciation": "[크르츠어르]",
           "pron": "[크르츠어르]",
           "phonetic": "[크르츠어르]",
-          "example_en": "dumb creatures.",
-          "example_ko": "동물.",
-          "exampleTarget": "dumb creatures.",
-          "exampleMeaning": "동물."
+          "example_en": "The forest is full of small creatures.",
+          "example_ko": "그 숲은 작은 생물들로 가득하다.",
+          "exampleTarget": "The forest is full of small creatures.",
+          "exampleMeaning": "그 숲은 작은 생물들로 가득하다."
         },
         {
           "id": "en_12618",
@@ -76489,10 +76489,10 @@
           "pronunciation": "[크르느이으]",
           "pron": "[크르느이으]",
           "phonetic": "[크르느이으]",
-          "example_en": "general cleaning.",
-          "example_ko": "대청소.",
-          "exampleTarget": "general cleaning.",
-          "exampleMeaning": "대청소."
+          "example_en": "She is cleaning the kitchen now.",
+          "example_ko": "그녀는 지금 부엌을 청소하고 있다.",
+          "exampleTarget": "She is cleaning the kitchen now.",
+          "exampleMeaning": "그녀는 지금 부엌을 청소하고 있다."
         },
         {
           "id": "en_12620",
@@ -76536,13 +76536,13 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n5",
-          "meaning": "할 것이다",
+          "meaning": "~할 것이다 (will의 축약)",
           "pronunciation": "[ll]",
           "pron": "[ll]",
           "phonetic": "[ll]",
-          "example_en": "They ll send the confirmation email very soon.",
+          "example_en": "They'll send the confirmation email very soon.",
           "example_ko": "그들이 곧 확인 이메일을 보내줄 것입니다.",
-          "exampleTarget": "They ll send the confirmation email very soon.",
+          "exampleTarget": "They'll send the confirmation email very soon.",
           "exampleMeaning": "그들이 곧 확인 이메일을 보내줄 것입니다."
         },
         {
@@ -76625,10 +76625,10 @@
           "pronunciation": "[드아르크느이스]",
           "pron": "[드아르크느이스]",
           "phonetic": "[드아르크느이스]",
-          "example_en": "in the gathering darkness.",
-          "example_ko": "땅거미 질 때에.",
-          "exampleTarget": "in the gathering darkness.",
-          "exampleMeaning": "땅거미 질 때에."
+          "example_en": "The lights went out and darkness filled the room.",
+          "example_ko": "불이 꺼지고 방이 어둠으로 가득 찼다.",
+          "exampleTarget": "The lights went out and darkness filled the room.",
+          "exampleMeaning": "불이 꺼지고 방이 어둠으로 가득 찼다."
         },
         {
           "id": "en_12628",
@@ -76655,14 +76655,14 @@
           "level": "B2",
           "unitId": "unit_126",
           "nodeId": "en_u126_n5",
-          "meaning": "구술",
+          "meaning": "말해진 / 구어의",
           "pronunciation": "[스프우크어느]",
           "pron": "[스프우크어느]",
           "phonetic": "[스프우크어느]",
-          "example_en": "spoken language.",
-          "example_ko": "구어.",
-          "exampleTarget": "spoken language.",
-          "exampleMeaning": "구어."
+          "example_en": "English is spoken in many countries.",
+          "example_ko": "영어는 많은 나라에서 사용된다.",
+          "exampleTarget": "English is spoken in many countries.",
+          "exampleMeaning": "영어는 많은 나라에서 사용된다."
         },
         {
           "id": "en_12630",
@@ -76788,14 +76788,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n1",
-          "meaning": "용액",
+          "meaning": "해결책 / 용액",
           "pronunciation": "[스어르쉬어느]",
           "pron": "[스어르쉬어느]",
           "phonetic": "[스어르쉬어느]",
-          "example_en": "a peaceful solution to a problem.",
-          "example_ko": "문제에 대한 평화적 해결책.",
-          "exampleTarget": "a peaceful solution to a problem.",
-          "exampleMeaning": "문제에 대한 평화적 해결책."
+          "example_en": "We found a simple solution to the problem.",
+          "example_ko": "우리는 그 문제에 대한 간단한 해결책을 찾았다.",
+          "exampleTarget": "We found a simple solution to the problem.",
+          "exampleMeaning": "우리는 그 문제에 대한 간단한 해결책을 찾았다."
         },
         {
           "id": "en_12702",
@@ -76809,10 +76809,10 @@
           "pronunciation": "[이크스프르우지어느]",
           "pron": "[이크스프르우지어느]",
           "phonetic": "[이크스프르우지어느]",
-          "example_en": "an atomic explosion.",
-          "example_ko": "핵폭발.",
-          "exampleTarget": "an atomic explosion.",
-          "exampleMeaning": "핵폭발."
+          "example_en": "The explosion broke every window nearby.",
+          "example_ko": "그 폭발로 근처의 모든 창문이 깨졌다.",
+          "exampleTarget": "The explosion broke every window nearby.",
+          "exampleMeaning": "그 폭발로 근처의 모든 창문이 깨졌다."
         },
         {
           "id": "en_12703",
@@ -76890,14 +76890,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n1",
-          "meaning": "연소",
+          "meaning": "젊음 / 청년",
           "pronunciation": "[유스]",
           "pron": "[유스]",
           "phonetic": "[유스]",
-          "example_en": "eternal youth.",
-          "example_ko": "영원한 젊음 불로불사.",
-          "exampleTarget": "eternal youth.",
-          "exampleMeaning": "영원한 젊음 불로불사."
+          "example_en": "He spent his youth in the countryside.",
+          "example_ko": "그는 시골에서 청년기를 보냈다.",
+          "exampleTarget": "He spent his youth in the countryside.",
+          "exampleMeaning": "그는 시골에서 청년기를 보냈다."
         },
         {
           "id": "en_12708",
@@ -76945,10 +76945,10 @@
           "pronunciation": "[프아르크이으]",
           "pron": "[프아르크이으]",
           "phonetic": "[프아르크이으]",
-          "example_en": "illegal parking.",
-          "example_ko": "불법 주차.",
-          "exampleTarget": "illegal parking.",
-          "exampleMeaning": "불법 주차."
+          "example_en": "Parking is not allowed on this street.",
+          "example_ko": "이 거리에는 주차가 허용되지 않는다.",
+          "exampleTarget": "Parking is not allowed on this street.",
+          "exampleMeaning": "이 거리에는 주차가 허용되지 않는다."
         },
         {
           "id": "en_12711",
@@ -76962,10 +76962,10 @@
           "pronunciation": "[스트에어르이으]",
           "pron": "[스트에어르이으]",
           "phonetic": "[스트에어르이으]",
-          "example_en": "a picture painted in staring colors.",
-          "example_ko": "화려한 색으로 그린 그림.",
-          "exampleTarget": "a picture painted in staring colors.",
-          "exampleMeaning": "화려한 색으로 그린 그림."
+          "example_en": "She was staring at the screen for hours.",
+          "example_ko": "그녀는 몇 시간 동안 화면을 빤히 쳐다보고 있었다.",
+          "exampleTarget": "She was staring at the screen for hours.",
+          "exampleMeaning": "그녀는 몇 시간 동안 화면을 빤히 쳐다보고 있었다."
         },
         {
           "id": "en_12712",
@@ -76992,14 +76992,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n2",
-          "meaning": "드물다",
+          "meaning": "특이한 / 드문",
           "pronunciation": "[unusual]",
           "pron": "[unusual]",
           "phonetic": "[unusual]",
-          "example_en": "a writer of unusual talent.",
-          "example_ko": "비범한 재주를 가진 작가.",
-          "exampleTarget": "a writer of unusual talent.",
-          "exampleMeaning": "비범한 재주를 가진 작가."
+          "example_en": "It is unusual to see snow here.",
+          "example_ko": "여기서 눈을 보는 것은 드문 일이다.",
+          "exampleTarget": "It is unusual to see snow here.",
+          "exampleMeaning": "여기서 눈을 보는 것은 드문 일이다."
         },
         {
           "id": "en_12714",
@@ -77009,14 +77009,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n2",
-          "meaning": "보고자",
+          "meaning": "기자",
           "pronunciation": "[르이프오르트어르]",
           "pron": "[르이프오르트어르]",
           "phonetic": "[르이프오르트어르]",
-          "example_en": "a sports reporter.",
-          "example_ko": "스포츠 기자.",
-          "exampleTarget": "a sports reporter.",
-          "exampleMeaning": "스포츠 기자."
+          "example_en": "The reporter asked the mayor a question.",
+          "example_ko": "기자가 시장에게 질문을 했다.",
+          "exampleTarget": "The reporter asked the mayor a question.",
+          "exampleMeaning": "기자가 시장에게 질문을 했다."
         },
         {
           "id": "en_12715",
@@ -77026,14 +77026,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n2",
-          "meaning": "설비",
+          "meaning": "장비 / 설비",
           "pronunciation": "[이크우프므어느트]",
           "pron": "[이크우프므어느트]",
           "phonetic": "[이크우프므어느트]",
-          "example_en": "laboratory equipment.",
-          "example_ko": "실험 설비.",
-          "exampleTarget": "laboratory equipment.",
-          "exampleMeaning": "실험 설비."
+          "example_en": "The gym has modern equipment.",
+          "example_ko": "그 체육관은 최신 장비를 갖추고 있다.",
+          "exampleTarget": "The gym has modern equipment.",
+          "exampleMeaning": "그 체육관은 최신 장비를 갖추고 있다."
         },
         {
           "id": "en_12716",
@@ -77064,10 +77064,10 @@
           "pronunciation": "[트르애프]",
           "pron": "[트르애프]",
           "phonetic": "[트르애프]",
-          "example_en": "a mouse trap.",
-          "example_ko": "쥐덫.",
-          "exampleTarget": "a mouse trap.",
-          "exampleMeaning": "쥐덫."
+          "example_en": "The cat was trapped in the tree.",
+          "example_ko": "고양이가 나무 위에 갇혔다.",
+          "exampleTarget": "The cat was trapped in the tree.",
+          "exampleMeaning": "고양이가 나무 위에 갇혔다."
         },
         {
           "id": "en_12718",
@@ -77077,14 +77077,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n2",
-          "meaning": "수색",
+          "meaning": "찾는 / 수색",
           "pronunciation": "[스어르츠이으]",
           "pron": "[스어르츠이으]",
           "phonetic": "[스어르츠이으]",
-          "example_en": "a searching examination.",
-          "example_ko": "면밀한 검사.",
-          "exampleTarget": "a searching examination.",
-          "exampleMeaning": "면밀한 검사."
+          "example_en": "The police are searching the building.",
+          "example_ko": "경찰이 건물을 수색하고 있다.",
+          "exampleTarget": "The police are searching the building.",
+          "exampleMeaning": "경찰이 건물을 수색하고 있다."
         },
         {
           "id": "en_12719",
@@ -77111,14 +77111,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n2",
-          "meaning": "거나한",
+          "meaning": "즐거운",
           "pronunciation": "[므르이]",
           "pron": "[므르이]",
           "phonetic": "[므르이]",
-          "example_en": "a merry laugh.",
-          "example_ko": "명랑한 웃음소리.",
-          "exampleTarget": "a merry laugh.",
-          "exampleMeaning": "명랑한 웃음소리."
+          "example_en": "We wish you a merry Christmas.",
+          "example_ko": "즐거운 크리스마스 보내세요.",
+          "exampleTarget": "We wish you a merry Christmas.",
+          "exampleMeaning": "즐거운 크리스마스 보내세요."
         },
         {
           "id": "en_12721",
@@ -77128,14 +77128,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n5",
-          "meaning": "결산",
+          "meaning": "닫는 / 마감",
           "pronunciation": "[크르우즈이으]",
           "pron": "[크르우즈이으]",
           "phonetic": "[크르우즈이으]",
-          "example_en": "a closing address.",
-          "example_ko": "폐회사.",
-          "exampleTarget": "a closing address.",
-          "exampleMeaning": "폐회사."
+          "example_en": "The shop is closing in ten minutes.",
+          "example_ko": "가게는 10분 후에 문을 닫는다.",
+          "exampleTarget": "The shop is closing in ten minutes.",
+          "exampleMeaning": "가게는 10분 후에 문을 닫는다."
         },
         {
           "id": "en_12722",
@@ -77145,7 +77145,7 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n5",
-          "meaning": "천자",
+          "meaning": "황제",
           "pronunciation": "[므프어르어르]",
           "pron": "[므프어르어르]",
           "phonetic": "[므프어르어르]",
@@ -77200,10 +77200,10 @@
           "pronunciation": "[애크트어르]",
           "pron": "[애크트어르]",
           "phonetic": "[애크트어르]",
-          "example_en": "a film actor.",
-          "example_ko": "영화 배우.",
-          "exampleTarget": "a film actor.",
-          "exampleMeaning": "영화 배우."
+          "example_en": "He is a famous actor in Spain.",
+          "example_ko": "그는 스페인에서 유명한 배우다.",
+          "exampleTarget": "He is a famous actor in Spain.",
+          "exampleMeaning": "그는 스페인에서 유명한 배우다."
         },
         {
           "id": "en_12726",
@@ -77234,10 +77234,10 @@
           "pronunciation": "[르드이으]",
           "pron": "[르드이으]",
           "phonetic": "[르드이으]",
-          "example_en": "a leading figure.",
-          "example_ko": "주요인물.",
-          "exampleTarget": "a leading figure.",
-          "exampleMeaning": "주요인물."
+          "example_en": "She is a leading expert on climate.",
+          "example_ko": "그녀는 기후 분야의 대표적인 전문가다.",
+          "exampleTarget": "She is a leading expert on climate.",
+          "exampleMeaning": "그녀는 기후 분야의 대표적인 전문가다."
         },
         {
           "id": "en_12728",
@@ -77247,14 +77247,14 @@
           "level": "B2",
           "unitId": "unit_127",
           "nodeId": "en_u127_n5",
-          "meaning": "극진하다",
+          "meaning": "친절한 / 다정한",
           "pronunciation": "[프르느드르이]",
           "pron": "[프르느드르이]",
           "phonetic": "[프르느드르이]",
-          "example_en": "friendly advice.",
-          "example_ko": "친절한 충고.",
-          "exampleTarget": "friendly advice.",
-          "exampleMeaning": "친절한 충고."
+          "example_en": "The neighbors are very friendly.",
+          "example_ko": "이웃들은 아주 친절하다.",
+          "exampleTarget": "The neighbors are very friendly.",
+          "exampleMeaning": "이웃들은 아주 친절하다."
         },
         {
           "id": "en_12729",
@@ -77285,10 +77285,10 @@
           "pronunciation": "[츠우즈느]",
           "pron": "[츠우즈느]",
           "phonetic": "[츠우즈느]",
-          "example_en": "a chosen few.",
-          "example_ko": "선택된 소수의 엘리트.",
-          "exampleTarget": "a chosen few.",
-          "exampleMeaning": "선택된 소수의 엘리트."
+          "example_en": "She was chosen as the team captain.",
+          "example_ko": "그녀는 팀 주장으로 선택되었다.",
+          "exampleTarget": "She was chosen as the team captain.",
+          "exampleMeaning": "그녀는 팀 주장으로 선택되었다."
         }
       ],
       "nodes": [
@@ -77397,7 +77397,7 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n1",
-          "meaning": "여자이름",
+          "meaning": "줄리아 (인명)",
           "pronunciation": "[즈르이어]",
           "pron": "[즈르이어]",
           "phonetic": "[즈르이어]",
@@ -77418,10 +77418,10 @@
           "pronunciation": "[츠아르므이으]",
           "pron": "[츠아르므이으]",
           "phonetic": "[츠아르므이으]",
-          "example_en": "a charming gentleman.",
-          "example_ko": "매력적인 신사.",
-          "exampleTarget": "a charming gentleman.",
-          "exampleMeaning": "매력적인 신사."
+          "example_en": "The old town is very charming.",
+          "example_ko": "그 옛 마을은 아주 매력적이다.",
+          "exampleTarget": "The old town is very charming.",
+          "exampleMeaning": "그 옛 마을은 아주 매력적이다."
         },
         {
           "id": "en_12803",
@@ -77431,14 +77431,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n1",
-          "meaning": "안된다",
+          "meaning": "~하면 안 된다 (mustn't의 축약)",
           "pronunciation": "[머슨트]",
           "pron": "[머슨트]",
           "phonetic": "[머슨트]",
-          "example_en": "You must not go there.",
-          "example_ko": "당신은 절대로 거기에 가면 안 됩니다.",
-          "exampleTarget": "You must not go there.",
-          "exampleMeaning": "당신은 절대로 거기에 가면 안 됩니다."
+          "example_en": "You mustn't go there alone.",
+          "example_ko": "너는 거기에 혼자 가면 안 된다.",
+          "exampleTarget": "You mustn't go there alone.",
+          "exampleMeaning": "너는 거기에 혼자 가면 안 된다."
         },
         {
           "id": "en_12804",
@@ -77465,14 +77465,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n1",
-          "meaning": "박식",
+          "meaning": "배움 / 학습",
           "pronunciation": "[르어르느이으]",
           "pron": "[르어르느이으]",
           "phonetic": "[르어르느이으]",
-          "example_en": "a man of profound learning.",
-          "example_ko": "학문에 조예가 깊은 사람.",
-          "exampleTarget": "a man of profound learning.",
-          "exampleMeaning": "학문에 조예가 깊은 사람."
+          "example_en": "She is learning to play the guitar.",
+          "example_ko": "그녀는 기타 치는 법을 배우고 있다.",
+          "exampleTarget": "She is learning to play the guitar.",
+          "exampleMeaning": "그녀는 기타 치는 법을 배우고 있다."
         },
         {
           "id": "en_12806",
@@ -77486,10 +77486,10 @@
           "pronunciation": "[르어브이트어르]",
           "pron": "[르어브이트어르]",
           "phonetic": "[르어브이트어르]",
-          "example_en": "go up in an elevator.",
-          "example_ko": "엘리베이터로 올라가다.",
-          "exampleTarget": "go up in an elevator.",
-          "exampleMeaning": "엘리베이터로 올라가다."
+          "example_en": "The elevator is out of order today.",
+          "example_ko": "오늘 엘리베이터가 고장 났다.",
+          "exampleTarget": "The elevator is out of order today.",
+          "exampleMeaning": "오늘 엘리베이터가 고장 났다."
         },
         {
           "id": "en_12807",
@@ -77503,10 +77503,10 @@
           "pronunciation": "[크으드어므]",
           "pron": "[크으드어므]",
           "phonetic": "[크으드어므]",
-          "example_en": "the United Kingdom.",
-          "example_ko": "연합 왕국 영국.",
-          "exampleTarget": "the United Kingdom.",
-          "exampleMeaning": "연합 왕국 영국."
+          "example_en": "The king ruled his kingdom for forty years.",
+          "example_ko": "그 왕은 40년 동안 왕국을 다스렸다.",
+          "exampleTarget": "The king ruled his kingdom for forty years.",
+          "exampleMeaning": "그 왕은 40년 동안 왕국을 다스렸다."
         },
         {
           "id": "en_12808",
@@ -77554,10 +77554,10 @@
           "pronunciation": "[흐이느이스]",
           "pron": "[흐이느이스]",
           "phonetic": "[흐이느이스]",
-          "example_en": "the highness of the wall.",
-          "example_ko": "벽이 높음.",
-          "exampleTarget": "the highness of the wall.",
-          "exampleMeaning": "벽이 높음."
+          "example_en": "Your Highness, the guests have arrived.",
+          "example_ko": "전하, 손님들이 도착했습니다.",
+          "exampleTarget": "Your Highness, the guests have arrived.",
+          "exampleMeaning": "전하, 손님들이 도착했습니다."
         },
         {
           "id": "en_12811",
@@ -77571,10 +77571,10 @@
           "pronunciation": "[프쉬이으]",
           "pron": "[프쉬이으]",
           "phonetic": "[프쉬이으]",
-          "example_en": "do fishing.",
-          "example_ko": "낚시질을 하다.",
-          "exampleTarget": "do fishing.",
-          "exampleMeaning": "낚시질을 하다."
+          "example_en": "We went fishing at the lake.",
+          "example_ko": "우리는 호수로 낚시를 갔다.",
+          "exampleTarget": "We went fishing at the lake.",
+          "exampleMeaning": "우리는 호수로 낚시를 갔다."
         },
         {
           "id": "en_12812",
@@ -77584,14 +77584,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n2",
-          "meaning": "어디선가",
+          "meaning": "언젠가",
           "pronunciation": "[스어므트이므]",
           "pron": "[스어므트이므]",
           "phonetic": "[스어므트이므]",
-          "example_en": "sometime ago.",
-          "example_ko": "얼마 전에.",
-          "exampleTarget": "sometime ago.",
-          "exampleMeaning": "얼마 전에."
+          "example_en": "Let's have lunch sometime next week.",
+          "example_ko": "다음 주 언젠가 점심을 같이 하자.",
+          "exampleTarget": "Let's have lunch sometime next week.",
+          "exampleMeaning": "다음 주 언젠가 점심을 같이 하자."
         },
         {
           "id": "en_12813",
@@ -77601,14 +77601,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n2",
-          "meaning": "거부",
+          "meaning": "부정적인 / 부정의",
           "pronunciation": "[느어트이브]",
           "pron": "[느어트이브]",
           "phonetic": "[느어트이브]",
-          "example_en": "a negative sentence.",
-          "example_ko": "부정문.",
-          "exampleTarget": "a negative sentence.",
-          "exampleMeaning": "부정문."
+          "example_en": "Don't be so negative about everything.",
+          "example_ko": "모든 일에 그렇게 부정적이지 마라.",
+          "exampleTarget": "Don't be so negative about everything.",
+          "exampleMeaning": "모든 일에 그렇게 부정적이지 마라."
         },
         {
           "id": "en_12814",
@@ -77622,10 +77622,10 @@
           "pronunciation": "[우어르크어르]",
           "pron": "[우어르크어르]",
           "phonetic": "[우어르크어르]",
-          "example_en": "a good worker.",
-          "example_ko": "일 잘하는 사람.",
-          "exampleTarget": "a good worker.",
-          "exampleMeaning": "일 잘하는 사람."
+          "example_en": "The workers finished the job early.",
+          "example_ko": "노동자들이 일을 일찍 끝냈다.",
+          "exampleTarget": "The workers finished the job early.",
+          "exampleMeaning": "노동자들이 일을 일찍 끝냈다."
         },
         {
           "id": "en_12815",
@@ -77639,10 +77639,10 @@
           "pronunciation": "[어느드어르스트애느드이으]",
           "pron": "[어느드어르스트애느드이으]",
           "phonetic": "[어느드어르스트애느드이으]",
-          "example_en": "to my understanding.",
-          "example_ko": "내가 이해하는 한은.",
-          "exampleTarget": "to my understanding.",
-          "exampleMeaning": "내가 이해하는 한은."
+          "example_en": "Thank you for understanding my situation.",
+          "example_ko": "제 상황을 이해해 주셔서 감사합니다.",
+          "exampleTarget": "Thank you for understanding my situation.",
+          "exampleMeaning": "제 상황을 이해해 주셔서 감사합니다."
         },
         {
           "id": "en_12816",
@@ -77652,7 +77652,7 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n2",
-          "meaning": "숨결이",
+          "meaning": "숨을 헐떡이는",
           "pronunciation": "[그애스프이으]",
           "pron": "[그애스프이으]",
           "phonetic": "[그애스프이으]",
@@ -77669,14 +77669,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n2",
-          "meaning": "꼬박",
+          "meaning": "완전히",
           "pronunciation": "[프르이]",
           "pron": "[프르이]",
           "phonetic": "[프르이]",
-          "example_en": "a fully automatic washing machine.",
-          "example_ko": "전자동 세탁기.",
-          "exampleTarget": "a fully automatic washing machine.",
-          "exampleMeaning": "전자동 세탁기."
+          "example_en": "I fully agree with your plan.",
+          "example_ko": "나는 당신의 계획에 전적으로 동의한다.",
+          "exampleTarget": "I fully agree with your plan.",
+          "exampleMeaning": "나는 당신의 계획에 전적으로 동의한다."
         },
         {
           "id": "en_12818",
@@ -77686,7 +77686,7 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n2",
-          "meaning": "개똥지빠귀",
+          "meaning": "울새 / 로빈 (인명)",
           "pronunciation": "[르아브이느]",
           "pron": "[르아브이느]",
           "phonetic": "[르아브이느]",
@@ -77707,10 +77707,10 @@
           "pronunciation": "[르이트어르]",
           "pron": "[르이트어르]",
           "phonetic": "[르이트어르]",
-          "example_en": "a writer of verse.",
-          "example_ko": "시인.",
-          "exampleTarget": "a writer of verse.",
-          "exampleMeaning": "시인."
+          "example_en": "She is a writer of children's books.",
+          "example_ko": "그녀는 어린이 책 작가다.",
+          "exampleTarget": "She is a writer of children's books.",
+          "exampleMeaning": "그녀는 어린이 책 작가다."
         },
         {
           "id": "en_12820",
@@ -77724,10 +77724,10 @@
           "pronunciation": "[느트어르느애쉬어느어르]",
           "pron": "[느트어르느애쉬어느어르]",
           "phonetic": "[느트어르느애쉬어느어르]",
-          "example_en": "an international call.",
-          "example_ko": "국제 전화.",
-          "exampleTarget": "an international call.",
-          "exampleMeaning": "국제 전화."
+          "example_en": "This is an international conference.",
+          "example_ko": "이것은 국제 회의다.",
+          "exampleTarget": "This is an international conference.",
+          "exampleMeaning": "이것은 국제 회의다."
         },
         {
           "id": "en_12821",
@@ -77737,7 +77737,7 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n5",
-          "meaning": "이드",
+          "meaning": "신분증 / 아이디",
           "pronunciation": "[이드]",
           "pron": "[이드]",
           "phonetic": "[이드]",
@@ -77775,10 +77775,10 @@
           "pronunciation": "[gunshot]",
           "pron": "[gunshot]",
           "phonetic": "[gunshot]",
-          "example_en": "within gunshot.",
-          "example_ko": "사정거리 안에.",
-          "exampleTarget": "within gunshot.",
-          "exampleMeaning": "사정거리 안에."
+          "example_en": "We heard a gunshot from the forest.",
+          "example_ko": "우리는 숲에서 총성을 들었다.",
+          "exampleTarget": "We heard a gunshot from the forest.",
+          "exampleMeaning": "우리는 숲에서 총성을 들었다."
         },
         {
           "id": "en_12824",
@@ -77792,10 +77792,10 @@
           "pronunciation": "[므브므어느트]",
           "pron": "[므브므어느트]",
           "phonetic": "[므브므어느트]",
-          "example_en": "the movement of planets.",
-          "example_ko": "행성 운동.",
-          "exampleTarget": "the movement of planets.",
-          "exampleMeaning": "행성 운동."
+          "example_en": "The dancer's movements were very graceful.",
+          "example_ko": "그 무용수의 움직임은 아주 우아했다.",
+          "exampleTarget": "The dancer's movements were very graceful.",
+          "exampleMeaning": "그 무용수의 움직임은 아주 우아했다."
         },
         {
           "id": "en_12825",
@@ -77809,10 +77809,10 @@
           "pronunciation": "[스어느드어르]",
           "pron": "[스어느드어르]",
           "phonetic": "[스어느드어르]",
-          "example_en": "a crash of thunder.",
-          "example_ko": "천둥.",
-          "exampleTarget": "a crash of thunder.",
-          "exampleMeaning": "천둥."
+          "example_en": "The thunder woke the children.",
+          "example_ko": "천둥 소리에 아이들이 깼다.",
+          "exampleTarget": "The thunder woke the children.",
+          "exampleMeaning": "천둥 소리에 아이들이 깼다."
         },
         {
           "id": "en_12826",
@@ -77822,14 +77822,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n5",
-          "meaning": "손실자",
+          "meaning": "패자",
           "pronunciation": "[르즈어르]",
           "pron": "[르즈어르]",
           "phonetic": "[르즈어르]",
-          "example_en": "a good loser.",
-          "example_ko": "지고도 떳떳한 사람.",
-          "exampleTarget": "a good loser.",
-          "exampleMeaning": "지고도 떳떳한 사람."
+          "example_en": "He is a good loser and never complains.",
+          "example_ko": "그는 지고도 불평하지 않는 사람이다.",
+          "exampleTarget": "He is a good loser and never complains.",
+          "exampleMeaning": "그는 지고도 불평하지 않는 사람이다."
         },
         {
           "id": "en_12827",
@@ -77839,14 +77839,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n5",
-          "meaning": "흐느껴",
+          "meaning": "흐느끼는",
           "pronunciation": "[스아브]",
           "pron": "[스아브]",
           "phonetic": "[스아브]",
-          "example_en": "sob with fear.",
-          "example_ko": "무서워서 흐느껴 울다.",
-          "exampleTarget": "sob with fear.",
-          "exampleMeaning": "무서워서 흐느껴 울다."
+          "example_en": "The child was sobbing in the corner.",
+          "example_ko": "아이가 구석에서 흐느껴 울고 있었다.",
+          "exampleTarget": "The child was sobbing in the corner.",
+          "exampleMeaning": "아이가 구석에서 흐느껴 울고 있었다."
         },
         {
           "id": "en_12828",
@@ -77856,14 +77856,14 @@
           "level": "B2",
           "unitId": "unit_128",
           "nodeId": "en_u128_n5",
-          "meaning": "경기연맹",
+          "meaning": "회의 / 학회",
           "pronunciation": "[크아느프어르어느스]",
           "pron": "[크아느프어르어느스]",
           "phonetic": "[크아느프어르어느스]",
-          "example_en": "attend an international conference.",
-          "example_ko": "국제 회의에 출석하다.",
-          "exampleTarget": "attend an international conference.",
-          "exampleMeaning": "국제 회의에 출석하다."
+          "example_en": "She attended an international conference in Berlin.",
+          "example_ko": "그녀는 베를린에서 열린 국제 회의에 참석했다.",
+          "exampleTarget": "She attended an international conference in Berlin.",
+          "exampleMeaning": "그녀는 베를린에서 열린 국제 회의에 참석했다."
         },
         {
           "id": "en_12829",
@@ -78044,10 +78044,10 @@
           "pronunciation": "[프르브이어스르이]",
           "pron": "[프르브이어스르이]",
           "phonetic": "[프르브이어스르이]",
-          "example_en": "three weeks previously.",
-          "example_ko": "삼주일 전에.",
-          "exampleTarget": "three weeks previously.",
-          "exampleMeaning": "삼주일 전에."
+          "example_en": "He previously worked at a bank.",
+          "example_ko": "그는 이전에 은행에서 일했다.",
+          "exampleTarget": "He previously worked at a bank.",
+          "exampleMeaning": "그는 이전에 은행에서 일했다."
         },
         {
           "id": "en_12904",
@@ -78095,10 +78095,10 @@
           "pronunciation": "[드이]",
           "pron": "[드이]",
           "phonetic": "[드이]",
-          "example_en": "I give thee my honest promise today.",
-          "example_ko": "오늘 그대에게 나의 진실한 약속을 드립니다.",
-          "exampleTarget": "I give thee my honest promise today.",
-          "exampleMeaning": "오늘 그대에게 나의 진실한 약속을 드립니다."
+          "example_en": "I shall always love thee.",
+          "example_ko": "나는 그대를 언제나 사랑하리라.",
+          "exampleTarget": "I shall always love thee.",
+          "exampleMeaning": "나는 그대를 언제나 사랑하리라."
         },
         {
           "id": "en_12907",
@@ -78112,10 +78112,10 @@
           "pronunciation": "[프어르스느트]",
           "pron": "[프어르스느트]",
           "phonetic": "[프어르스느트]",
-          "example_en": "tenths of a percent.",
-          "example_ko": "근소함.",
-          "exampleTarget": "tenths of a percent.",
-          "exampleMeaning": "근소함."
+          "example_en": "About thirty percent of the students agreed.",
+          "example_ko": "학생들의 약 30퍼센트가 동의했다.",
+          "exampleTarget": "About thirty percent of the students agreed.",
+          "exampleMeaning": "학생들의 약 30퍼센트가 동의했다."
         },
         {
           "id": "en_12908",
@@ -78130,9 +78130,9 @@
           "pron": "[느오르므어르이]",
           "phonetic": "[느오르므어르이]",
           "example_en": "We normally eat lunch around twelve thirty noon.",
-          "example_ko": "우리는 보통 낮 12시 30분쯤에 점심을 먹습니다.",
+          "example_ko": "우리는 보통 낮 12시 30분쯤 점심을 먹는다.",
           "exampleTarget": "We normally eat lunch around twelve thirty noon.",
-          "exampleMeaning": "우리는 보통 낮 12시 30분쯤에 점심을 먹습니다."
+          "exampleMeaning": "우리는 보통 낮 12시 30분쯤 점심을 먹는다."
         },
         {
           "id": "en_12909",
@@ -78146,10 +78146,10 @@
           "pronunciation": "[즈우크이쉬어느]",
           "pron": "[즈우크이쉬어느]",
           "phonetic": "[즈우크이쉬어느]",
-          "example_en": "intellectual education.",
-          "example_ko": "지육.",
-          "exampleTarget": "intellectual education.",
-          "exampleMeaning": "지육."
+          "example_en": "She received a good education in Spain.",
+          "example_ko": "그녀는 스페인에서 좋은 교육을 받았다.",
+          "exampleTarget": "She received a good education in Spain.",
+          "exampleMeaning": "그녀는 스페인에서 좋은 교육을 받았다."
         },
         {
           "id": "en_12910",
@@ -78180,10 +78180,10 @@
           "pronunciation": "[르에이프]",
           "pron": "[르에이프]",
           "phonetic": "[르에이프]",
-          "example_en": "a partial rape.",
-          "example_ko": "강간 미수.",
-          "exampleTarget": "a partial rape.",
-          "exampleMeaning": "강간 미수."
+          "example_en": "He was charged with rape.",
+          "example_ko": "그는 강간 혐의로 기소되었다.",
+          "exampleTarget": "He was charged with rape.",
+          "exampleMeaning": "그는 강간 혐의로 기소되었다."
         },
         {
           "id": "en_12912",
@@ -78214,10 +78214,10 @@
           "pronunciation": "[스르오느]",
           "pron": "[스르오느]",
           "phonetic": "[스르오느]",
-          "example_en": "The ball was thrown very high.",
-          "example_ko": "공이 매우 높이 던져졌다.",
-          "exampleTarget": "The ball was thrown very high.",
-          "exampleMeaning": "공이 매우 높이 던져졌다."
+          "example_en": "The ball was thrown over the fence.",
+          "example_ko": "공이 울타리 너머로 던져졌다.",
+          "exampleTarget": "The ball was thrown over the fence.",
+          "exampleMeaning": "공이 울타리 너머로 던져졌다."
         },
         {
           "id": "en_12914",
@@ -78231,10 +78231,10 @@
           "pronunciation": "[에크스흐이르]",
           "pron": "[에크스흐이르]",
           "phonetic": "[에크스흐이르]",
-          "example_en": "a fragrance exhaling from the flowers.",
-          "example_ko": "꽃에서 발산하는 향기.",
-          "exampleTarget": "a fragrance exhaling from the flowers.",
-          "exampleMeaning": "꽃에서 발산하는 향기."
+          "example_en": "She exhales slowly and relaxes.",
+          "example_ko": "그녀는 천천히 숨을 내쉬며 긴장을 푼다.",
+          "exampleTarget": "She exhales slowly and relaxes.",
+          "exampleMeaning": "그녀는 천천히 숨을 내쉬며 긴장을 푼다."
         },
         {
           "id": "en_12915",
@@ -78244,14 +78244,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n2",
-          "meaning": "권능",
+          "meaning": "권한 / 권위",
           "pronunciation": "[어스오르어트이]",
           "pron": "[어스오르어트이]",
           "phonetic": "[어스오르어트이]",
-          "example_en": "a person in authority.",
-          "example_ko": "권력을 쥐고 있는 사람.",
-          "exampleTarget": "a person in authority.",
-          "exampleMeaning": "권력을 쥐고 있는 사람."
+          "example_en": "The local authority approved the plan.",
+          "example_ko": "지방 당국이 그 계획을 승인했다.",
+          "exampleTarget": "The local authority approved the plan.",
+          "exampleMeaning": "지방 당국이 그 계획을 승인했다."
         },
         {
           "id": "en_12916",
@@ -78261,14 +78261,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n2",
-          "meaning": "감퇴",
+          "meaning": "실패",
           "pronunciation": "[프이르이어르]",
           "pron": "[프이르이어르]",
           "phonetic": "[프이르이어르]",
-          "example_en": "a failure in business.",
-          "example_ko": "사업의 실패.",
-          "exampleTarget": "a failure in business.",
-          "exampleMeaning": "사업의 실패."
+          "example_en": "The plan ended in failure.",
+          "example_ko": "그 계획은 실패로 끝났다.",
+          "exampleTarget": "The plan ended in failure.",
+          "exampleMeaning": "그 계획은 실패로 끝났다."
         },
         {
           "id": "en_12917",
@@ -78278,14 +78278,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n2",
-          "meaning": "치다",
+          "meaning": "치기 / 때리기",
           "pronunciation": "[흐이트]",
           "pron": "[흐이트]",
           "phonetic": "[흐이트]",
-          "example_en": "hit a nail with a hammer.",
-          "example_ko": "망치로 못을 치다.",
-          "exampleTarget": "hit a nail with a hammer.",
-          "exampleMeaning": "망치로 못을 치다."
+          "example_en": "He is hitting the ball very hard.",
+          "example_ko": "그는 공을 아주 세게 치고 있다.",
+          "exampleTarget": "He is hitting the ball very hard.",
+          "exampleMeaning": "그는 공을 아주 세게 치고 있다."
         },
         {
           "id": "en_12918",
@@ -78299,10 +78299,10 @@
           "pronunciation": "[스트어드이]",
           "pron": "[스트어드이]",
           "phonetic": "[스트어드이]",
-          "example_en": "be very fond of study.",
-          "example_ko": "공부를 무척 좋아하다.",
-          "exampleTarget": "be very fond of study.",
-          "exampleMeaning": "공부를 무척 좋아하다."
+          "example_en": "She is studying for her exam.",
+          "example_ko": "그녀는 시험공부를 하고 있다.",
+          "exampleTarget": "She is studying for her exam.",
+          "exampleMeaning": "그녀는 시험공부를 하고 있다."
         },
         {
           "id": "en_12919",
@@ -78329,14 +78329,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n2",
-          "meaning": "대담함",
+          "meaning": "자신감 / 신뢰",
           "pronunciation": "[크아느프어드어느스]",
           "pron": "[크아느프어드어느스]",
           "phonetic": "[크아느프어드어느스]",
-          "example_en": "build confidence.",
-          "example_ko": "신용을 쌓다.",
-          "exampleTarget": "build confidence.",
-          "exampleMeaning": "신용을 쌓다."
+          "example_en": "Practice helps you build confidence.",
+          "example_ko": "연습은 자신감을 키우는 데 도움이 된다.",
+          "exampleTarget": "Practice helps you build confidence.",
+          "exampleMeaning": "연습은 자신감을 키우는 데 도움이 된다."
         },
         {
           "id": "en_12921",
@@ -78346,7 +78346,7 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n5",
-          "meaning": "울안",
+          "meaning": "마당",
           "pronunciation": "[이아르드]",
           "pron": "[이아르드]",
           "phonetic": "[이아르드]",
@@ -78363,14 +78363,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n5",
-          "meaning": "가장",
+          "meaning": "사랑하는 / 가장 사랑받는",
           "pronunciation": "[브이르어브이드]",
           "pron": "[브이르어브이드]",
           "phonetic": "[브이르어브이드]",
-          "example_en": "find time for ones beloved reading.",
-          "example_ko": "아주 좋아하는 독서에 시간을 내다.",
-          "exampleTarget": "find time for ones beloved reading.",
-          "exampleMeaning": "아주 좋아하는 독서에 시간을 내다."
+          "example_en": "She spent the evening with her beloved family.",
+          "example_ko": "그녀는 저녁을 사랑하는 가족과 함께 보냈다.",
+          "exampleTarget": "She spent the evening with her beloved family.",
+          "exampleMeaning": "그녀는 저녁을 사랑하는 가족과 함께 보냈다."
         },
         {
           "id": "en_12923",
@@ -78380,14 +78380,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n5",
-          "meaning": "실재의",
+          "meaning": "실제의",
           "pronunciation": "[애크츠우어르]",
           "pron": "[애크츠우어르]",
           "phonetic": "[애크츠우어르]",
-          "example_en": "an actual case of bribery.",
-          "example_ko": "실제의 수회죄.",
-          "exampleTarget": "an actual case of bribery.",
-          "exampleMeaning": "실제의 수회죄."
+          "example_en": "The actual cost was higher than we expected.",
+          "example_ko": "실제 비용은 우리가 예상한 것보다 높았다.",
+          "exampleTarget": "The actual cost was higher than we expected.",
+          "exampleMeaning": "실제 비용은 우리가 예상한 것보다 높았다."
         },
         {
           "id": "en_12924",
@@ -78418,10 +78418,10 @@
           "pronunciation": "[흐이르이]",
           "pron": "[흐이르이]",
           "phonetic": "[흐이르이]",
-          "example_en": "highly painted.",
-          "example_ko": "짙은 화장을 한.",
-          "exampleTarget": "highly painted.",
-          "exampleMeaning": "짙은 화장을 한."
+          "example_en": "He is a highly respected teacher.",
+          "example_ko": "그는 매우 존경받는 교사다.",
+          "exampleTarget": "He is a highly respected teacher.",
+          "exampleMeaning": "그는 매우 존경받는 교사다."
         },
         {
           "id": "en_12926",
@@ -78435,10 +78435,10 @@
           "pronunciation": "[이므우쉬어느르]",
           "pron": "[이므우쉬어느르]",
           "phonetic": "[이므우쉬어느르]",
-          "example_en": "an emotional disturbance.",
-          "example_ko": "정서 장애.",
-          "exampleTarget": "an emotional disturbance.",
-          "exampleMeaning": "정서 장애."
+          "example_en": "It was an emotional day for everyone.",
+          "example_ko": "모두에게 감정적으로 힘든 날이었다.",
+          "exampleTarget": "It was an emotional day for everyone.",
+          "exampleMeaning": "모두에게 감정적으로 힘든 날이었다."
         },
         {
           "id": "en_12927",
@@ -78452,10 +78452,10 @@
           "pronunciation": "[스트이으]",
           "pron": "[스트이으]",
           "phonetic": "[스트이으]",
-          "example_en": "the setting of the moon.",
-          "example_ko": "달의 짐.",
-          "exampleTarget": "the setting of the moon.",
-          "exampleMeaning": "달의 짐."
+          "example_en": "The story has its setting in Seoul.",
+          "example_ko": "그 이야기는 서울을 배경으로 한다.",
+          "exampleTarget": "The story has its setting in Seoul.",
+          "exampleMeaning": "그 이야기는 서울을 배경으로 한다."
         },
         {
           "id": "en_12928",
@@ -78465,14 +78465,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n5",
-          "meaning": "아무것도",
+          "meaning": "아무것도 (nothing의 구어체)",
           "pronunciation": "[느어스이으]",
           "pron": "[느어스이으]",
           "phonetic": "[느어스이으]",
-          "example_en": "say nothing.",
-          "example_ko": "아무것도 말하지 않다.",
-          "exampleTarget": "say nothing.",
-          "exampleMeaning": "아무것도 말하지 않다."
+          "example_en": "There's nothin in the fridge.",
+          "example_ko": "냉장고에 아무것도 없다.",
+          "exampleTarget": "There's nothin in the fridge.",
+          "exampleMeaning": "냉장고에 아무것도 없다."
         },
         {
           "id": "en_12929",
@@ -78499,14 +78499,14 @@
           "level": "B2",
           "unitId": "unit_129",
           "nodeId": "en_u129_n5",
-          "meaning": "강탈",
+          "meaning": "강도 / 강탈",
           "pronunciation": "[르아브어르이]",
           "pron": "[르아브어르이]",
           "phonetic": "[르아브어르이]",
-          "example_en": "armed robbery.",
-          "example_ko": "무장 강도.",
-          "exampleTarget": "armed robbery.",
-          "exampleMeaning": "무장 강도."
+          "example_en": "The bank robbery happened at noon.",
+          "example_ko": "그 은행 강도 사건은 정오에 일어났다.",
+          "exampleTarget": "The bank robbery happened at noon.",
+          "exampleMeaning": "그 은행 강도 사건은 정오에 일어났다."
         }
       ],
       "nodes": [
@@ -78666,14 +78666,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n1",
-          "meaning": "낱낱이",
+          "meaning": "완전히",
           "pronunciation": "[이느트이어르이]",
           "pron": "[이느트이어르이]",
           "phonetic": "[이느트이어르이]",
-          "example_en": "Its your fault entirely.",
-          "example_ko": "그것은 전부 너의 실수다.",
-          "exampleTarget": "Its your fault entirely.",
-          "exampleMeaning": "그것은 전부 너의 실수다."
+          "example_en": "It's your fault entirely.",
+          "example_ko": "그것은 전적으로 네 잘못이다.",
+          "exampleTarget": "It's your fault entirely.",
+          "exampleMeaning": "그것은 전적으로 네 잘못이다."
         },
         {
           "id": "en_13005",
@@ -78683,14 +78683,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n1",
-          "meaning": "마주보는",
+          "meaning": "반대의 / 맞은편",
           "pronunciation": "[아프어즈이트]",
           "pron": "[아프어즈이트]",
           "phonetic": "[아프어즈이트]",
-          "example_en": "opposite sides of the street.",
-          "example_ko": "길거리의 양편.",
-          "exampleTarget": "opposite sides of the street.",
-          "exampleMeaning": "길거리의 양편."
+          "example_en": "The bank is opposite the station.",
+          "example_ko": "그 은행은 역 맞은편에 있다.",
+          "exampleTarget": "The bank is opposite the station.",
+          "exampleMeaning": "그 은행은 역 맞은편에 있다."
         },
         {
           "id": "en_13006",
@@ -78700,14 +78700,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n1",
-          "meaning": "사교적인",
+          "meaning": "파티들 / 당사자들",
           "pronunciation": "[프아르트이]",
           "pron": "[프아르트이]",
           "phonetic": "[프아르트이]",
-          "example_en": "a birthday party.",
-          "example_ko": "생일 파티.",
-          "exampleTarget": "a birthday party.",
-          "exampleMeaning": "생일 파티."
+          "example_en": "We went to three parties last week.",
+          "example_ko": "우리는 지난주에 파티를 세 번 갔다.",
+          "exampleTarget": "We went to three parties last week.",
+          "exampleMeaning": "우리는 지난주에 파티를 세 번 갔다."
         },
         {
           "id": "en_13007",
@@ -78721,10 +78721,10 @@
           "pronunciation": "[므어므이]",
           "pron": "[므어므이]",
           "phonetic": "[므어므이]",
-          "example_en": "a mummy case.",
-          "example_ko": "미라의 관.",
-          "exampleTarget": "a mummy case.",
-          "exampleMeaning": "미라의 관."
+          "example_en": "The mummy was kept in a glass case.",
+          "example_ko": "그 미라는 유리 진열장에 보관되어 있었다.",
+          "exampleTarget": "The mummy was kept in a glass case.",
+          "exampleMeaning": "그 미라는 유리 진열장에 보관되어 있었다."
         },
         {
           "id": "en_13008",
@@ -78755,10 +78755,10 @@
           "pronunciation": "[프르어]",
           "pron": "[프르어]",
           "phonetic": "[프르어]",
-          "example_en": "Listen up fellas because we have big news.",
-          "example_ko": "친구들 큰 소식이 있으니 모두 주목해 봐요.",
-          "exampleTarget": "Listen up fellas because we have big news.",
-          "exampleMeaning": "친구들 큰 소식이 있으니 모두 주목해 봐요."
+          "example_en": "Listen up, fellas, we have big news.",
+          "example_ko": "얘들아, 잘 들어, 큰 소식이 있어.",
+          "exampleTarget": "Listen up, fellas, we have big news.",
+          "exampleMeaning": "얘들아, 잘 들어, 큰 소식이 있어."
         },
         {
           "id": "en_13010",
@@ -78768,14 +78768,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n1",
-          "meaning": "고기찌끼",
+          "meaning": "쓰레기",
           "pronunciation": "[아르브이즈]",
           "pron": "[아르브이즈]",
           "phonetic": "[아르브이즈]",
-          "example_en": "musical garbage.",
-          "example_ko": "너절한 음악.",
-          "exampleTarget": "musical garbage.",
-          "exampleMeaning": "너절한 음악."
+          "example_en": "Please take the garbage out tonight.",
+          "example_ko": "오늘 밤에 쓰레기를 내다 버려 주세요.",
+          "exampleTarget": "Please take the garbage out tonight.",
+          "exampleMeaning": "오늘 밤에 쓰레기를 내다 버려 주세요."
         },
         {
           "id": "en_13011",
@@ -78802,14 +78802,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n2",
-          "meaning": "영화의",
+          "meaning": "할리우드",
           "pronunciation": "[흐아르이우드]",
           "pron": "[흐아르이우드]",
           "phonetic": "[흐아르이우드]",
-          "example_en": "Many aspiring actors move to glamorous Hollywood dreams.",
-          "example_ko": "많은 배우 지망생들이 화려한 할리우드의 꿈을 찾아 떠납니다.",
-          "exampleTarget": "Many aspiring actors move to glamorous Hollywood dreams.",
-          "exampleMeaning": "많은 배우 지망생들이 화려한 할리우드의 꿈을 찾아 떠납니다."
+          "example_en": "Many aspiring actors move to Hollywood.",
+          "example_ko": "많은 배우 지망생들이 할리우드로 향한다.",
+          "exampleTarget": "Many aspiring actors move to Hollywood.",
+          "exampleMeaning": "많은 배우 지망생들이 할리우드로 향한다."
         },
         {
           "id": "en_13013",
@@ -78823,10 +78823,10 @@
           "pronunciation": "[어르므어느트]",
           "pron": "[어르므어느트]",
           "phonetic": "[어르므어느트]",
-          "example_en": "by mutual agreement.",
-          "example_ko": "쌍방의 합의하에.",
-          "exampleTarget": "by mutual agreement.",
-          "exampleMeaning": "쌍방의 합의하에."
+          "example_en": "We finally reached an agreement.",
+          "example_ko": "우리는 마침내 합의에 이르렀다.",
+          "exampleTarget": "We finally reached an agreement.",
+          "exampleMeaning": "우리는 마침내 합의에 이르렀다."
         },
         {
           "id": "en_13014",
@@ -78836,14 +78836,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n2",
-          "meaning": "미는",
+          "meaning": "미는 (push의 현재분사)",
           "pronunciation": "[프쉬이으]",
           "pron": "[프쉬이으]",
           "phonetic": "[프쉬이으]",
-          "example_en": "a pushing locomotive.",
-          "example_ko": "뒤에서 미는 기관차.",
-          "exampleTarget": "a pushing locomotive.",
-          "exampleMeaning": "뒤에서 미는 기관차."
+          "example_en": "He is pushing the heavy door.",
+          "example_ko": "그는 무거운 문을 밀고 있다.",
+          "exampleTarget": "He is pushing the heavy door.",
+          "exampleMeaning": "그는 무거운 문을 밀고 있다."
         },
         {
           "id": "en_13015",
@@ -78870,7 +78870,7 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n2",
-          "meaning": "두런두런",
+          "meaning": "속삭이는",
           "pronunciation": "[우스프어르이으]",
           "pron": "[우스프어르이으]",
           "phonetic": "[우스프어르이으]",
@@ -78887,14 +78887,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n2",
-          "meaning": "목상",
+          "meaning": "성인 (聖人)",
           "pronunciation": "[스에이느트]",
           "pron": "[스에이느트]",
           "phonetic": "[스에이느트]",
-          "example_en": "St. Paul.",
-          "example_ko": "성 바울.",
-          "exampleTarget": "St. Paul.",
-          "exampleMeaning": "성 바울."
+          "example_en": "The church is named after a famous saint.",
+          "example_ko": "그 교회는 유명한 성인의 이름을 따서 지어졌다.",
+          "exampleTarget": "The church is named after a famous saint.",
+          "exampleMeaning": "그 교회는 유명한 성인의 이름을 따서 지어졌다."
         },
         {
           "id": "en_13018",
@@ -78942,10 +78942,10 @@
           "pronunciation": "[즈이]",
           "pron": "[즈이]",
           "phonetic": "[즈이]",
-          "example_en": "Gee that unexpected surprise party was truly amazing.",
-          "example_ko": "와 그 깜짝 파티는 정말로 환상적이었어요.",
-          "exampleTarget": "Gee that unexpected surprise party was truly amazing.",
-          "exampleMeaning": "와 그 깜짝 파티는 정말로 환상적이었어요."
+          "example_en": "Gee, that surprise party was amazing.",
+          "example_ko": "와, 그 깜짝 파티는 정말 대단했어.",
+          "exampleTarget": "Gee, that surprise party was amazing.",
+          "exampleMeaning": "와, 그 깜짝 파티는 정말 대단했어."
         },
         {
           "id": "en_13021",
@@ -78955,14 +78955,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n5",
-          "meaning": "꾸밈없이",
+          "meaning": "자연스럽게 / 천성적으로",
           "pronunciation": "[느애츠어르어르이]",
           "pron": "[느애츠어르어르이]",
           "phonetic": "[느애츠어르어르이]",
-          "example_en": "Youre just naturally bright.",
-          "example_ko": "정말 당신은 선천적으로 머리가 좋소.",
-          "exampleTarget": "Youre just naturally bright.",
-          "exampleMeaning": "정말 당신은 선천적으로 머리가 좋소."
+          "example_en": "You're just naturally bright.",
+          "example_ko": "넌 그냥 타고나게 똑똑하다.",
+          "exampleTarget": "You're just naturally bright.",
+          "exampleMeaning": "넌 그냥 타고나게 똑똑하다."
         },
         {
           "id": "en_13022",
@@ -78976,10 +78976,10 @@
           "pronunciation": "[이스프어르]",
           "pron": "[이스프어르]",
           "phonetic": "[이스프어르]",
-          "example_en": "a few useful hints.",
-          "example_ko": "두세 가지 유익한 힌트.",
-          "exampleTarget": "a few useful hints.",
-          "exampleMeaning": "두세 가지 유익한 힌트."
+          "example_en": "This dictionary is very useful for students.",
+          "example_ko": "이 사전은 학생들에게 아주 유용하다.",
+          "exampleTarget": "This dictionary is very useful for students.",
+          "exampleMeaning": "이 사전은 학생들에게 아주 유용하다."
         },
         {
           "id": "en_13023",
@@ -78989,14 +78989,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n5",
-          "meaning": "깎고",
+          "meaning": "자르는 / 오려낸",
           "pronunciation": "[크어트이으]",
           "pron": "[크어트이으]",
           "phonetic": "[크어트이으]",
-          "example_en": "newspaper cuttings.",
-          "example_ko": "신문에서 오려낸 것.",
-          "exampleTarget": "newspaper cuttings.",
-          "exampleMeaning": "신문에서 오려낸 것."
+          "example_en": "He is cutting the bread into slices.",
+          "example_ko": "그는 빵을 조각조각 자르고 있다.",
+          "exampleTarget": "He is cutting the bread into slices.",
+          "exampleMeaning": "그는 빵을 조각조각 자르고 있다."
         },
         {
           "id": "en_13024",
@@ -79010,9 +79010,9 @@
           "pronunciation": "[브아르크이으]",
           "pron": "[브아르크이으]",
           "phonetic": "[브아르크이으]",
-          "example_en": "Our neighbor dog started barking loudly at midnight.",
+          "example_en": "Our neighbor's dog started barking loudly at midnight.",
           "example_ko": "이웃집 개가 한밤중에 크게 짖기 시작했습니다.",
-          "exampleTarget": "Our neighbor dog started barking loudly at midnight.",
+          "exampleTarget": "Our neighbor's dog started barking loudly at midnight.",
           "exampleMeaning": "이웃집 개가 한밤중에 크게 짖기 시작했습니다."
         },
         {
@@ -79044,10 +79044,10 @@
           "pronunciation": "[이므브애르어스이으]",
           "pron": "[이므브애르어스이으]",
           "phonetic": "[이므브애르어스이으]",
-          "example_en": "embarrassing questions.",
-          "example_ko": "난처한 질문.",
-          "exampleTarget": "embarrassing questions.",
-          "exampleMeaning": "난처한 질문."
+          "example_en": "That was an embarrassing mistake.",
+          "example_ko": "그것은 창피한 실수였다.",
+          "exampleTarget": "That was an embarrassing mistake.",
+          "exampleMeaning": "그것은 창피한 실수였다."
         },
         {
           "id": "en_13027",
@@ -79061,10 +79061,10 @@
           "pronunciation": "[츠이르드흐드]",
           "pron": "[츠이르드흐드]",
           "phonetic": "[츠이르드흐드]",
-          "example_en": "from childhood.",
-          "example_ko": "어릴 때부터.",
-          "exampleTarget": "from childhood.",
-          "exampleMeaning": "어릴 때부터."
+          "example_en": "She spent her childhood in a small village.",
+          "example_ko": "그녀는 작은 마을에서 어린 시절을 보냈다.",
+          "exampleTarget": "She spent her childhood in a small village.",
+          "exampleMeaning": "그녀는 작은 마을에서 어린 시절을 보냈다."
         },
         {
           "id": "en_13028",
@@ -79074,14 +79074,14 @@
           "level": "B2",
           "unitId": "unit_130",
           "nodeId": "en_u130_n5",
-          "meaning": "소모성",
+          "meaning": "낭비하는 / 소모성의",
           "pronunciation": "[우이스트이으]",
           "pron": "[우이스트이으]",
           "phonetic": "[우이스트이으]",
-          "example_en": "a wasting illness.",
-          "example_ko": "소모성 질환.",
-          "exampleTarget": "a wasting illness.",
-          "exampleMeaning": "소모성 질환."
+          "example_en": "You are wasting your time on that game.",
+          "example_ko": "너는 그 게임에 시간을 낭비하고 있다.",
+          "exampleTarget": "You are wasting your time on that game.",
+          "exampleMeaning": "너는 그 게임에 시간을 낭비하고 있다."
         },
         {
           "id": "en_13029",
@@ -79095,10 +79095,10 @@
           "pronunciation": "[츠이크]",
           "pron": "[츠이크]",
           "phonetic": "[츠이크]",
-          "example_en": "a poor fatherless chick.",
-          "example_ko": "아버지가 없는 불쌍한 아이.",
-          "exampleTarget": "a poor fatherless chick.",
-          "exampleMeaning": "아버지가 없는 불쌍한 아이."
+          "example_en": "The chick hatched from its egg this morning.",
+          "example_ko": "그 병아리는 오늘 아침 알에서 부화했다.",
+          "exampleTarget": "The chick hatched from its egg this morning.",
+          "exampleMeaning": "그 병아리는 오늘 아침 알에서 부화했다."
         },
         {
           "id": "en_13030",
@@ -79241,14 +79241,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n1",
-          "meaning": "힘에겨운듯이",
+          "meaning": "심하게 / 많이",
           "pronunciation": "[흐브이르이]",
           "pron": "[흐브이르이]",
           "phonetic": "[흐브이르이]",
-          "example_en": "a heavily loaded truck.",
-          "example_ko": "잔뜩 짐을 실은 트럭.",
-          "exampleTarget": "a heavily loaded truck.",
-          "exampleMeaning": "잔뜩 짐을 실은 트럭."
+          "example_en": "It rained heavily all night.",
+          "example_ko": "밤새 비가 심하게 내렸다.",
+          "exampleTarget": "It rained heavily all night.",
+          "exampleMeaning": "밤새 비가 심하게 내렸다."
         },
         {
           "id": "en_13103",
@@ -79275,7 +79275,7 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n1",
-          "meaning": "스코틀랜드사람",
+          "meaning": "맥 (남자 호칭) / 매킨토시",
           "pronunciation": "[므애크]",
           "pron": "[므애크]",
           "phonetic": "[므애크]",
@@ -79292,14 +79292,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n1",
-          "meaning": "감명을",
+          "meaning": "인상적인",
           "pronunciation": "[이므프르스이브]",
           "pron": "[이므프르스이브]",
           "phonetic": "[이므프르스이브]",
-          "example_en": "an impressive performance.",
-          "example_ko": "감동적인 연주.",
-          "exampleTarget": "an impressive performance.",
-          "exampleMeaning": "감동적인 연주."
+          "example_en": "Her speech was very impressive.",
+          "example_ko": "그녀의 연설은 아주 인상적이었다.",
+          "exampleTarget": "Her speech was very impressive.",
+          "exampleMeaning": "그녀의 연설은 아주 인상적이었다."
         },
         {
           "id": "en_13106",
@@ -79309,14 +79309,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n1",
-          "meaning": "교부",
+          "meaning": "배달",
           "pronunciation": "[드이르브어르이]",
           "pron": "[드이르브어르이]",
           "phonetic": "[드이르브어르이]",
-          "example_en": "the two oclock delivery2.",
-          "example_ko": "시의 배달편.",
-          "exampleTarget": "the two oclock delivery2.",
-          "exampleMeaning": "시의 배달편."
+          "example_en": "The delivery arrived this morning.",
+          "example_ko": "배달 물건이 오늘 아침 도착했다.",
+          "exampleTarget": "The delivery arrived this morning.",
+          "exampleMeaning": "배달 물건이 오늘 아침 도착했다."
         },
         {
           "id": "en_13107",
@@ -79326,7 +79326,7 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n1",
-          "meaning": "몰래",
+          "meaning": "조용히",
           "pronunciation": "[크우이어트르이]",
           "pron": "[크우이어트르이]",
           "phonetic": "[크우이어트르이]",
@@ -79364,10 +79364,10 @@
           "pronunciation": "[트츠이으]",
           "pron": "[트츠이으]",
           "phonetic": "[트츠이으]",
-          "example_en": "English teaching.",
-          "example_ko": "영어 교수.",
-          "exampleTarget": "English teaching.",
-          "exampleMeaning": "영어 교수."
+          "example_en": "She is teaching English at a local school.",
+          "example_ko": "그녀는 지역 학교에서 영어를 가르치고 있다.",
+          "exampleTarget": "She is teaching English at a local school.",
+          "exampleMeaning": "그녀는 지역 학교에서 영어를 가르치고 있다."
         },
         {
           "id": "en_13110",
@@ -79398,10 +79398,10 @@
           "pronunciation": "[르이트이스트]",
           "pron": "[르이트이스트]",
           "phonetic": "[르이트이스트]",
-          "example_en": "the latest bus for Chicago.",
-          "example_ko": "시카고행 맨 마지막 버스.",
-          "exampleTarget": "the latest bus for Chicago.",
-          "exampleMeaning": "시카고행 맨 마지막 버스."
+          "example_en": "This is the latest news from the region.",
+          "example_ko": "이것은 그 지역의 최신 소식이다.",
+          "exampleTarget": "This is the latest news from the region.",
+          "exampleMeaning": "이것은 그 지역의 최신 소식이다."
         },
         {
           "id": "en_13112",
@@ -79411,14 +79411,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n2",
-          "meaning": "쓸리다",
+          "meaning": "아픈 / 다치는",
           "pronunciation": "[흐어르트이으]",
           "pron": "[흐어르트이으]",
           "phonetic": "[흐어르트이으]",
-          "example_en": "My left knee is hurting after yesterday workout.",
-          "example_ko": "어제 운동을 한 뒤로 왼쪽 무릎이 아픕니다.",
-          "exampleTarget": "My left knee is hurting after yesterday workout.",
-          "exampleMeaning": "어제 운동을 한 뒤로 왼쪽 무릎이 아픕니다."
+          "example_en": "My left knee is hurting after yesterday's workout.",
+          "example_ko": "어제 운동을 한 뒤로 왼쪽 무릎이 아프다.",
+          "exampleTarget": "My left knee is hurting after yesterday's workout.",
+          "exampleMeaning": "어제 운동을 한 뒤로 왼쪽 무릎이 아프다."
         },
         {
           "id": "en_13113",
@@ -79428,7 +79428,7 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n2",
-          "meaning": "개표",
+          "meaning": "세기 / 계산",
           "pronunciation": "[크우느트이으]",
           "pron": "[크우느트이으]",
           "phonetic": "[크우느트이으]",
@@ -79496,14 +79496,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n2",
-          "meaning": "절박하다",
+          "meaning": "긴급한 / 시급한",
           "pronunciation": "[어르즈어느트]",
           "pron": "[어르즈어느트]",
           "phonetic": "[어르즈어느트]",
-          "example_en": "an urgent meeting.",
-          "example_ko": "긴급 회의.",
-          "exampleTarget": "an urgent meeting.",
-          "exampleMeaning": "긴급 회의."
+          "example_en": "I need to send an urgent message.",
+          "example_ko": "나는 긴급한 메시지를 보내야 한다.",
+          "exampleTarget": "I need to send an urgent message.",
+          "exampleMeaning": "나는 긴급한 메시지를 보내야 한다."
         },
         {
           "id": "en_13118",
@@ -79534,10 +79534,10 @@
           "pronunciation": "[브이흐이브이어르]",
           "pron": "[브이흐이브이어르]",
           "phonetic": "[브이흐이브이어르]",
-          "example_en": "an odd bit of behavior.",
-          "example_ko": "좀 이상한 행동.",
-          "exampleTarget": "an odd bit of behavior.",
-          "exampleMeaning": "좀 이상한 행동."
+          "example_en": "His behavior at the party surprised everyone.",
+          "example_ko": "파티에서 그의 행동은 모두를 놀라게 했다.",
+          "exampleTarget": "His behavior at the party surprised everyone.",
+          "exampleMeaning": "파티에서 그의 행동은 모두를 놀라게 했다."
         },
         {
           "id": "en_13120",
@@ -79581,14 +79581,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n5",
-          "meaning": "변명",
+          "meaning": "설명",
           "pronunciation": "[크스프르어느이쉬어느]",
           "pron": "[크스프르어느이쉬어느]",
           "phonetic": "[크스프르어느이쉬어느]",
-          "example_en": "by way of explanation.",
-          "example_ko": "설명으로서.",
-          "exampleTarget": "by way of explanation.",
-          "exampleMeaning": "설명으로서."
+          "example_en": "The teacher gave a clear explanation.",
+          "example_ko": "선생님이 명확한 설명을 해 주셨다.",
+          "exampleTarget": "The teacher gave a clear explanation.",
+          "exampleMeaning": "선생님이 명확한 설명을 해 주셨다."
         },
         {
           "id": "en_13123",
@@ -79598,14 +79598,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n5",
-          "meaning": "조금",
+          "meaning": "쫓는 / 추적",
           "pronunciation": "[츠이스이으]",
           "pron": "[츠이스이으]",
           "phonetic": "[츠이스이으]",
-          "example_en": "A playful puppy was chasing butterflies across grass.",
-          "example_ko": "장난기 많은 강아지 한 마리가 풀밭에서 나비를 쫓고 있었습니다.",
-          "exampleTarget": "A playful puppy was chasing butterflies across grass.",
-          "exampleMeaning": "장난기 많은 강아지 한 마리가 풀밭에서 나비를 쫓고 있었습니다."
+          "example_en": "A playful puppy was chasing butterflies across the grass.",
+          "example_ko": "장난기 많은 강아지 한 마리가 풀밭에서 나비를 쫓고 있었다.",
+          "exampleTarget": "A playful puppy was chasing butterflies across the grass.",
+          "exampleMeaning": "장난기 많은 강아지 한 마리가 풀밭에서 나비를 쫓고 있었다."
         },
         {
           "id": "en_13124",
@@ -79632,14 +79632,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n5",
-          "meaning": "연출",
+          "meaning": "생산 / 제작",
           "pronunciation": "[프르어드어크쉬어느]",
           "pron": "[프르어드어크쉬어느]",
           "phonetic": "[프르어드어크쉬어느]",
-          "example_en": "mass production.",
-          "example_ko": "대량 생산.",
-          "exampleTarget": "mass production.",
-          "exampleMeaning": "대량 생산."
+          "example_en": "The factory increased its production last year.",
+          "example_ko": "그 공장은 작년에 생산량을 늘렸다.",
+          "exampleTarget": "The factory increased its production last year.",
+          "exampleMeaning": "그 공장은 작년에 생산량을 늘렸다."
         },
         {
           "id": "en_13126",
@@ -79683,14 +79683,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n5",
-          "meaning": "덩어리모양의",
+          "meaning": "거대한",
           "pronunciation": "[므애스이브]",
           "pron": "[므애스이브]",
           "phonetic": "[므애스이브]",
-          "example_en": "a massive volume.",
-          "example_ko": "부피가 큰 책.",
-          "exampleTarget": "a massive volume.",
-          "exampleMeaning": "부피가 큰 책."
+          "example_en": "The building has a massive stone door.",
+          "example_ko": "그 건물에는 거대한 돌문이 있다.",
+          "exampleTarget": "The building has a massive stone door.",
+          "exampleMeaning": "그 건물에는 거대한 돌문이 있다."
         },
         {
           "id": "en_13129",
@@ -79700,14 +79700,14 @@
           "level": "B2",
           "unitId": "unit_131",
           "nodeId": "en_u131_n5",
-          "meaning": "가련하다",
+          "meaning": "가련한 / 한심한",
           "pronunciation": "[프어스트이크]",
           "pron": "[프어스트이크]",
           "phonetic": "[프어스트이크]",
-          "example_en": "a pathetic sight.",
-          "example_ko": "가슴 아픈 광경.",
-          "exampleTarget": "a pathetic sight.",
-          "exampleMeaning": "가슴 아픈 광경."
+          "example_en": "The abandoned dog looked pathetic.",
+          "example_ko": "버려진 개는 가련해 보였다.",
+          "exampleTarget": "The abandoned dog looked pathetic.",
+          "exampleMeaning": "버려진 개는 가련해 보였다."
         },
         {
           "id": "en_13130",
@@ -79721,10 +79721,10 @@
           "pronunciation": "[어프르우츠]",
           "pron": "[어프르우츠]",
           "phonetic": "[어프르우츠]",
-          "example_en": "approach a castle.",
-          "example_ko": "성에 다가가다.",
-          "exampleTarget": "approach a castle.",
-          "exampleMeaning": "성에 다가가다."
+          "example_en": "A storm is approaching from the west.",
+          "example_ko": "서쪽에서 폭풍이 다가오고 있다.",
+          "exampleTarget": "A storm is approaching from the west.",
+          "exampleMeaning": "서쪽에서 폭풍이 다가오고 있다."
         }
       ],
       "nodes": [
@@ -79850,7 +79850,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n1",
-          "meaning": "구워",
+          "meaning": "발사 / 해고",
           "pronunciation": "[프이어르이으]",
           "pron": "[프이어르이으]",
           "phonetic": "[프이어르이으]",
@@ -79884,7 +79884,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n1",
-          "meaning": "멈칫",
+          "meaning": "멈추는",
           "pronunciation": "[스트아프이으]",
           "pron": "[스트아프이으]",
           "phonetic": "[스트아프이으]",
@@ -79901,7 +79901,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n1",
-          "meaning": "청바지",
+          "meaning": "진 (청바지) / 진 (인명)",
           "pronunciation": "[즈이느]",
           "pron": "[즈이느]",
           "phonetic": "[즈이느]",
@@ -79922,10 +79922,10 @@
           "pronunciation": "[스우므이으]",
           "pron": "[스우므이으]",
           "phonetic": "[스우므이으]",
-          "example_en": "The swimming in his head would not stop.",
-          "example_ko": "현기증이 좀처럼 멎지 않았다.",
-          "exampleTarget": "The swimming in his head would not stop.",
-          "exampleMeaning": "현기증이 좀처럼 멎지 않았다."
+          "example_en": "She goes swimming every morning.",
+          "example_ko": "그녀는 매일 아침 수영을 하러 간다.",
+          "exampleTarget": "She goes swimming every morning.",
+          "exampleMeaning": "그녀는 매일 아침 수영을 하러 간다."
         },
         {
           "id": "en_13207",
@@ -79939,10 +79939,10 @@
           "pronunciation": "[드이르이]",
           "pron": "[드이르이]",
           "phonetic": "[드이르이]",
-          "example_en": "daily life.",
-          "example_ko": "일상 생활.",
-          "exampleTarget": "daily life.",
-          "exampleMeaning": "일상 생활."
+          "example_en": "Walking is part of my daily routine.",
+          "example_ko": "걷기는 내 일과의 일부다.",
+          "exampleTarget": "Walking is part of my daily routine.",
+          "exampleMeaning": "걷기는 내 일과의 일부다."
         },
         {
           "id": "en_13208",
@@ -79952,7 +79952,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n1",
-          "meaning": "지계",
+          "meaning": "지하실",
           "pronunciation": "[브이스므어느트]",
           "pron": "[브이스므어느트]",
           "phonetic": "[브이스므어느트]",
@@ -79986,14 +79986,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n1",
-          "meaning": "환율",
+          "meaning": "음 / 어 (망설일 때)",
           "pronunciation": "[erm]",
           "pron": "[erm]",
           "phonetic": "[erm]",
-          "example_en": "Erm I think we should check the schedule again.",
-          "example_ko": "어 내 생각에 우리는 일정을 다시 확인해야 해요.",
-          "exampleTarget": "Erm I think we should check the schedule again.",
-          "exampleMeaning": "어 내 생각에 우리는 일정을 다시 확인해야 해요."
+          "example_en": "Erm, I think we should check the schedule again.",
+          "example_ko": "어, 내 생각에 우리는 일정을 다시 확인해야 해요.",
+          "exampleTarget": "Erm, I think we should check the schedule again.",
+          "exampleMeaning": "어, 내 생각에 우리는 일정을 다시 확인해야 해요."
         },
         {
           "id": "en_13211",
@@ -80003,14 +80003,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "되퇸",
+          "meaning": "묶인 / ~행의",
           "pronunciation": "[브아우느드]",
           "pron": "[브아우느드]",
           "phonetic": "[브아우느드]",
-          "example_en": "bound hands.",
-          "example_ko": "묶인 손.",
-          "exampleTarget": "bound hands.",
-          "exampleMeaning": "묶인 손."
+          "example_en": "The train is bound for Madrid.",
+          "example_ko": "그 기차는 마드리드행이다.",
+          "exampleTarget": "The train is bound for Madrid.",
+          "exampleMeaning": "그 기차는 마드리드행이다."
         },
         {
           "id": "en_13212",
@@ -80020,7 +80020,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "허겁지겁",
+          "meaning": "배짱 / 내장",
           "pronunciation": "[어트스]",
           "pron": "[어트스]",
           "phonetic": "[어트스]",
@@ -80054,7 +80054,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "로마",
+          "meaning": "로마의 / 로마인",
           "pronunciation": "[르오므아]",
           "pron": "[르오므아]",
           "phonetic": "[르오므아]",
@@ -80071,14 +80071,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "더위대한",
+          "meaning": "더 큰 / 대(大)",
           "pronunciation": "[르이트어르]",
           "pron": "[르이트어르]",
           "phonetic": "[르이트어르]",
-          "example_en": "Greater Los Angeles.",
-          "example_ko": "대 로스앤젤레스.",
-          "exampleTarget": "Greater Los Angeles.",
-          "exampleMeaning": "대 로스앤젤레스."
+          "example_en": "The greater part of the work is finished.",
+          "example_ko": "그 일의 대부분이 끝났다.",
+          "exampleTarget": "The greater part of the work is finished.",
+          "exampleMeaning": "그 일의 대부분이 끝났다."
         },
         {
           "id": "en_13216",
@@ -80105,14 +80105,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "누이다",
+          "meaning": "소파",
           "pronunciation": "[크아우츠]",
           "pron": "[크아우츠]",
           "phonetic": "[크아우츠]",
-          "example_en": "a studio couch.",
-          "example_ko": "침대 겸용 소파.",
-          "exampleTarget": "a studio couch.",
-          "exampleMeaning": "침대 겸용 소파."
+          "example_en": "The cat is sleeping on the couch.",
+          "example_ko": "고양이가 소파에서 자고 있다.",
+          "exampleTarget": "The cat is sleeping on the couch.",
+          "exampleMeaning": "고양이가 소파에서 자고 있다."
         },
         {
           "id": "en_13218",
@@ -80139,14 +80139,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n2",
-          "meaning": "강타",
+          "meaning": "처벌 / 벌",
           "pronunciation": "[프어느이쉬므어느트]",
           "pron": "[프어느이쉬므어느트]",
           "phonetic": "[프어느이쉬므어느트]",
-          "example_en": "a capital punishment.",
-          "example_ko": "사형.",
-          "exampleTarget": "a capital punishment.",
-          "exampleMeaning": "사형."
+          "example_en": "The punishment for cheating is severe.",
+          "example_ko": "부정행위에 대한 처벌은 엄하다.",
+          "exampleTarget": "The punishment for cheating is severe.",
+          "exampleMeaning": "부정행위에 대한 처벌은 엄하다."
         },
         {
           "id": "en_13220",
@@ -80177,10 +80177,10 @@
           "pronunciation": "[크르아즈이트]",
           "pron": "[크르아즈이트]",
           "phonetic": "[크르아즈이트]",
-          "example_en": "a closet novelist.",
-          "example_ko": "자기만을 위한 소설을 쓰는 사람.",
-          "exampleTarget": "a closet novelist.",
-          "exampleMeaning": "자기만을 위한 소설을 쓰는 사람."
+          "example_en": "She hung her coat in the closet.",
+          "example_ko": "그녀는 외투를 벽장에 걸었다.",
+          "exampleTarget": "She hung her coat in the closet.",
+          "exampleMeaning": "그녀는 외투를 벽장에 걸었다."
         },
         {
           "id": "en_13222",
@@ -80190,14 +80190,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n5",
-          "meaning": "겁쟁이 / 비겁자",
+          "meaning": "겁쟁이",
           "pronunciation": "[크우어르드]",
           "pron": "[크우어르드]",
           "phonetic": "[크우어르드]",
-          "example_en": "play the coward.",
-          "example_ko": "비겁한 짓을 하다.",
-          "exampleTarget": "play the coward.",
-          "exampleMeaning": "비겁한 짓을 하다."
+          "example_en": "Only a coward would run away.",
+          "example_ko": "겁쟁이만이 도망칠 것이다.",
+          "exampleTarget": "Only a coward would run away.",
+          "exampleMeaning": "겁쟁이만이 도망칠 것이다."
         },
         {
           "id": "en_13223",
@@ -80224,14 +80224,14 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n5",
-          "meaning": "경적",
+          "meaning": "사이렌",
           "pronunciation": "[스이어르어느]",
           "pron": "[스이어르어느]",
           "phonetic": "[스이어르어느]",
-          "example_en": "a siren song.",
-          "example_ko": "감미로운 유혹 저항할 수 없는 매력.",
-          "exampleTarget": "a siren song.",
-          "exampleMeaning": "감미로운 유혹 저항할 수 없는 매력."
+          "example_en": "The ambulance siren woke the whole street.",
+          "example_ko": "구급차 사이렌이 거리 전체를 깨웠다.",
+          "exampleTarget": "The ambulance siren woke the whole street.",
+          "exampleMeaning": "구급차 사이렌이 거리 전체를 깨웠다."
         },
         {
           "id": "en_13225",
@@ -80279,10 +80279,10 @@
           "pronunciation": "[스느스어트이브]",
           "pron": "[스느스어트이브]",
           "phonetic": "[스느스어트이브]",
-          "example_en": "sensitive skin.",
-          "example_ko": "민감한 피부.",
-          "exampleTarget": "sensitive skin.",
-          "exampleMeaning": "민감한 피부."
+          "example_en": "She is very sensitive to criticism.",
+          "example_ko": "그녀는 비판에 아주 민감하다.",
+          "exampleTarget": "She is very sensitive to criticism.",
+          "exampleMeaning": "그녀는 비판에 아주 민감하다."
         },
         {
           "id": "en_13228",
@@ -80292,7 +80292,7 @@
           "level": "B2",
           "unitId": "unit_132",
           "nodeId": "en_u132_n5",
-          "meaning": "잘만",
+          "meaning": "바라건대",
           "pronunciation": "[흐우프프어르이]",
           "pron": "[흐우프프어르이]",
           "phonetic": "[흐우프프어르이]",
@@ -80313,10 +80313,10 @@
           "pronunciation": "[르우르이으]",
           "pron": "[르우르이으]",
           "phonetic": "[르우르이으]",
-          "example_en": "rolling hills.",
-          "example_ko": "기복하는 구릉들.",
-          "exampleTarget": "rolling hills.",
-          "exampleMeaning": "기복하는 구릉들."
+          "example_en": "The ball is rolling down the hill.",
+          "example_ko": "공이 언덕 아래로 굴러가고 있다.",
+          "exampleTarget": "The ball is rolling down the hill.",
+          "exampleMeaning": "공이 언덕 아래로 굴러가고 있다."
         },
         {
           "id": "en_13230",
@@ -80446,10 +80446,10 @@
           "pronunciation": "[드아르어르]",
           "pron": "[드아르어르]",
           "phonetic": "[드아르어르]",
-          "example_en": "a five-dollar bill5.",
-          "example_ko": "달러 지폐.",
-          "exampleTarget": "a five-dollar bill5.",
-          "exampleMeaning": "달러 지폐."
+          "example_en": "The coffee costs one dollar.",
+          "example_ko": "그 커피는 1달러다.",
+          "exampleTarget": "The coffee costs one dollar.",
+          "exampleMeaning": "그 커피는 1달러다."
         },
         {
           "id": "en_13302",
@@ -80463,10 +80463,10 @@
           "pronunciation": "[츠이트]",
           "pron": "[츠이트]",
           "phonetic": "[츠이트]",
-          "example_en": "The land sale turned out to be a cheat.",
-          "example_ko": "그 토지의 매각은 나중에 사기임이 드러났다.",
-          "exampleTarget": "The land sale turned out to be a cheat.",
-          "exampleMeaning": "그 토지의 매각은 나중에 사기임이 드러났다."
+          "example_en": "Copying answers in a test is cheating.",
+          "example_ko": "시험에서 답을 베끼는 것은 부정행위다.",
+          "exampleTarget": "Copying answers in a test is cheating.",
+          "exampleMeaning": "시험에서 답을 베끼는 것은 부정행위다."
         },
         {
           "id": "en_13303",
@@ -80480,10 +80480,10 @@
           "pronunciation": "[unknown]",
           "pron": "[unknown]",
           "phonetic": "[unknown]",
-          "example_en": "an unknown country.",
-          "example_ko": "미지의 나라.",
-          "exampleTarget": "an unknown country.",
-          "exampleMeaning": "미지의 나라."
+          "example_en": "The cause of the fire is still unknown.",
+          "example_ko": "화재 원인은 아직 알려지지 않았다.",
+          "exampleTarget": "The cause of the fire is still unknown.",
+          "exampleMeaning": "화재 원인은 아직 알려지지 않았다."
         },
         {
           "id": "en_13304",
@@ -80497,10 +80497,10 @@
           "pronunciation": "[스어스프쉬어스]",
           "pron": "[스어스프쉬어스]",
           "phonetic": "[스어스프쉬어스]",
-          "example_en": "suspicious circumstances.",
-          "example_ko": "미심쩍은 상황.",
-          "exampleTarget": "suspicious circumstances.",
-          "exampleMeaning": "미심쩍은 상황."
+          "example_en": "The police found some suspicious evidence.",
+          "example_ko": "경찰은 수상한 증거를 발견했다.",
+          "exampleTarget": "The police found some suspicious evidence.",
+          "exampleMeaning": "경찰은 수상한 증거를 발견했다."
         },
         {
           "id": "en_13305",
@@ -80531,10 +80531,10 @@
           "pronunciation": "[프르이트느드]",
           "pron": "[프르이트느드]",
           "phonetic": "[프르이트느드]",
-          "example_en": "be frightened at the noise.",
-          "example_ko": "소리를 듣고 깜짝 놀라다.",
-          "exampleTarget": "be frightened at the noise.",
-          "exampleMeaning": "소리를 듣고 깜짝 놀라다."
+          "example_en": "The child was frightened by the loud thunder.",
+          "example_ko": "아이는 요란한 천둥 소리에 겁을 먹었다.",
+          "exampleTarget": "The child was frightened by the loud thunder.",
+          "exampleMeaning": "아이는 요란한 천둥 소리에 겁을 먹었다."
         },
         {
           "id": "en_13307",
@@ -80565,10 +80565,10 @@
           "pronunciation": "[프어르트크유르어르이]",
           "pron": "[프어르트크유르어르이]",
           "phonetic": "[프어르트크유르어르이]",
-          "example_en": "She likes the country particularly in the spring.",
-          "example_ko": "그녀는 시골 특히 봄의 전원을 좋아한다 (※부정어 앞에 놓이는지 뒤에 놓이는지에 따라 의미의 차이가 생김.",
-          "exampleTarget": "She likes the country particularly in the spring.",
-          "exampleMeaning": "그녀는 시골 특히 봄의 전원을 좋아한다 (※부정어 앞에 놓이는지 뒤에 놓이는지에 따라 의미의 차이가 생김."
+          "example_en": "She likes the country, particularly in the spring.",
+          "example_ko": "그녀는 시골을 좋아한다, 특히 봄에는.",
+          "exampleTarget": "She likes the country, particularly in the spring.",
+          "exampleMeaning": "그녀는 시골을 좋아한다, 특히 봄에는."
         },
         {
           "id": "en_13309",
@@ -80582,10 +80582,10 @@
           "pronunciation": "[브르이트]",
           "pron": "[브르이트]",
           "phonetic": "[브르이트]",
-          "example_en": "bullet wounds.",
-          "example_ko": "총상.",
-          "exampleTarget": "bullet wounds.",
-          "exampleMeaning": "총상."
+          "example_en": "The police found three bullets at the scene.",
+          "example_ko": "경찰은 현장에서 총알 세 발을 발견했다.",
+          "exampleTarget": "The police found three bullets at the scene.",
+          "exampleMeaning": "경찰은 현장에서 총알 세 발을 발견했다."
         },
         {
           "id": "en_13310",
@@ -80599,10 +80599,10 @@
           "pronunciation": "[프애크이즈]",
           "pron": "[프애크이즈]",
           "phonetic": "[프애크이즈]",
-          "example_en": "a package of processed cheese.",
-          "example_ko": "가공 치즈 한 상자.",
-          "exampleTarget": "a package of processed cheese.",
-          "exampleMeaning": "가공 치즈 한 상자."
+          "example_en": "A package arrived for you this morning.",
+          "example_ko": "오늘 아침 너에게 택배가 도착했다.",
+          "exampleTarget": "A package arrived for you this morning.",
+          "exampleMeaning": "오늘 아침 너에게 택배가 도착했다."
         },
         {
           "id": "en_13311",
@@ -80633,10 +80633,10 @@
           "pronunciation": "[프아스어브르어트이]",
           "pron": "[프아스어브르어트이]",
           "phonetic": "[프아스어브르어트이]",
-          "example_en": "good possibility.",
-          "example_ko": "상당한 가능성.",
-          "exampleTarget": "good possibility.",
-          "exampleMeaning": "상당한 가능성."
+          "example_en": "There is a possibility of rain tomorrow.",
+          "example_ko": "내일 비가 올 가능성이 있다.",
+          "exampleTarget": "There is a possibility of rain tomorrow.",
+          "exampleMeaning": "내일 비가 올 가능성이 있다."
         },
         {
           "id": "en_13313",
@@ -80663,14 +80663,14 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n2",
-          "meaning": "유월",
+          "meaning": "6월 / 준 (인명)",
           "pronunciation": "[즈우느]",
           "pron": "[즈우느]",
           "phonetic": "[즈우느]",
-          "example_en": "a June bride6.",
-          "example_ko": "월의 신부.",
-          "exampleTarget": "a June bride6.",
-          "exampleMeaning": "월의 신부."
+          "example_en": "We are going to Italy in June.",
+          "example_ko": "우리는 6월에 이탈리아에 간다.",
+          "exampleTarget": "We are going to Italy in June.",
+          "exampleMeaning": "우리는 6월에 이탈리아에 간다."
         },
         {
           "id": "en_13315",
@@ -80680,14 +80680,14 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n2",
-          "meaning": "독일의",
+          "meaning": "독일인들",
           "pronunciation": "[즈어르므어느]",
           "pron": "[즈어르므어느]",
           "phonetic": "[즈어르므어느]",
-          "example_en": "German literature.",
-          "example_ko": "독일 문학.",
-          "exampleTarget": "German literature.",
-          "exampleMeaning": "독일 문학."
+          "example_en": "Many Germans spend their holidays in Spain.",
+          "example_ko": "많은 독일인들이 스페인에서 휴가를 보낸다.",
+          "exampleTarget": "Many Germans spend their holidays in Spain.",
+          "exampleMeaning": "많은 독일인들이 스페인에서 휴가를 보낸다."
         },
         {
           "id": "en_13316",
@@ -80701,10 +80701,10 @@
           "pronunciation": "[므즈어르어브르]",
           "pron": "[므즈어르어브르]",
           "phonetic": "[므즈어르어브르]",
-          "example_en": "be miserable from the heat and humidity.",
-          "example_ko": "더위와 습기로 고생하다.",
-          "exampleTarget": "be miserable from the heat and humidity.",
-          "exampleMeaning": "더위와 습기로 고생하다."
+          "example_en": "I feel miserable with this cold.",
+          "example_ko": "이 감기 때문에 몹시 괴롭다.",
+          "exampleTarget": "I feel miserable with this cold.",
+          "exampleMeaning": "이 감기 때문에 몹시 괴롭다."
         },
         {
           "id": "en_13317",
@@ -80753,9 +80753,9 @@
           "pron": "[즈우즈어프]",
           "phonetic": "[즈우즈어프]",
           "example_en": "Joseph will explain the rules to new members.",
-          "example_ko": "조셉이 새 회원들에게 규칙을 설명해 줄 거예요.",
+          "example_ko": "조지프가 새 회원들에게 규칙을 설명해 줄 거예요.",
           "exampleTarget": "Joseph will explain the rules to new members.",
-          "exampleMeaning": "조셉이 새 회원들에게 규칙을 설명해 줄 거예요."
+          "exampleMeaning": "조지프가 새 회원들에게 규칙을 설명해 줄 거예요."
         },
         {
           "id": "en_13320",
@@ -80765,7 +80765,7 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n2",
-          "meaning": "홍콩",
+          "meaning": "홍 (성씨) / 홍콩",
           "pronunciation": "[흐아으]",
           "pron": "[흐아으]",
           "phonetic": "[흐아으]",
@@ -80782,14 +80782,14 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n5",
-          "meaning": "선택권",
+          "meaning": "선택 / 선택권",
           "pronunciation": "[아프쉬어느]",
           "pron": "[아프쉬어느]",
           "phonetic": "[아프쉬어느]",
-          "example_en": "the first option.",
-          "example_ko": "맨 처음으로 선택할 권리.",
-          "exampleTarget": "the first option.",
-          "exampleMeaning": "맨 처음으로 선택할 권리."
+          "example_en": "You have two options now.",
+          "example_ko": "너에게는 지금 두 가지 선택이 있다.",
+          "exampleTarget": "You have two options now.",
+          "exampleMeaning": "너에게는 지금 두 가지 선택이 있다."
         },
         {
           "id": "en_13322",
@@ -80803,10 +80803,10 @@
           "pronunciation": "[르이크오르]",
           "pron": "[르이크오르]",
           "phonetic": "[르이크오르]",
-          "example_en": "recall something to mind.",
-          "example_ko": "어떤 일을 회상하다.",
-          "exampleTarget": "recall something to mind.",
-          "exampleMeaning": "어떤 일을 회상하다."
+          "example_en": "I can't recall his name.",
+          "example_ko": "나는 그의 이름이 기억나지 않는다.",
+          "exampleTarget": "I can't recall his name.",
+          "exampleMeaning": "나는 그의 이름이 기억나지 않는다."
         },
         {
           "id": "en_13323",
@@ -80820,10 +80820,10 @@
           "pronunciation": "[므이트이]",
           "pron": "[므이트이]",
           "phonetic": "[므이트이]",
-          "example_en": "mighty nations.",
-          "example_ko": "열강.",
-          "exampleTarget": "mighty nations.",
-          "exampleMeaning": "열강."
+          "example_en": "The mighty river flows to the sea.",
+          "example_ko": "그 거대한 강은 바다로 흐른다.",
+          "exampleTarget": "The mighty river flows to the sea.",
+          "exampleMeaning": "그 거대한 강은 바다로 흐른다."
         },
         {
           "id": "en_13324",
@@ -80833,14 +80833,14 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n5",
-          "meaning": "기부금",
+          "meaning": "수집 / 수거",
           "pronunciation": "[크어르크쉬어느]",
           "pron": "[크어르크쉬어느]",
           "phonetic": "[크어르크쉬어느]",
-          "example_en": "garbage collection.",
-          "example_ko": "쓰레기 수거.",
-          "exampleTarget": "garbage collection.",
-          "exampleMeaning": "쓰레기 수거."
+          "example_en": "He has a large collection of stamps.",
+          "example_ko": "그는 많은 우표 수집품을 가지고 있다.",
+          "exampleTarget": "He has a large collection of stamps.",
+          "exampleMeaning": "그는 많은 우표 수집품을 가지고 있다."
         },
         {
           "id": "en_13325",
@@ -80888,10 +80888,10 @@
           "pronunciation": "[드이스지어느]",
           "pron": "[드이스지어느]",
           "phonetic": "[드이스지어느]",
-          "example_en": "a decision by consensus.",
-          "example_ko": "합의에 의한 결정.",
-          "exampleTarget": "a decision by consensus.",
-          "exampleMeaning": "합의에 의한 결정."
+          "example_en": "She always makes good decisions.",
+          "example_ko": "그녀는 항상 좋은 결정을 내린다.",
+          "exampleTarget": "She always makes good decisions.",
+          "exampleMeaning": "그녀는 항상 좋은 결정을 내린다."
         },
         {
           "id": "en_13328",
@@ -80905,9 +80905,9 @@
           "pronunciation": "[트르어브르이]",
           "pron": "[트르어브르이]",
           "phonetic": "[트르어브르이]",
-          "example_en": "Im terribly sorry.",
+          "example_en": "I'm terribly sorry.",
           "example_ko": "정말 미안합니다.",
-          "exampleTarget": "Im terribly sorry.",
+          "exampleTarget": "I'm terribly sorry.",
           "exampleMeaning": "정말 미안합니다."
         },
         {
@@ -80918,7 +80918,7 @@
           "level": "B2",
           "unitId": "unit_133",
           "nodeId": "en_u133_n5",
-          "meaning": "증권",
+          "meaning": "초 / 잠깐",
           "pronunciation": "[스에크]",
           "pron": "[스에크]",
           "phonetic": "[스에크]",
@@ -80939,10 +80939,10 @@
           "pronunciation": "[크어느스드어르이으]",
           "pron": "[크어느스드어르이으]",
           "phonetic": "[크어느스드어르이으]",
-          "example_en": "Considering his age he speaks very well.",
-          "example_ko": "나이에 비해서 말을 참 잘한다. 부사 모든 사정을 고려하면 그런 대로 제법 비교적.",
-          "exampleTarget": "Considering his age he speaks very well.",
-          "exampleMeaning": "나이에 비해서 말을 참 잘한다. 부사 모든 사정을 고려하면 그런 대로 제법 비교적."
+          "example_en": "Considering his age, he speaks very well.",
+          "example_ko": "나이에 비해서 그는 말을 참 잘한다.",
+          "exampleTarget": "Considering his age, he speaks very well.",
+          "exampleMeaning": "나이에 비해서 그는 말을 참 잘한다."
         }
       ],
       "nodes": [
@@ -81051,7 +81051,7 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n1",
-          "meaning": "털이",
+          "meaning": "고양이 (애칭) / (속어)",
           "pronunciation": "[프스이]",
           "pron": "[프스이]",
           "phonetic": "[프스이]",
@@ -81089,10 +81089,10 @@
           "pronunciation": "[프르어트크트이으]",
           "pron": "[프르어트크트이으]",
           "phonetic": "[프르어트크트이으]",
-          "example_en": "protecting agent.",
-          "example_ko": "보호제.",
-          "exampleTarget": "protecting agent.",
-          "exampleMeaning": "보호제."
+          "example_en": "He is protecting his little sister.",
+          "example_ko": "그는 여동생을 보호하고 있다.",
+          "exampleTarget": "He is protecting his little sister.",
+          "exampleMeaning": "그는 여동생을 보호하고 있다."
         },
         {
           "id": "en_13404",
@@ -81140,10 +81140,10 @@
           "pronunciation": "[크르츠어르]",
           "pron": "[크르츠어르]",
           "phonetic": "[크르츠어르]",
-          "example_en": "dumb creatures.",
-          "example_ko": "동물.",
-          "exampleTarget": "dumb creatures.",
-          "exampleMeaning": "동물."
+          "example_en": "These creatures live deep in the ocean.",
+          "example_ko": "이 생물들은 바다 깊은 곳에 산다.",
+          "exampleTarget": "These creatures live deep in the ocean.",
+          "exampleMeaning": "이 생물들은 바다 깊은 곳에 산다."
         },
         {
           "id": "en_13407",
@@ -81153,7 +81153,7 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n1",
-          "meaning": "바랑",
+          "meaning": "지갑",
           "pronunciation": "[우아르이트]",
           "pron": "[우아르이트]",
           "phonetic": "[우아르이트]",
@@ -81191,10 +81191,10 @@
           "pronunciation": "[이므프르쉬어느]",
           "pron": "[이므프르쉬어느]",
           "phonetic": "[이므프르쉬어느]",
-          "example_en": "a strong impression.",
-          "example_ko": "강한 인상.",
-          "exampleTarget": "a strong impression.",
-          "exampleMeaning": "강한 인상."
+          "example_en": "He made a good impression on the interviewer.",
+          "example_ko": "그는 면접관에게 좋은 인상을 주었다.",
+          "exampleTarget": "He made a good impression on the interviewer.",
+          "exampleMeaning": "그는 면접관에게 좋은 인상을 주었다."
         },
         {
           "id": "en_13410",
@@ -81209,9 +81209,9 @@
           "pron": "[애느즈어르어]",
           "phonetic": "[애느즈어르어]",
           "example_en": "Angela answered all customer questions very politely today.",
-          "example_ko": "안젤라는 오늘 모든 고객 문의에 매우 정중하게 답했어요.",
+          "example_ko": "앤절라는 오늘 모든 고객 문의에 매우 정중하게 답했어요.",
           "exampleTarget": "Angela answered all customer questions very politely today.",
-          "exampleMeaning": "안젤라는 오늘 모든 고객 문의에 매우 정중하게 답했어요."
+          "exampleMeaning": "앤절라는 오늘 모든 고객 문의에 매우 정중하게 답했어요."
         },
         {
           "id": "en_13411",
@@ -81255,14 +81255,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n2",
-          "meaning": "대응",
+          "meaning": "반응",
           "pronunciation": "[르이애크쉬어느]",
           "pron": "[르이애크쉬어느]",
           "phonetic": "[르이애크쉬어느]",
-          "example_en": "reaction against militarism.",
-          "example_ko": "군국주의에 대한 반발.",
-          "exampleTarget": "reaction against militarism.",
-          "exampleMeaning": "군국주의에 대한 반발."
+          "example_en": "What was her reaction to the news?",
+          "example_ko": "그 소식에 그녀의 반응은 어땠나요?",
+          "exampleTarget": "What was her reaction to the news?",
+          "exampleMeaning": "그 소식에 그녀의 반응은 어땠나요?"
         },
         {
           "id": "en_13414",
@@ -81293,10 +81293,10 @@
           "pronunciation": "[스으어르발음에주의]",
           "pron": "[스으어르발음에주의]",
           "phonetic": "[스으어르발음에주의]",
-          "example_en": "a male singer.",
-          "example_ko": "남자 가수.",
-          "exampleTarget": "a male singer.",
-          "exampleMeaning": "남자 가수."
+          "example_en": "She is a famous singer in Korea.",
+          "example_ko": "그녀는 한국에서 유명한 가수다.",
+          "exampleTarget": "She is a famous singer in Korea.",
+          "exampleMeaning": "그녀는 한국에서 유명한 가수다."
         },
         {
           "id": "en_13416",
@@ -81306,14 +81306,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n2",
-          "meaning": "금강석",
+          "meaning": "다이아몬드",
           "pronunciation": "[드이어므어느드]",
           "pron": "[드이어므어느드]",
           "phonetic": "[드이어므어느드]",
-          "example_en": "a small diamond.",
-          "example_ko": "점수가 낮은 다이아 패.",
-          "exampleTarget": "a small diamond.",
-          "exampleMeaning": "점수가 낮은 다이아 패."
+          "example_en": "She wore a diamond ring.",
+          "example_ko": "그녀는 다이아몬드 반지를 끼고 있었다.",
+          "exampleTarget": "She wore a diamond ring.",
+          "exampleMeaning": "그녀는 다이아몬드 반지를 끼고 있었다."
         },
         {
           "id": "en_13417",
@@ -81345,9 +81345,9 @@
           "pron": "[느이트이므]",
           "phonetic": "[느이트이므]",
           "example_en": "You can borrow my car anytime.",
-          "example_ko": "언제든지 내 차를 빌려주겠다.",
+          "example_ko": "언제든지 내 차를 빌려도 돼.",
           "exampleTarget": "You can borrow my car anytime.",
-          "exampleMeaning": "언제든지 내 차를 빌려주겠다."
+          "exampleMeaning": "언제든지 내 차를 빌려도 돼."
         },
         {
           "id": "en_13419",
@@ -81374,14 +81374,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n2",
-          "meaning": "식전",
+          "meaning": "의식 / 행사",
           "pronunciation": "[스르어므우느이]",
           "pron": "[스르어므우느이]",
           "phonetic": "[스르어므우느이]",
-          "example_en": "a coronation ceremony.",
-          "example_ko": "대관식.",
-          "exampleTarget": "a coronation ceremony.",
-          "exampleMeaning": "대관식."
+          "example_en": "The wedding ceremony starts at noon.",
+          "example_ko": "결혼식은 정오에 시작된다.",
+          "exampleTarget": "The wedding ceremony starts at noon.",
+          "exampleMeaning": "결혼식은 정오에 시작된다."
         },
         {
           "id": "en_13421",
@@ -81395,10 +81395,10 @@
           "pronunciation": "[프이프스]",
           "pron": "[프이프스]",
           "phonetic": "[프이프스]",
-          "example_en": "the fifth act.",
-          "example_ko": "제 5막 종막.",
-          "exampleTarget": "the fifth act.",
-          "exampleMeaning": "제 5막 종막."
+          "example_en": "This is the fifth time I have called.",
+          "example_ko": "이것이 내가 전화한 다섯 번째다.",
+          "exampleTarget": "This is the fifth time I have called.",
+          "exampleMeaning": "이것이 내가 전화한 다섯 번째다."
         },
         {
           "id": "en_13422",
@@ -81408,14 +81408,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n5",
-          "meaning": "제공 / 제안 / 헌금",
+          "meaning": "제공 / 헌금",
           "pronunciation": "[오프어르이으]",
           "pron": "[오프어르이으]",
           "phonetic": "[오프어르이으]",
-          "example_en": "Easter offering.",
-          "example_ko": "부활절 때의 헌금.",
-          "exampleTarget": "Easter offering.",
-          "exampleMeaning": "부활절 때의 헌금."
+          "example_en": "They are offering free tickets today.",
+          "example_ko": "그들은 오늘 무료 입장권을 제공하고 있다.",
+          "exampleTarget": "They are offering free tickets today.",
+          "exampleMeaning": "그들은 오늘 무료 입장권을 제공하고 있다."
         },
         {
           "id": "en_13423",
@@ -81425,14 +81425,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n5",
-          "meaning": "새싹",
+          "meaning": "새싹 / 눈",
           "pronunciation": "[브어드]",
           "pron": "[브어드]",
           "phonetic": "[브어드]",
-          "example_en": "a blossom bud.",
-          "example_ko": "꽃눈.",
-          "exampleTarget": "a blossom bud.",
-          "exampleMeaning": "꽃눈."
+          "example_en": "The buds are opening in the garden.",
+          "example_ko": "정원에서 꽃봉오리가 피어나고 있다.",
+          "exampleTarget": "The buds are opening in the garden.",
+          "exampleMeaning": "정원에서 꽃봉오리가 피어나고 있다."
         },
         {
           "id": "en_13424",
@@ -81442,14 +81442,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n5",
-          "meaning": "감독관",
+          "meaning": "위원 / 감독관",
           "pronunciation": "[크어므쉬어느어르]",
           "pron": "[크어므쉬어느어르]",
           "phonetic": "[크어므쉬어느어르]",
-          "example_en": "a jury commissioner.",
-          "example_ko": "배심 위원.",
-          "exampleTarget": "a jury commissioner.",
-          "exampleMeaning": "배심 위원."
+          "example_en": "The police commissioner spoke to the press.",
+          "example_ko": "경찰청장이 언론에 발표했다.",
+          "exampleTarget": "The police commissioner spoke to the press.",
+          "exampleMeaning": "경찰청장이 언론에 발표했다."
         },
         {
           "id": "en_13425",
@@ -81463,10 +81463,10 @@
           "pronunciation": "[르이프]",
           "pron": "[르이프]",
           "phonetic": "[르이프]",
-          "example_en": "rip open an old wound.",
-          "example_ko": "묵은 상처를 절개하다.",
-          "exampleTarget": "rip open an old wound.",
-          "exampleMeaning": "묵은 상처를 절개하다."
+          "example_en": "Be careful not to rip your jacket.",
+          "example_ko": "재킷이 찢어지지 않도록 조심해라.",
+          "exampleTarget": "Be careful not to rip your jacket.",
+          "exampleMeaning": "재킷이 찢어지지 않도록 조심해라."
         },
         {
           "id": "en_13426",
@@ -81497,10 +81497,10 @@
           "pronunciation": "[느트르어느스]",
           "pron": "[느트르어느스]",
           "phonetic": "[느트르어느스]",
-          "example_en": "entrance into a club.",
-          "example_ko": "클럽 가입.",
-          "exampleTarget": "entrance into a club.",
-          "exampleMeaning": "클럽 가입."
+          "example_en": "Please wait at the main entrance.",
+          "example_ko": "정문 입구에서 기다려 주세요.",
+          "exampleTarget": "Please wait at the main entrance.",
+          "exampleMeaning": "정문 입구에서 기다려 주세요."
         },
         {
           "id": "en_13428",
@@ -81544,14 +81544,14 @@
           "level": "B2",
           "unitId": "unit_134",
           "nodeId": "en_u134_n5",
-          "meaning": "반신상",
+          "meaning": "반신상 / 실패 (속어)",
           "pronunciation": "[브어스트]",
           "pron": "[브어스트]",
           "phonetic": "[브어스트]",
-          "example_en": "bust measurement.",
-          "example_ko": "가슴둘레의 치수.",
-          "exampleTarget": "bust measurement.",
-          "exampleMeaning": "가슴둘레의 치수."
+          "example_en": "The museum has a marble bust of the king.",
+          "example_ko": "그 박물관에는 왕의 대리석 반신상이 있다.",
+          "exampleTarget": "The museum has a marble bust of the king.",
+          "exampleMeaning": "그 박물관에는 왕의 대리석 반신상이 있다."
         }
       ],
       "nodes": [
@@ -81694,7 +81694,7 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n1",
-          "meaning": "싸구려",
+          "meaning": "콩 (지명·인명)",
           "pronunciation": "[크아으]",
           "pron": "[크아으]",
           "phonetic": "[크아으]",
@@ -81715,10 +81715,10 @@
           "pronunciation": "[이느즈오이]",
           "pron": "[이느즈오이]",
           "phonetic": "[이느즈오이]",
-          "example_en": "enjoy life.",
-          "example_ko": "인생을 즐기다.",
-          "exampleTarget": "enjoy life.",
-          "exampleMeaning": "인생을 즐기다."
+          "example_en": "We are enjoying our holiday in Spain.",
+          "example_ko": "우리는 스페인에서 휴가를 즐기고 있다.",
+          "exampleTarget": "We are enjoying our holiday in Spain.",
+          "exampleMeaning": "우리는 스페인에서 휴가를 즐기고 있다."
         },
         {
           "id": "en_13505",
@@ -81732,10 +81732,10 @@
           "pronunciation": "[애프트어르우어르드]",
           "pron": "[애프트어르우어르드]",
           "phonetic": "[애프트어르우어르드]",
-          "example_en": "long afterward.",
-          "example_ko": "그후 쭉.",
-          "exampleTarget": "long afterward.",
-          "exampleMeaning": "그후 쭉."
+          "example_en": "We had dinner and went for a walk afterwards.",
+          "example_ko": "우리는 저녁을 먹고 나중에 산책을 했다.",
+          "exampleTarget": "We had dinner and went for a walk afterwards.",
+          "exampleMeaning": "우리는 저녁을 먹고 나중에 산책을 했다."
         },
         {
           "id": "en_13506",
@@ -81779,7 +81779,7 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n1",
-          "meaning": "공동",
+          "meaning": "아기 고양이",
           "pronunciation": "[크트이]",
           "pron": "[크트이]",
           "phonetic": "[크트이]",
@@ -81851,10 +81851,10 @@
           "pronunciation": "[크아므르애드]",
           "pron": "[크아므르애드]",
           "phonetic": "[크아므르애드]",
-          "example_en": "a comrade in arms.",
-          "example_ko": "전우.",
-          "exampleTarget": "a comrade in arms.",
-          "exampleMeaning": "전우."
+          "example_en": "He fought beside his comrades in the war.",
+          "example_ko": "그는 전쟁에서 동료들과 함께 싸웠다.",
+          "exampleTarget": "He fought beside his comrades in the war.",
+          "exampleMeaning": "그는 전쟁에서 동료들과 함께 싸웠다."
         },
         {
           "id": "en_13513",
@@ -81885,10 +81885,10 @@
           "pronunciation": "[이므애즈어느이쉬어느]",
           "pron": "[이므애즈어느이쉬어느]",
           "phonetic": "[이므애즈어느이쉬어느]",
-          "example_en": "a man of remarkable imagination.",
-          "example_ko": "상상력이 풍부한 사람.",
-          "exampleTarget": "a man of remarkable imagination.",
-          "exampleMeaning": "상상력이 풍부한 사람."
+          "example_en": "Children have a rich imagination.",
+          "example_ko": "아이들은 풍부한 상상력을 가지고 있다.",
+          "exampleTarget": "Children have a rich imagination.",
+          "exampleMeaning": "아이들은 풍부한 상상력을 가지고 있다."
         },
         {
           "id": "en_13515",
@@ -81902,10 +81902,10 @@
           "pronunciation": "[크이스]",
           "pron": "[크이스]",
           "phonetic": "[크이스]",
-          "example_en": "kiss the Bible.",
-          "example_ko": "성경에 입맞추고 맹세하다.",
-          "exampleTarget": "kiss the Bible.",
-          "exampleMeaning": "성경에 입맞추고 맹세하다."
+          "example_en": "They were kissing on the doorstep.",
+          "example_ko": "그들은 문 앞에서 키스하고 있었다.",
+          "exampleTarget": "They were kissing on the doorstep.",
+          "exampleMeaning": "그들은 문 앞에서 키스하고 있었다."
         },
         {
           "id": "en_13516",
@@ -81932,7 +81932,7 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n2",
-          "meaning": "최상부",
+          "meaning": "텍사스 (지명)",
           "pronunciation": "[트크스어스]",
           "pron": "[트크스어스]",
           "phonetic": "[트크스어스]",
@@ -81966,14 +81966,14 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n2",
-          "meaning": "전통적인",
+          "meaning": "고전적인 / 전형적인",
           "pronunciation": "[크르애스이크]",
           "pron": "[크르애스이크]",
           "phonetic": "[크르애스이크]",
-          "example_en": "a classic case.",
-          "example_ko": "전형적인 사례.",
-          "exampleTarget": "a classic case.",
-          "exampleMeaning": "전형적인 사례."
+          "example_en": "This song is a classic of Korean pop.",
+          "example_ko": "이 노래는 한국 대중음악의 고전이다.",
+          "exampleTarget": "This song is a classic of Korean pop.",
+          "exampleMeaning": "이 노래는 한국 대중음악의 고전이다."
         },
         {
           "id": "en_13520",
@@ -81983,14 +81983,14 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n2",
-          "meaning": "얌체",
+          "meaning": "이기적인",
           "pronunciation": "[스르프이쉬]",
           "pron": "[스르프이쉬]",
           "phonetic": "[스르프이쉬]",
-          "example_en": "Hes a selfish devil.",
-          "example_ko": "그는 자기밖에 모르는 사람이다.",
-          "exampleTarget": "Hes a selfish devil.",
-          "exampleMeaning": "그는 자기밖에 모르는 사람이다."
+          "example_en": "Don't be so selfish with your toys.",
+          "example_ko": "장난감을 가지고 그렇게 이기적으로 굴지 마라.",
+          "exampleTarget": "Don't be so selfish with your toys.",
+          "exampleMeaning": "장난감을 가지고 그렇게 이기적으로 굴지 마라."
         },
         {
           "id": "en_13521",
@@ -82004,10 +82004,10 @@
           "pronunciation": "[스크어르]",
           "pron": "[스크어르]",
           "phonetic": "[스크어르]",
-          "example_en": "have a thick skull.",
-          "example_ko": "머리가 둔하다.",
-          "exampleTarget": "have a thick skull.",
-          "exampleMeaning": "머리가 둔하다."
+          "example_en": "The helmet protects your skull.",
+          "example_ko": "그 헬멧은 머리뼈를 보호한다.",
+          "exampleTarget": "The helmet protects your skull.",
+          "exampleMeaning": "그 헬멧은 머리뼈를 보호한다."
         },
         {
           "id": "en_13522",
@@ -82038,10 +82038,10 @@
           "pronunciation": "[lifetime]",
           "pron": "[lifetime]",
           "phonetic": "[lifetime]",
-          "example_en": "the chance of a lifetime.",
-          "example_ko": "일생에 한 번 있는 기회.",
-          "exampleTarget": "the chance of a lifetime.",
-          "exampleMeaning": "일생에 한 번 있는 기회."
+          "example_en": "He spent a lifetime working in the mines.",
+          "example_ko": "그는 평생 광산에서 일했다.",
+          "exampleTarget": "He spent a lifetime working in the mines.",
+          "exampleMeaning": "그는 평생 광산에서 일했다."
         },
         {
           "id": "en_13524",
@@ -82051,14 +82051,14 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n5",
-          "meaning": "내처",
+          "meaning": "~동안 내내 / ~전역에",
           "pronunciation": "[스르우우트]",
           "pron": "[스르우우트]",
           "phonetic": "[스르우우트]",
-          "example_en": "throughout the land.",
-          "example_ko": "전국의 방방곡곡에 이르기까지.",
-          "exampleTarget": "throughout the land.",
-          "exampleMeaning": "전국의 방방곡곡에 이르기까지."
+          "example_en": "It rained throughout the night.",
+          "example_ko": "밤새도록 비가 내렸다.",
+          "exampleTarget": "It rained throughout the night.",
+          "exampleMeaning": "밤새도록 비가 내렸다."
         },
         {
           "id": "en_13525",
@@ -82119,14 +82119,14 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n5",
-          "meaning": "바람피우다",
+          "meaning": "속이다 / 부정행위",
           "pronunciation": "[츠이트]",
           "pron": "[츠이트]",
           "phonetic": "[츠이트]",
-          "example_en": "The land sale turned out to be a cheat.",
-          "example_ko": "그 토지의 매각은 나중에 사기임이 드러났다.",
-          "exampleTarget": "The land sale turned out to be a cheat.",
-          "exampleMeaning": "그 토지의 매각은 나중에 사기임이 드러났다."
+          "example_en": "He tried to cheat on the exam.",
+          "example_ko": "그는 시험에서 부정행위를 하려 했다.",
+          "exampleTarget": "He tried to cheat on the exam.",
+          "exampleMeaning": "그는 시험에서 부정행위를 하려 했다."
         },
         {
           "id": "en_13529",
@@ -82153,14 +82153,14 @@
           "level": "B2",
           "unitId": "unit_135",
           "nodeId": "en_u135_n5",
-          "meaning": "고용인",
+          "meaning": "하인 / 종업원",
           "pronunciation": "[스어르브어느트]",
           "pron": "[스어르브어느트]",
           "phonetic": "[스어르브어느트]",
-          "example_en": "a domestic servant.",
-          "example_ko": "하인.",
-          "exampleTarget": "a domestic servant.",
-          "exampleMeaning": "하인."
+          "example_en": "The old servant opened the door.",
+          "example_ko": "늙은 하인이 문을 열었다.",
+          "exampleTarget": "The old servant opened the door.",
+          "exampleMeaning": "늙은 하인이 문을 열었다."
         }
       ],
       "nodes": [
@@ -82303,14 +82303,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "실무적",
+          "meaning": "거의 / 실질적으로",
           "pronunciation": "[프르애크트이크어르이방언빠른말투프르애크르이]",
           "pron": "[프르애크트이크어르이방언빠른말투프르애크르이]",
           "phonetic": "[프르애크트이크어르이방언빠른말투프르애크르이]",
-          "example_en": "behave practically.",
-          "example_ko": "실제적으로 행동하다.",
-          "exampleTarget": "behave practically.",
-          "exampleMeaning": "실제적으로 행동하다."
+          "example_en": "The room is practically empty.",
+          "example_ko": "그 방은 거의 비어 있다.",
+          "exampleTarget": "The room is practically empty.",
+          "exampleMeaning": "그 방은 거의 비어 있다."
         },
         {
           "id": "en_13604",
@@ -82337,14 +82337,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "대대로",
+          "meaning": "세대",
           "pronunciation": "[즈느어르이쉬어느]",
           "pron": "[즈느어르이쉬어느]",
           "phonetic": "[즈느어르이쉬어느]",
-          "example_en": "the present generation.",
-          "example_ko": "현대의 사람들.",
-          "exampleTarget": "the present generation.",
-          "exampleMeaning": "현대의 사람들."
+          "example_en": "This tradition passes from generation to generation.",
+          "example_ko": "이 전통은 세대에서 세대로 이어진다.",
+          "exampleTarget": "This tradition passes from generation to generation.",
+          "exampleMeaning": "이 전통은 세대에서 세대로 이어진다."
         },
         {
           "id": "en_13606",
@@ -82354,14 +82354,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "거주",
+          "meaning": "오두막 / 객실",
           "pronunciation": "[크애브이느]",
           "pron": "[크애브이느]",
           "phonetic": "[크애브이느]",
-          "example_en": "a log cabin.",
-          "example_ko": "통나무 오두막집.",
-          "exampleTarget": "a log cabin.",
-          "exampleMeaning": "통나무 오두막집."
+          "example_en": "They stayed in a small wooden cabin.",
+          "example_ko": "그들은 작은 나무 오두막에 머물렀다.",
+          "exampleTarget": "They stayed in a small wooden cabin.",
+          "exampleMeaning": "그들은 작은 나무 오두막에 머물렀다."
         },
         {
           "id": "en_13607",
@@ -82371,14 +82371,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "금융",
+          "meaning": "재정의 / 금융의",
           "pronunciation": "[프이느애느쉬어르]",
           "pron": "[프이느애느쉬어르]",
           "phonetic": "[프이느애느쉬어르]",
-          "example_en": "financial affairs.",
-          "example_ko": "재무 금전문제.",
-          "exampleTarget": "financial affairs.",
-          "exampleMeaning": "재무 금전문제."
+          "example_en": "He asked the bank for financial advice.",
+          "example_ko": "그는 은행에 재정 상담을 요청했다.",
+          "exampleTarget": "He asked the bank for financial advice.",
+          "exampleMeaning": "그는 은행에 재정 상담을 요청했다."
         },
         {
           "id": "en_13608",
@@ -82405,14 +82405,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "두들겨",
+          "meaning": "때린 / 두들겨 만든 (beat의 과거분사)",
           "pronunciation": "[브트느]",
           "pron": "[브트느]",
           "phonetic": "[브트느]",
-          "example_en": "beaten work.",
-          "example_ko": "두들겨 만든 세공.",
-          "exampleTarget": "beaten work.",
-          "exampleMeaning": "두들겨 만든 세공."
+          "example_en": "Our team was beaten in the final.",
+          "example_ko": "우리 팀은 결승에서 졌다.",
+          "exampleTarget": "Our team was beaten in the final.",
+          "exampleMeaning": "우리 팀은 결승에서 졌다."
         },
         {
           "id": "en_13610",
@@ -82422,14 +82422,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n1",
-          "meaning": "바디집",
+          "meaning": "도대체 (감탄)",
           "pronunciation": "[흐에크]",
           "pron": "[흐에크]",
           "phonetic": "[흐에크]",
-          "example_en": "What the heck do you care?",
-          "example_ko": "도대체 뭘 그리 신경을 쓰고 있니?",
-          "exampleTarget": "What the heck do you care?",
-          "exampleMeaning": "도대체 뭘 그리 신경을 쓰고 있니?"
+          "example_en": "What the heck is going on here?",
+          "example_ko": "여기서 도대체 무슨 일이 일어나고 있는 거야?",
+          "exampleTarget": "What the heck is going on here?",
+          "exampleMeaning": "여기서 도대체 무슨 일이 일어나고 있는 거야?"
         },
         {
           "id": "en_13611",
@@ -82439,14 +82439,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n2",
-          "meaning": "각본",
+          "meaning": "대본 / 글자",
           "pronunciation": "[스크르이프트]",
           "pron": "[스크르이프트]",
           "phonetic": "[스크르이프트]",
-          "example_en": "in italic script.",
-          "example_ko": "이탤릭체로.",
-          "exampleTarget": "in italic script.",
-          "exampleMeaning": "이탤릭체로."
+          "example_en": "The actors read the script before the show.",
+          "example_ko": "배우들은 공연 전에 대본을 읽었다.",
+          "exampleTarget": "The actors read the script before the show.",
+          "exampleMeaning": "배우들은 공연 전에 대본을 읽었다."
         },
         {
           "id": "en_13612",
@@ -82456,14 +82456,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n2",
-          "meaning": "고통스럽게",
+          "meaning": "고통스러운 / 아픈",
           "pronunciation": "[프이느프어르]",
           "pron": "[프이느프어르]",
           "phonetic": "[프이느프어르]",
-          "example_en": "My tooth is painful to touch.",
-          "example_ko": "이빨을 건드리면 아프다.",
-          "exampleTarget": "My tooth is painful to touch.",
-          "exampleMeaning": "이빨을 건드리면 아프다."
+          "example_en": "The injury was very painful.",
+          "example_ko": "그 부상은 아주 고통스러웠다.",
+          "exampleTarget": "The injury was very painful.",
+          "exampleMeaning": "그 부상은 아주 고통스러웠다."
         },
         {
           "id": "en_13613",
@@ -82473,14 +82473,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n2",
-          "meaning": "기침하는 것 / 기침하고 있는",
+          "meaning": "기침하는",
           "pronunciation": "[크오프]",
           "pron": "[크오프]",
           "phonetic": "[크오프]",
-          "example_en": "The engine coughed once or twice but wouldnt start.",
-          "example_ko": "엔진은 한 두번 덜덜거렸을 뿐 시동이 걸리지 않았다.",
-          "exampleTarget": "The engine coughed once or twice but wouldnt start.",
-          "exampleMeaning": "엔진은 한 두번 덜덜거렸을 뿐 시동이 걸리지 않았다."
+          "example_en": "She has been coughing all night.",
+          "example_ko": "그녀는 밤새 기침을 하고 있다.",
+          "exampleTarget": "She has been coughing all night.",
+          "exampleMeaning": "그녀는 밤새 기침을 하고 있다."
         },
         {
           "id": "en_13614",
@@ -82511,10 +82511,10 @@
           "pronunciation": "[드르오이으]",
           "pron": "[드르오이으]",
           "phonetic": "[드르오이으]",
-          "example_en": "drawing instruments.",
-          "example_ko": "제도 용구.",
-          "exampleTarget": "drawing instruments.",
-          "exampleMeaning": "제도 용구."
+          "example_en": "He is drawing a map of the city.",
+          "example_ko": "그는 도시 지도를 그리고 있다.",
+          "exampleTarget": "He is drawing a map of the city.",
+          "exampleMeaning": "그는 도시 지도를 그리고 있다."
         },
         {
           "id": "en_13616",
@@ -82528,10 +82528,10 @@
           "pronunciation": "[어트르애크트이브]",
           "pron": "[어트르애크트이브]",
           "phonetic": "[어트르애크트이브]",
-          "example_en": "an attractive girl.",
-          "example_ko": "매력 있는 소녀.",
-          "exampleTarget": "an attractive girl.",
-          "exampleMeaning": "매력 있는 소녀."
+          "example_en": "The offer looks very attractive.",
+          "example_ko": "그 제안은 아주 매력적으로 보인다.",
+          "exampleTarget": "The offer looks very attractive.",
+          "exampleMeaning": "그 제안은 아주 매력적으로 보인다."
         },
         {
           "id": "en_13617",
@@ -82545,10 +82545,10 @@
           "pronunciation": "[트어츠이으]",
           "pron": "[트어츠이으]",
           "phonetic": "[트어츠이으]",
-          "example_en": "a touching scene.",
-          "example_ko": "감동적인 장면.",
-          "exampleTarget": "a touching scene.",
-          "exampleMeaning": "감동적인 장면."
+          "example_en": "It was a touching story about family.",
+          "example_ko": "그것은 가족에 관한 감동적인 이야기였다.",
+          "exampleTarget": "It was a touching story about family.",
+          "exampleMeaning": "그것은 가족에 관한 감동적인 이야기였다."
         },
         {
           "id": "en_13618",
@@ -82580,9 +82580,9 @@
           "pron": "[르이브크어]",
           "phonetic": "[르이브크어]",
           "example_en": "Rebecca wrote an encouraging letter to her friend.",
-          "example_ko": "레베카는 친구에게 격려의 편지를 썼어요.",
+          "example_ko": "리베카는 친구에게 격려의 편지를 썼어요.",
           "exampleTarget": "Rebecca wrote an encouraging letter to her friend.",
-          "exampleMeaning": "레베카는 친구에게 격려의 편지를 썼어요."
+          "exampleMeaning": "리베카는 친구에게 격려의 편지를 썼어요."
         },
         {
           "id": "en_13620",
@@ -82597,9 +82597,9 @@
           "pron": "[브아르브어르어]",
           "phonetic": "[브아르브어르어]",
           "example_en": "Barbara planted beautiful roses in her front garden.",
-          "example_ko": "바바라는 앞마당 정원에 아름다운 장미를 심었어요.",
+          "example_ko": "바버라는 앞마당 정원에 아름다운 장미를 심었어요.",
           "exampleTarget": "Barbara planted beautiful roses in her front garden.",
-          "exampleMeaning": "바바라는 앞마당 정원에 아름다운 장미를 심었어요."
+          "exampleMeaning": "바버라는 앞마당 정원에 아름다운 장미를 심었어요."
         },
         {
           "id": "en_13621",
@@ -82609,7 +82609,7 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n5",
-          "meaning": "걸음걸이",
+          "meaning": "발소리 / 발자국",
           "pronunciation": "[footsteps]",
           "pron": "[footsteps]",
           "phonetic": "[footsteps]",
@@ -82698,10 +82698,10 @@
           "pronunciation": "[므아이르]",
           "pron": "[므아이르]",
           "phonetic": "[므아이르]",
-          "example_en": "60 miles per hour.",
-          "example_ko": "시속 60마일.",
-          "exampleTarget": "60 miles per hour.",
-          "exampleMeaning": "시속 60마일."
+          "example_en": "The beach is one mile from here.",
+          "example_ko": "해변은 여기서 1마일 떨어져 있다.",
+          "exampleTarget": "The beach is one mile from here.",
+          "exampleMeaning": "해변은 여기서 1마일 떨어져 있다."
         },
         {
           "id": "en_13627",
@@ -82711,14 +82711,14 @@
           "level": "B2",
           "unitId": "unit_136",
           "nodeId": "en_u136_n5",
-          "meaning": "구획",
+          "meaning": "분할 / 나눗셈 / 부서",
           "pronunciation": "[드이브지어느]",
           "pron": "[드이브지어느]",
           "phonetic": "[드이브지어느]",
-          "example_en": "division of powers3.",
-          "example_ko": "권 분립.",
-          "exampleTarget": "division of powers3.",
-          "exampleMeaning": "권 분립."
+          "example_en": "She works in the sales division.",
+          "example_ko": "그녀는 영업 부서에서 일한다.",
+          "exampleTarget": "She works in the sales division.",
+          "exampleMeaning": "그녀는 영업 부서에서 일한다."
         },
         {
           "id": "en_13628",
@@ -82732,10 +82732,10 @@
           "pronunciation": "[느드이으]",
           "pron": "[느드이으]",
           "phonetic": "[느드이으]",
-          "example_en": "a film with a happy ending.",
-          "example_ko": "해피 엔드로 끝나는 영화.",
-          "exampleTarget": "a film with a happy ending.",
-          "exampleMeaning": "해피 엔드로 끝나는 영화."
+          "example_en": "The story has a happy ending.",
+          "example_ko": "그 이야기는 해피엔딩으로 끝난다.",
+          "exampleTarget": "The story has a happy ending.",
+          "exampleMeaning": "그 이야기는 해피엔딩으로 끝난다."
         },
         {
           "id": "en_13629",
@@ -82766,10 +82766,10 @@
           "pronunciation": "[브애르유어브르]",
           "pron": "[브애르유어브르]",
           "phonetic": "[브애르유어브르]",
-          "example_en": "valuable furniture for sale.",
-          "example_ko": "팔려고 내놓은 값비싼 가구.",
-          "exampleTarget": "valuable furniture for sale.",
-          "exampleMeaning": "팔려고 내놓은 값비싼 가구."
+          "example_en": "This advice was very valuable to me.",
+          "example_ko": "이 조언은 나에게 큰 도움이 되었다.",
+          "exampleTarget": "This advice was very valuable to me.",
+          "exampleMeaning": "이 조언은 나에게 큰 도움이 되었다."
         }
       ],
       "nodes": [
@@ -82878,14 +82878,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n1",
-          "meaning": "먼발치",
+          "meaning": "먼 / 멀리 떨어진",
           "pronunciation": "[드스트어느트]",
           "pron": "[드스트어느트]",
           "phonetic": "[드스트어느트]",
-          "example_en": "the distant sound of a bell.",
-          "example_ko": "멀리서 들려오는 종소리.",
-          "exampleTarget": "the distant sound of a bell.",
-          "exampleMeaning": "멀리서 들려오는 종소리."
+          "example_en": "We heard a distant sound of thunder.",
+          "example_ko": "우리는 멀리서 천둥 소리를 들었다.",
+          "exampleTarget": "We heard a distant sound of thunder.",
+          "exampleMeaning": "우리는 멀리서 천둥 소리를 들었다."
         },
         {
           "id": "en_13702",
@@ -82899,10 +82899,10 @@
           "pronunciation": "[이르에크트르스어트이]",
           "pron": "[이르에크트르스어트이]",
           "phonetic": "[이르에크트르스어트이]",
-          "example_en": "atmospheric electricity.",
-          "example_ko": "공중 전기.",
-          "exampleTarget": "atmospheric electricity.",
-          "exampleMeaning": "공중 전기."
+          "example_en": "The electricity went out during the storm.",
+          "example_ko": "폭풍 동안 전기가 나갔다.",
+          "exampleTarget": "The electricity went out during the storm.",
+          "exampleMeaning": "폭풍 동안 전기가 나갔다."
         },
         {
           "id": "en_13703",
@@ -82912,7 +82912,7 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n1",
-          "meaning": "센터로의",
+          "meaning": "중심 / 센터",
           "pronunciation": "[스느트어르]",
           "pron": "[스느트어르]",
           "phonetic": "[스느트어르]",
@@ -82951,9 +82951,9 @@
           "pron": "[즈르어므이]",
           "phonetic": "[즈르어므이]",
           "example_en": "Jeremy fixed the leaking pipe under the sink.",
-          "example_ko": "제레미가 싱크대 아래 새는 배관을 수리했어요.",
+          "example_ko": "제러미가 싱크대 아래 새는 배관을 수리했어요.",
           "exampleTarget": "Jeremy fixed the leaking pipe under the sink.",
-          "exampleMeaning": "제레미가 싱크대 아래 새는 배관을 수리했어요."
+          "exampleMeaning": "제러미가 싱크대 아래 새는 배관을 수리했어요."
         },
         {
           "id": "en_13706",
@@ -82968,9 +82968,9 @@
           "pron": "[르어느]",
           "phonetic": "[르어느]",
           "example_en": "Ellen adopted a friendly rescue dog last weekend.",
-          "example_ko": "엘렌은 지난 주말에 다정한 유기견을 입양했어요.",
+          "example_ko": "엘런은 지난 주말에 다정한 유기견을 입양했어요.",
           "exampleTarget": "Ellen adopted a friendly rescue dog last weekend.",
-          "exampleMeaning": "엘렌은 지난 주말에 다정한 유기견을 입양했어요."
+          "exampleMeaning": "엘런은 지난 주말에 다정한 유기견을 입양했어요."
         },
         {
           "id": "en_13707",
@@ -82997,14 +82997,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n1",
-          "meaning": "쳤다",
+          "meaning": "때렸다 / 파업 중인 (strike의 과거형)",
           "pronunciation": "[스트르어크]",
           "pron": "[스트르어크]",
           "phonetic": "[스트르어크]",
-          "example_en": "a struck factory.",
-          "example_ko": "파업 중인 공장.",
-          "exampleTarget": "a struck factory.",
-          "exampleMeaning": "파업 중인 공장."
+          "example_en": "A car struck the fence last night.",
+          "example_ko": "어젯밤 차 한 대가 울타리를 들이받았다.",
+          "exampleTarget": "A car struck the fence last night.",
+          "exampleMeaning": "어젯밤 차 한 대가 울타리를 들이받았다."
         },
         {
           "id": "en_13709",
@@ -83018,10 +83018,10 @@
           "pronunciation": "[프어르스]",
           "pron": "[프어르스]",
           "phonetic": "[프어르스]",
-          "example_en": "a light purse.",
-          "example_ko": "가벼운 지갑.",
-          "exampleTarget": "a light purse.",
-          "exampleMeaning": "가벼운 지갑."
+          "example_en": "She took her purse out of the bag.",
+          "example_ko": "그녀는 가방에서 지갑을 꺼냈다.",
+          "exampleTarget": "She took her purse out of the bag.",
+          "exampleMeaning": "그녀는 가방에서 지갑을 꺼냈다."
         },
         {
           "id": "en_13710",
@@ -83035,10 +83035,10 @@
           "pronunciation": "[프르이어르]",
           "pron": "[프르이어르]",
           "phonetic": "[프르이어르]",
-          "example_en": "a football player.",
-          "example_ko": "축구 선수.",
-          "exampleTarget": "a football player.",
-          "exampleMeaning": "축구 선수."
+          "example_en": "The players are warming up on the field.",
+          "example_ko": "선수들이 경기장에서 몸을 풀고 있다.",
+          "exampleTarget": "The players are warming up on the field.",
+          "exampleMeaning": "선수들이 경기장에서 몸을 풀고 있다."
         },
         {
           "id": "en_13711",
@@ -83052,10 +83052,10 @@
           "pronunciation": "[브이으]",
           "pron": "[브이으]",
           "phonetic": "[브이으]",
-          "example_en": "a begging letter.",
-          "example_ko": "돈을 청하는 편지.",
-          "exampleTarget": "a begging letter.",
-          "exampleMeaning": "돈을 청하는 편지."
+          "example_en": "The dog was begging for food at the table.",
+          "example_ko": "그 개는 탁자 옆에서 먹을 것을 달라고 조르고 있었다.",
+          "exampleTarget": "The dog was begging for food at the table.",
+          "exampleMeaning": "그 개는 탁자 옆에서 먹을 것을 달라고 조르고 있었다."
         },
         {
           "id": "en_13712",
@@ -83082,7 +83082,7 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n2",
-          "meaning": "뛰어오르다",
+          "meaning": "달러 (구어) / 수사슴",
           "pronunciation": "[브어크]",
           "pron": "[브어크]",
           "phonetic": "[브어크]",
@@ -83120,10 +83120,10 @@
           "pronunciation": "[크어느스트르어크쉬어느]",
           "pron": "[크어느스트르어크쉬어느]",
           "phonetic": "[크어느스트르어크쉬어느]",
-          "example_en": "a construction site.",
-          "example_ko": "건설 현장.",
-          "exampleTarget": "a construction site.",
-          "exampleMeaning": "건설 현장."
+          "example_en": "The construction of the bridge took two years.",
+          "example_ko": "그 다리 공사는 2년이 걸렸다.",
+          "exampleTarget": "The construction of the bridge took two years.",
+          "exampleMeaning": "그 다리 공사는 2년이 걸렸다."
         },
         {
           "id": "en_13716",
@@ -83137,10 +83137,10 @@
           "pronunciation": "[크어느프쉬어느]",
           "pron": "[크어느프쉬어느]",
           "phonetic": "[크어느프쉬어느]",
-          "example_en": "make confession.",
-          "example_ko": "자백하다.",
-          "exampleTarget": "make confession.",
-          "exampleMeaning": "자백하다."
+          "example_en": "He made a full confession to the police.",
+          "example_ko": "그는 경찰에 모든 것을 자백했다.",
+          "exampleTarget": "He made a full confession to the police.",
+          "exampleMeaning": "그는 경찰에 모든 것을 자백했다."
         },
         {
           "id": "en_13717",
@@ -83167,14 +83167,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n2",
-          "meaning": "대응",
+          "meaning": "대답 / 반응",
           "pronunciation": "[르이스프아느스]",
           "pron": "[르이스프아느스]",
           "phonetic": "[르이스프아느스]",
-          "example_en": "a quick response.",
-          "example_ko": "즉답.",
-          "exampleTarget": "a quick response.",
-          "exampleMeaning": "즉답."
+          "example_en": "We are waiting for your response.",
+          "example_ko": "우리는 당신의 답변을 기다리고 있습니다.",
+          "exampleTarget": "We are waiting for your response.",
+          "exampleMeaning": "우리는 당신의 답변을 기다리고 있습니다."
         },
         {
           "id": "en_13719",
@@ -83184,14 +83184,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n2",
-          "meaning": "논리",
+          "meaning": "논쟁 / 주장",
           "pronunciation": "[아르유므어느트]",
           "pron": "[아르유므어느트]",
           "phonetic": "[아르유므어느트]",
-          "example_en": "a heated argument.",
-          "example_ko": "열띤 논쟁 격론.",
-          "exampleTarget": "a heated argument.",
-          "exampleMeaning": "열띤 논쟁 격론."
+          "example_en": "They had a long argument about money.",
+          "example_ko": "그들은 돈에 대해 오래 다퉜다.",
+          "exampleTarget": "They had a long argument about money.",
+          "exampleMeaning": "그들은 돈에 대해 오래 다퉜다."
         },
         {
           "id": "en_13720",
@@ -83201,14 +83201,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n2",
-          "meaning": "실패작",
+          "meaning": "칠면조 / 터키",
           "pronunciation": "[트어르크이]",
           "pron": "[트어르크이]",
           "phonetic": "[트어르크이]",
-          "example_en": "Well what do you want? Talk turkey.",
-          "example_ko": "그래 뭘 원하는 거지? 까놓고 말해봐.",
-          "exampleTarget": "Well what do you want? Talk turkey.",
-          "exampleMeaning": "그래 뭘 원하는 거지? 까놓고 말해봐."
+          "example_en": "My mother cooks a turkey every Christmas.",
+          "example_ko": "우리 어머니는 크리스마스마다 칠면조를 요리하신다.",
+          "exampleTarget": "My mother cooks a turkey every Christmas.",
+          "exampleMeaning": "우리 어머니는 크리스마스마다 칠면조를 요리하신다."
         },
         {
           "id": "en_13721",
@@ -83239,10 +83239,10 @@
           "pronunciation": "[르트이으]",
           "pron": "[르트이으]",
           "phonetic": "[르트이으]",
-          "example_en": "with a clumsy greeting.",
-          "example_ko": "퉁명스럽게 인사하며.",
-          "exampleTarget": "with a clumsy greeting.",
-          "exampleMeaning": "퉁명스럽게 인사하며."
+          "example_en": "She sent warm greetings to all her friends.",
+          "example_ko": "그녀는 모든 친구에게 따뜻한 인사를 보냈다.",
+          "exampleTarget": "She sent warm greetings to all her friends.",
+          "exampleMeaning": "그녀는 모든 친구에게 따뜻한 인사를 보냈다."
         },
         {
           "id": "en_13723",
@@ -83257,9 +83257,9 @@
           "pron": "[흐애느어]",
           "phonetic": "[흐애느어]",
           "example_en": "Hannah made a reservation at our favorite restaurant.",
-          "example_ko": "한나는 우리가 가장 좋아하는 식당에 예약했어요.",
+          "example_ko": "해나는 우리가 가장 좋아하는 식당에 예약했어요.",
           "exampleTarget": "Hannah made a reservation at our favorite restaurant.",
-          "exampleMeaning": "한나는 우리가 가장 좋아하는 식당에 예약했어요."
+          "exampleMeaning": "해나는 우리가 가장 좋아하는 식당에 예약했어요."
         },
         {
           "id": "en_13724",
@@ -83269,14 +83269,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n5",
-          "meaning": "만날",
+          "meaning": "매일의 / 일상의",
           "pronunciation": "[everyday]",
           "pron": "[everyday]",
           "phonetic": "[everyday]",
-          "example_en": "an everyday event.",
-          "example_ko": "나날의 사건.",
-          "exampleTarget": "an everyday event.",
-          "exampleMeaning": "나날의 사건."
+          "example_en": "Reading is part of my everyday life.",
+          "example_ko": "독서는 내 일상생활의 일부다.",
+          "exampleTarget": "Reading is part of my everyday life.",
+          "exampleMeaning": "독서는 내 일상생활의 일부다."
         },
         {
           "id": "en_13725",
@@ -83286,14 +83286,14 @@
           "level": "B2",
           "unitId": "unit_137",
           "nodeId": "en_u137_n5",
-          "meaning": "바보",
+          "meaning": "바보들",
           "pronunciation": "[드이어트]",
           "pron": "[드이어트]",
           "phonetic": "[드이어트]",
-          "example_en": "You idiot!",
-          "example_ko": "이 바보야.",
-          "exampleTarget": "You idiot!",
-          "exampleMeaning": "이 바보야."
+          "example_en": "Those two idiots forgot the keys again.",
+          "example_ko": "저 두 바보가 또 열쇠를 잊어버렸다.",
+          "exampleTarget": "Those two idiots forgot the keys again.",
+          "exampleMeaning": "저 두 바보가 또 열쇠를 잊어버렸다."
         },
         {
           "id": "en_13726",
@@ -83324,10 +83324,10 @@
           "pronunciation": "[이느즈오이]",
           "pron": "[이느즈오이]",
           "phonetic": "[이느즈오이]",
-          "example_en": "enjoy life.",
-          "example_ko": "인생을 즐기다.",
-          "exampleTarget": "enjoy life.",
-          "exampleMeaning": "인생을 즐기다."
+          "example_en": "We enjoyed the concert very much.",
+          "example_ko": "우리는 그 콘서트를 아주 즐겼다.",
+          "exampleTarget": "We enjoyed the concert very much.",
+          "exampleMeaning": "우리는 그 콘서트를 아주 즐겼다."
         },
         {
           "id": "en_13728",
@@ -83341,10 +83341,10 @@
           "pronunciation": "[즈어으르]",
           "pron": "[즈어으르]",
           "phonetic": "[즈어으르]",
-          "example_en": "an industrial jungle.",
-          "example_ko": "공업 밀집 지역.",
-          "exampleTarget": "an industrial jungle.",
-          "exampleMeaning": "공업 밀집 지역."
+          "example_en": "Many wild animals live in the jungle.",
+          "example_ko": "많은 야생 동물이 밀림에 산다.",
+          "exampleTarget": "Many wild animals live in the jungle.",
+          "exampleMeaning": "많은 야생 동물이 밀림에 산다."
         },
         {
           "id": "en_13729",
@@ -83358,10 +83358,10 @@
           "pronunciation": "[어느드어르우느드]",
           "pron": "[어느드어르우느드]",
           "phonetic": "[어느드어르우느드]",
-          "example_en": "The effects of last months storms on electricity supply underline the urgency of undergrounding power lines.",
-          "example_ko": "지난달 태풍으로 전력 공급에 차질이 생긴 것을 보면 전선을 매설하는 일이 확실히 시급하다.",
-          "exampleTarget": "The effects of last months storms on electricity supply underline the urgency of undergrounding power lines.",
-          "exampleMeaning": "지난달 태풍으로 전력 공급에 차질이 생긴 것을 보면 전선을 매설하는 일이 확실히 시급하다."
+          "example_en": "We traveled by underground to the museum.",
+          "example_ko": "우리는 지하철을 타고 박물관에 갔다.",
+          "exampleTarget": "We traveled by underground to the museum.",
+          "exampleMeaning": "우리는 지하철을 타고 박물관에 갔다."
         },
         {
           "id": "en_13730",
@@ -83508,10 +83508,10 @@
           "pronunciation": "[프르아드어크트]",
           "pron": "[프르아드어크트]",
           "phonetic": "[프르아드어크트]",
-          "example_en": "industrial products.",
-          "example_ko": "공업 제품.",
-          "exampleTarget": "industrial products.",
-          "exampleMeaning": "공업 제품."
+          "example_en": "This product is made in Spain.",
+          "example_ko": "이 제품은 스페인에서 만들어진다.",
+          "exampleTarget": "This product is made in Spain.",
+          "exampleMeaning": "이 제품은 스페인에서 만들어진다."
         },
         {
           "id": "en_13803",
@@ -83525,10 +83525,10 @@
           "pronunciation": "[르이르즈어스]",
           "pron": "[르이르즈어스]",
           "phonetic": "[르이르즈어스]",
-          "example_en": "a religious organization.",
-          "example_ko": "종교 단체.",
-          "exampleTarget": "a religious organization.",
-          "exampleMeaning": "종교 단체."
+          "example_en": "She comes from a religious family.",
+          "example_ko": "그녀는 종교적인 가정에서 자랐다.",
+          "exampleTarget": "She comes from a religious family.",
+          "exampleMeaning": "그녀는 종교적인 가정에서 자랐다."
         },
         {
           "id": "en_13804",
@@ -83538,14 +83538,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n1",
-          "meaning": "동일시하다",
+          "meaning": "확인하다 / 식별하다",
           "pronunciation": "[아이드느트어프이]",
           "pron": "[아이드느트어프이]",
           "phonetic": "[아이드느트어프이]",
-          "example_en": "identify handwriting.",
-          "example_ko": "필적을 감정하다.",
-          "exampleTarget": "identify handwriting.",
-          "exampleMeaning": "필적을 감정하다."
+          "example_en": "Can you identify the man in this photo?",
+          "example_ko": "이 사진 속 남자를 알아볼 수 있나요?",
+          "exampleTarget": "Can you identify the man in this photo?",
+          "exampleMeaning": "이 사진 속 남자를 알아볼 수 있나요?"
         },
         {
           "id": "en_13805",
@@ -83644,10 +83644,10 @@
           "pronunciation": "[어느드어르느스]",
           "pron": "[어느드어르느스]",
           "phonetic": "[어느드어르느스]",
-          "example_en": "the river flowing underneath the bridge.",
-          "example_ko": "다리 밑을 흐르는 강.",
-          "exampleTarget": "the river flowing underneath the bridge.",
-          "exampleMeaning": "다리 밑을 흐르는 강."
+          "example_en": "The cat is hiding underneath the table.",
+          "example_ko": "고양이가 탁자 아래에 숨어 있다.",
+          "exampleTarget": "The cat is hiding underneath the table.",
+          "exampleMeaning": "고양이가 탁자 아래에 숨어 있다."
         },
         {
           "id": "en_13811",
@@ -83674,14 +83674,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n2",
-          "meaning": "대리",
+          "meaning": "대리 / 부관",
           "pronunciation": "[드프유트이]",
           "pron": "[드프유트이]",
           "phonetic": "[드프유트이]",
-          "example_en": "by deputy.",
-          "example_ko": "대리로.",
-          "exampleTarget": "by deputy.",
-          "exampleMeaning": "대리로."
+          "example_en": "The deputy mayor opened the ceremony.",
+          "example_ko": "부시장이 그 행사를 열었다.",
+          "exampleTarget": "The deputy mayor opened the ceremony.",
+          "exampleMeaning": "부시장이 그 행사를 열었다."
         },
         {
           "id": "en_13813",
@@ -83695,9 +83695,9 @@
           "pronunciation": "[스우프이]",
           "pron": "[스우프이]",
           "phonetic": "[스우프이]",
-          "example_en": "Sophie studies french literature at the local university.",
+          "example_en": "Sophie studies French literature at the local university.",
           "example_ko": "소피는 지역 대학교에서 프랑스 문학을 공부해요.",
-          "exampleTarget": "Sophie studies french literature at the local university.",
+          "exampleTarget": "Sophie studies French literature at the local university.",
           "exampleMeaning": "소피는 지역 대학교에서 프랑스 문학을 공부해요."
         },
         {
@@ -83708,14 +83708,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n2",
-          "meaning": "전화",
+          "meaning": "전화기들",
           "pronunciation": "[프오느]",
           "pron": "[프오느]",
           "phonetic": "[프오느]",
-          "example_en": "answer the phone.",
-          "example_ko": "전화를 받다.",
-          "exampleTarget": "answer the phone.",
-          "exampleMeaning": "전화를 받다."
+          "example_en": "Please turn off your phones during the movie.",
+          "example_ko": "영화 보는 동안 휴대폰을 꺼 주세요.",
+          "exampleTarget": "Please turn off your phones during the movie.",
+          "exampleMeaning": "영화 보는 동안 휴대폰을 꺼 주세요."
         },
         {
           "id": "en_13815",
@@ -83742,14 +83742,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n2",
-          "meaning": "간주하다",
+          "meaning": "생각하다 / 계산하다",
           "pronunciation": "[르크어느]",
           "pron": "[르크어느]",
           "phonetic": "[르크어느]",
-          "example_en": "reckon out the expenses.",
-          "example_ko": "비용을 계산하다.",
-          "exampleTarget": "reckon out the expenses.",
-          "exampleMeaning": "비용을 계산하다."
+          "example_en": "I reckon it will rain this afternoon.",
+          "example_ko": "오늘 오후에 비가 올 것 같아.",
+          "exampleTarget": "I reckon it will rain this afternoon.",
+          "exampleMeaning": "오늘 오후에 비가 올 것 같아."
         },
         {
           "id": "en_13817",
@@ -83793,14 +83793,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n2",
-          "meaning": "케라쇄의",
+          "meaning": "화장 / 구성",
           "pronunciation": "[makeup]",
           "pron": "[makeup]",
           "phonetic": "[makeup]",
-          "example_en": "put on ones makeup.",
-          "example_ko": "화장을 하다.",
-          "exampleTarget": "put on ones makeup.",
-          "exampleMeaning": "화장을 하다."
+          "example_en": "She is putting on her makeup.",
+          "example_ko": "그녀는 화장을 하고 있다.",
+          "exampleTarget": "She is putting on her makeup.",
+          "exampleMeaning": "그녀는 화장을 하고 있다."
         },
         {
           "id": "en_13820",
@@ -83810,14 +83810,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n2",
-          "meaning": "걸다",
+          "meaning": "말뚝 / 지분",
           "pronunciation": "[스트에이크]",
           "pron": "[스트에이크]",
           "phonetic": "[스트에이크]",
-          "example_en": "drive a stake.",
-          "example_ko": "말뚝을 박다.",
-          "exampleTarget": "drive a stake.",
-          "exampleMeaning": "말뚝을 박다."
+          "example_en": "He drives a wooden stake into the ground.",
+          "example_ko": "그는 땅에 나무 말뚝을 박았다.",
+          "exampleTarget": "He drives a wooden stake into the ground.",
+          "exampleMeaning": "그는 땅에 나무 말뚝을 박았다."
         },
         {
           "id": "en_13821",
@@ -83844,14 +83844,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n5",
-          "meaning": "근심걱정",
+          "meaning": "걱정 / 근심",
           "pronunciation": "[우어르이]",
           "pron": "[우어르이]",
           "phonetic": "[우어르이]",
-          "example_en": "worry over ones health.",
-          "example_ko": "건강에 대해 염려하다.",
-          "exampleTarget": "worry over ones health.",
-          "exampleMeaning": "건강에 대해 염려하다."
+          "example_en": "She worries about her son too much.",
+          "example_ko": "그녀는 아들 걱정을 너무 많이 한다.",
+          "exampleTarget": "She worries about her son too much.",
+          "exampleMeaning": "그녀는 아들 걱정을 너무 많이 한다."
         },
         {
           "id": "en_13823",
@@ -83878,14 +83878,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n5",
-          "meaning": "착륙하는 것 / 상륙",
+          "meaning": "착륙",
           "pronunciation": "[르애느드이으]",
           "pron": "[르애느드이으]",
           "phonetic": "[르애느드이으]",
-          "example_en": "crash landing.",
-          "example_ko": "불시착.",
-          "exampleTarget": "crash landing.",
-          "exampleMeaning": "불시착."
+          "example_en": "The plane made a smooth landing.",
+          "example_ko": "비행기가 부드럽게 착륙했다.",
+          "exampleTarget": "The plane made a smooth landing.",
+          "exampleMeaning": "비행기가 부드럽게 착륙했다."
         },
         {
           "id": "en_13825",
@@ -83895,14 +83895,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n5",
-          "meaning": "매국노",
+          "meaning": "반역자 / 배신자",
           "pronunciation": "[트르이트어르]",
           "pron": "[트르이트어르]",
           "phonetic": "[트르이트어르]",
-          "example_en": "a traitor to a cause.",
-          "example_ko": "주의를 배반하는 사람.",
-          "exampleTarget": "a traitor to a cause.",
-          "exampleMeaning": "주의를 배반하는 사람."
+          "example_en": "He was called a traitor to his country.",
+          "example_ko": "그는 조국의 반역자라는 말을 들었다.",
+          "exampleTarget": "He was called a traitor to his country.",
+          "exampleMeaning": "그는 조국의 반역자라는 말을 들었다."
         },
         {
           "id": "en_13826",
@@ -83912,14 +83912,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n5",
-          "meaning": "채비",
+          "meaning": "옷차림 / 복장",
           "pronunciation": "[outfit]",
           "pron": "[outfit]",
           "phonetic": "[outfit]",
-          "example_en": "a climbers outfit.",
-          "example_ko": "등산가의 장비.",
-          "exampleTarget": "a climbers outfit.",
-          "exampleMeaning": "등산가의 장비."
+          "example_en": "She bought a new outfit for the party.",
+          "example_ko": "그녀는 파티를 위해 새 옷을 샀다.",
+          "exampleTarget": "She bought a new outfit for the party.",
+          "exampleMeaning": "그녀는 파티를 위해 새 옷을 샀다."
         },
         {
           "id": "en_13827",
@@ -83946,14 +83946,14 @@
           "level": "B2",
           "unitId": "unit_138",
           "nodeId": "en_u138_n5",
-          "meaning": "들손",
+          "meaning": "보석금 / 보석",
           "pronunciation": "[브에이르]",
           "pron": "[브에이르]",
           "phonetic": "[브에이르]",
-          "example_en": "give bail.",
-          "example_ko": "보석금을 내다.",
-          "exampleTarget": "give bail.",
-          "exampleMeaning": "보석금을 내다."
+          "example_en": "He was released on bail.",
+          "example_ko": "그는 보석으로 풀려났다.",
+          "exampleTarget": "He was released on bail.",
+          "exampleMeaning": "그는 보석으로 풀려났다."
         },
         {
           "id": "en_13829",
@@ -84100,10 +84100,10 @@
           "pronunciation": "[프르이쉬]",
           "pron": "[프르이쉬]",
           "phonetic": "[프르이쉬]",
-          "example_en": "a foolish fellow.",
-          "example_ko": "바보 같은 녀석.",
-          "exampleTarget": "a foolish fellow.",
-          "exampleMeaning": "바보 같은 녀석."
+          "example_en": "It was a foolish decision.",
+          "example_ko": "그것은 어리석은 결정이었다.",
+          "exampleTarget": "It was a foolish decision.",
+          "exampleMeaning": "그것은 어리석은 결정이었다."
         },
         {
           "id": "en_13902",
@@ -84186,9 +84186,9 @@
           "pron": "[이어느이어느]",
           "phonetic": "[이어느이어느]",
           "example_en": "Ian is my good friend from school.",
-          "example_ko": "이안은 학교에서 만난 내 좋은 친구이다.",
+          "example_ko": "이언은 학교에서 만난 내 좋은 친구다.",
           "exampleTarget": "Ian is my good friend from school.",
-          "exampleMeaning": "이안은 학교에서 만난 내 좋은 친구이다."
+          "exampleMeaning": "이언은 학교에서 만난 내 좋은 친구다."
         },
         {
           "id": "en_13907",
@@ -84202,10 +84202,10 @@
           "pronunciation": "[드이]",
           "pron": "[드이]",
           "phonetic": "[드이]",
-          "example_en": "dig the ground.",
-          "example_ko": "땅을 파다.",
-          "exampleTarget": "dig the ground.",
-          "exampleMeaning": "땅을 파다."
+          "example_en": "The dog is digging a hole in the garden.",
+          "example_ko": "개가 정원에 구멍을 파고 있다.",
+          "exampleTarget": "The dog is digging a hole in the garden.",
+          "exampleMeaning": "개가 정원에 구멍을 파고 있다."
         },
         {
           "id": "en_13908",
@@ -84236,10 +84236,10 @@
           "pronunciation": "[프르스이]",
           "pron": "[프르스이]",
           "phonetic": "[프르스이]",
-          "example_en": "a filthy joke.",
-          "example_ko": "추잡한 농담.",
-          "exampleTarget": "a filthy joke.",
-          "exampleMeaning": "추잡한 농담."
+          "example_en": "His shoes were filthy after the rain.",
+          "example_ko": "비가 온 뒤 그의 신발은 아주 더러웠다.",
+          "exampleTarget": "His shoes were filthy after the rain.",
+          "exampleMeaning": "비가 온 뒤 그의 신발은 아주 더러웠다."
         },
         {
           "id": "en_13910",
@@ -84253,10 +84253,10 @@
           "pronunciation": "[브즈이트이으]",
           "pron": "[브즈이트이으]",
           "phonetic": "[브즈이트이으]",
-          "example_en": "hospital visiting.",
-          "example_ko": "병원에의 문병.",
-          "exampleTarget": "hospital visiting.",
-          "exampleMeaning": "병원에의 문병."
+          "example_en": "She is visiting her grandmother in the hospital.",
+          "example_ko": "그녀는 병원에 계신 할머니를 문병하고 있다.",
+          "exampleTarget": "She is visiting her grandmother in the hospital.",
+          "exampleMeaning": "그녀는 병원에 계신 할머니를 문병하고 있다."
         },
         {
           "id": "en_13911",
@@ -84300,14 +84300,14 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n2",
-          "meaning": "어딘지",
+          "meaning": "어딘가에",
           "pronunciation": "[someplace]",
           "pron": "[someplace]",
           "phonetic": "[someplace]",
-          "example_en": "Let us find someplace quiet to have dinner.",
-          "example_ko": "저녁 식사를 할 조용한 장소를 찾아봅시다.",
-          "exampleTarget": "Let us find someplace quiet to have dinner.",
-          "exampleMeaning": "저녁 식사를 할 조용한 장소를 찾아봅시다."
+          "example_en": "Let's find someplace quiet for dinner.",
+          "example_ko": "저녁을 먹을 조용한 곳을 찾자.",
+          "exampleTarget": "Let's find someplace quiet for dinner.",
+          "exampleMeaning": "저녁을 먹을 조용한 곳을 찾자."
         },
         {
           "id": "en_13914",
@@ -84338,10 +84338,10 @@
           "pronunciation": "[브이스이크]",
           "pron": "[브이스이크]",
           "phonetic": "[브이스이크]",
-          "example_en": "basic industries.",
-          "example_ko": "기간 산업.",
-          "exampleTarget": "basic industries.",
-          "exampleMeaning": "기간 산업."
+          "example_en": "He learned the basic rules of the game.",
+          "example_ko": "그는 그 게임의 기본 규칙을 배웠다.",
+          "exampleTarget": "He learned the basic rules of the game.",
+          "exampleMeaning": "그는 그 게임의 기본 규칙을 배웠다."
         },
         {
           "id": "en_13916",
@@ -84351,14 +84351,14 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n2",
-          "meaning": "탐탁",
+          "meaning": "쾌적한 / 즐거운",
           "pronunciation": "[프르즈어느트]",
           "pron": "[프르즈어느트]",
           "phonetic": "[프르즈어느트]",
-          "example_en": "pleasant climate.",
-          "example_ko": "좋은 기후.",
-          "exampleTarget": "pleasant climate.",
-          "exampleMeaning": "좋은 기후."
+          "example_en": "We had a pleasant evening together.",
+          "example_ko": "우리는 함께 즐거운 저녁을 보냈다.",
+          "exampleTarget": "We had a pleasant evening together.",
+          "exampleMeaning": "우리는 함께 즐거운 저녁을 보냈다."
         },
         {
           "id": "en_13917",
@@ -84389,10 +84389,10 @@
           "pronunciation": "[이느브이어르어느므어느트]",
           "pron": "[이느브이어르어느므어느트]",
           "phonetic": "[이느브이어르어느므어느트]",
-          "example_en": "the living environment.",
-          "example_ko": "생활 환경.",
-          "exampleTarget": "the living environment.",
-          "exampleMeaning": "생활 환경."
+          "example_en": "We must protect the environment.",
+          "example_ko": "우리는 환경을 보호해야 한다.",
+          "exampleTarget": "We must protect the environment.",
+          "exampleMeaning": "우리는 환경을 보호해야 한다."
         },
         {
           "id": "en_13919",
@@ -84402,14 +84402,14 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n2",
-          "meaning": "서반구의",
+          "meaning": "서쪽의 / 서부의",
           "pronunciation": "[우스트어르느]",
           "pron": "[우스트어르느]",
           "phonetic": "[우스트어르느]",
-          "example_en": "the banks western branch office.",
-          "example_ko": "은행의 서부 지점.",
-          "exampleTarget": "the banks western branch office.",
-          "exampleMeaning": "은행의 서부 지점."
+          "example_en": "He lives on the western side of the city.",
+          "example_ko": "그는 도시 서쪽에 산다.",
+          "exampleTarget": "He lives on the western side of the city.",
+          "exampleMeaning": "그는 도시 서쪽에 산다."
         },
         {
           "id": "en_13920",
@@ -84419,14 +84419,14 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n2",
-          "meaning": "강간",
+          "meaning": "강간당했다 (rape의 과거형)",
           "pronunciation": "[르에이프]",
           "pron": "[르에이프]",
           "phonetic": "[르에이프]",
-          "example_en": "a partial rape.",
-          "example_ko": "강간 미수.",
-          "exampleTarget": "a partial rape.",
-          "exampleMeaning": "강간 미수."
+          "example_en": "The man who raped her was finally arrested.",
+          "example_ko": "그녀를 강간한 남자가 마침내 체포되었다.",
+          "exampleTarget": "The man who raped her was finally arrested.",
+          "exampleMeaning": "그녀를 강간한 남자가 마침내 체포되었다."
         },
         {
           "id": "en_13921",
@@ -84470,14 +84470,14 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n5",
-          "meaning": "발신하다",
+          "meaning": "삐 소리",
           "pronunciation": "[브이프]",
           "pron": "[브이프]",
           "phonetic": "[브이프]",
           "example_en": "Please leave a message after the beep.",
-          "example_ko": "발신음 후에 용건을 말하시오 .",
+          "example_ko": "삐 소리 후에 메시지를 남겨 주세요.",
           "exampleTarget": "Please leave a message after the beep.",
-          "exampleMeaning": "발신음 후에 용건을 말하시오 ."
+          "exampleMeaning": "삐 소리 후에 메시지를 남겨 주세요."
         },
         {
           "id": "en_13924",
@@ -84525,10 +84525,10 @@
           "pronunciation": "[이르크쉬어느]",
           "pron": "[이르크쉬어느]",
           "phonetic": "[이르크쉬어느]",
-          "example_en": "an election speech.",
-          "example_ko": "선거 연설.",
-          "exampleTarget": "an election speech.",
-          "exampleMeaning": "선거 연설."
+          "example_en": "The election will be held in May.",
+          "example_ko": "선거는 5월에 치러질 것이다.",
+          "exampleTarget": "The election will be held in May.",
+          "exampleMeaning": "선거는 5월에 치러질 것이다."
         },
         {
           "id": "en_13927",
@@ -84538,7 +84538,7 @@
           "level": "B2",
           "unitId": "unit_139",
           "nodeId": "en_u139_n5",
-          "meaning": "무사",
+          "meaning": "전사",
           "pronunciation": "[우오르이어르]",
           "pron": "[우오르이어르]",
           "phonetic": "[우오르이어르]",
@@ -84559,10 +84559,10 @@
           "pronunciation": "[프에츠]",
           "pron": "[프에츠]",
           "phonetic": "[프에츠]",
-          "example_en": "Fetch me that box.",
-          "example_ko": "그 상자를 갖다 다오.",
-          "exampleTarget": "Fetch me that box.",
-          "exampleMeaning": "그 상자를 갖다 다오."
+          "example_en": "Could you fetch me a glass of water?",
+          "example_ko": "물 한 잔 갖다 줄 수 있나요?",
+          "exampleTarget": "Could you fetch me a glass of water?",
+          "exampleMeaning": "물 한 잔 갖다 줄 수 있나요?"
         },
         {
           "id": "en_13929",
@@ -84593,10 +84593,10 @@
           "pronunciation": "[프르우즈느]",
           "pron": "[프르우즈느]",
           "phonetic": "[프르우즈느]",
-          "example_en": "a frozen stream.",
-          "example_ko": "얼음이 언 시내.",
-          "exampleTarget": "a frozen stream.",
-          "exampleMeaning": "얼음이 언 시내."
+          "example_en": "The lake is frozen in winter.",
+          "example_ko": "그 호수는 겨울에 얼어붙는다.",
+          "exampleTarget": "The lake is frozen in winter.",
+          "exampleMeaning": "그 호수는 겨울에 얼어붙는다."
         }
       ],
       "nodes": [
@@ -84705,14 +84705,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "간원",
+          "meaning": "기도",
           "pronunciation": "[프르어르]",
           "pron": "[프르어르]",
           "phonetic": "[프르어르]",
-          "example_en": "silent prayer.",
-          "example_ko": "묵도.",
-          "exampleTarget": "silent prayer.",
-          "exampleMeaning": "묵도."
+          "example_en": "She said a short prayer before dinner.",
+          "example_ko": "그녀는 저녁 식사 전에 짧게 기도했다.",
+          "exampleTarget": "She said a short prayer before dinner.",
+          "exampleMeaning": "그녀는 저녁 식사 전에 짧게 기도했다."
         },
         {
           "id": "en_14002",
@@ -84722,14 +84722,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "구애하다",
+          "meaning": "구애하다 / 마음을 얻다",
           "pronunciation": "[우우]",
           "pron": "[우우]",
           "phonetic": "[우우]",
-          "example_en": "woo fame.",
-          "example_ko": "명성을 얻으려고 하다.",
-          "exampleTarget": "woo fame.",
-          "exampleMeaning": "명성을 얻으려고 하다."
+          "example_en": "He tried to woo her with flowers.",
+          "example_ko": "그는 꽃으로 그녀의 마음을 얻으려 했다.",
+          "exampleTarget": "He tried to woo her with flowers.",
+          "exampleMeaning": "그는 꽃으로 그녀의 마음을 얻으려 했다."
         },
         {
           "id": "en_14003",
@@ -84743,10 +84743,10 @@
           "pronunciation": "[애크쉬어느]",
           "pron": "[애크쉬어느]",
           "phonetic": "[애크쉬어느]",
-          "example_en": "out of action.",
-          "example_ko": "활동하지 않는 활동 불능의.",
-          "exampleTarget": "out of action.",
-          "exampleMeaning": "활동하지 않는 활동 불능의."
+          "example_en": "His actions surprised everyone.",
+          "example_ko": "그의 행동은 모두를 놀라게 했다.",
+          "exampleTarget": "His actions surprised everyone.",
+          "exampleMeaning": "그의 행동은 모두를 놀라게 했다."
         },
         {
           "id": "en_14004",
@@ -84790,14 +84790,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "작은",
+          "meaning": "더 작은",
           "pronunciation": "[스므오르]",
           "pron": "[스므오르]",
           "phonetic": "[스므오르]",
-          "example_en": "a small notebook.",
-          "example_ko": "작은 수첩.",
-          "exampleTarget": "a small notebook.",
-          "exampleMeaning": "작은 수첩."
+          "example_en": "This room is smaller than mine.",
+          "example_ko": "이 방은 내 방보다 작다.",
+          "exampleTarget": "This room is smaller than mine.",
+          "exampleMeaning": "이 방은 내 방보다 작다."
         },
         {
           "id": "en_14007",
@@ -84807,14 +84807,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "²의",
+          "meaning": "불어버린 / 터진 (blow의 과거분사)",
           "pronunciation": "[브르오느]",
           "pron": "[브르오느]",
           "phonetic": "[브르오느]",
-          "example_en": "blown stomachs.",
-          "example_ko": "부풀어 오른 위.",
-          "exampleTarget": "blown stomachs.",
-          "exampleMeaning": "부풀어 오른 위."
+          "example_en": "The wind has blown the door shut.",
+          "example_ko": "바람이 문을 닫아 버렸다.",
+          "exampleTarget": "The wind has blown the door shut.",
+          "exampleMeaning": "바람이 문을 닫아 버렸다."
         },
         {
           "id": "en_14008",
@@ -84824,14 +84824,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "빗발치듯",
+          "meaning": "우박 / 환호",
           "pronunciation": "[흐에이르]",
           "pron": "[흐에이르]",
           "phonetic": "[흐에이르]",
-          "example_en": "hail a person.",
-          "example_ko": "남에게 인사하다.",
-          "exampleTarget": "hail a person.",
-          "exampleMeaning": "남에게 인사하다."
+          "example_en": "The hail broke the car windows.",
+          "example_ko": "우박이 차 유리창을 깨뜨렸다.",
+          "exampleTarget": "The hail broke the car windows.",
+          "exampleMeaning": "우박이 차 유리창을 깨뜨렸다."
         },
         {
           "id": "en_14009",
@@ -84845,10 +84845,10 @@
           "pronunciation": "[unhappy]",
           "pron": "[unhappy]",
           "phonetic": "[unhappy]",
-          "example_en": "a movie with unhappy ending.",
-          "example_ko": "불행하게 끝나는 영화.",
-          "exampleTarget": "a movie with unhappy ending.",
-          "exampleMeaning": "불행하게 끝나는 영화."
+          "example_en": "She was unhappy with the result.",
+          "example_ko": "그녀는 그 결과에 만족하지 못했다.",
+          "exampleTarget": "She was unhappy with the result.",
+          "exampleMeaning": "그녀는 그 결과에 만족하지 못했다."
         },
         {
           "id": "en_14010",
@@ -84858,14 +84858,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n1",
-          "meaning": "노점",
+          "meaning": "칸막이 / 노점",
           "pronunciation": "[브우스]",
           "pron": "[브우스]",
           "phonetic": "[브우스]",
-          "example_en": "the carnival booths.",
-          "example_ko": "사육제의 노점.",
-          "exampleTarget": "the carnival booths.",
-          "exampleMeaning": "사육제의 노점."
+          "example_en": "He sat in a small booth near the window.",
+          "example_ko": "그는 창가 근처의 작은 칸막이 자리에 앉았다.",
+          "exampleTarget": "He sat in a small booth near the window.",
+          "exampleMeaning": "그는 창가 근처의 작은 칸막이 자리에 앉았다."
         },
         {
           "id": "en_14011",
@@ -84909,14 +84909,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n2",
-          "meaning": "과하지",
+          "meaning": "합리적인 / 타당한",
           "pronunciation": "[르즈어느어브르]",
           "pron": "[르즈어느어브르]",
           "phonetic": "[르즈어느어브르]",
-          "example_en": "There is no reasonable relationship between deed and punishment.",
-          "example_ko": "행위와 벌 사이에는 이치에 맞는 관계 같은 것은 없다.",
-          "exampleTarget": "There is no reasonable relationship between deed and punishment.",
-          "exampleMeaning": "행위와 벌 사이에는 이치에 맞는 관계 같은 것은 없다."
+          "example_en": "The price seems reasonable to me.",
+          "example_ko": "그 가격은 나에게 합리적으로 보인다.",
+          "exampleTarget": "The price seems reasonable to me.",
+          "exampleMeaning": "그 가격은 나에게 합리적으로 보인다."
         },
         {
           "id": "en_14014",
@@ -84960,14 +84960,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n2",
-          "meaning": "존재",
+          "meaning": "존재들 (being의 복수)",
           "pronunciation": "[브이으]",
           "pron": "[브이으]",
           "phonetic": "[브이으]",
-          "example_en": "actual being.",
-          "example_ko": "실재.",
-          "exampleTarget": "actual being.",
-          "exampleMeaning": "실재."
+          "example_en": "All human beings are born free.",
+          "example_ko": "모든 인간은 자유롭게 태어난다.",
+          "exampleTarget": "All human beings are born free.",
+          "exampleMeaning": "모든 인간은 자유롭게 태어난다."
         },
         {
           "id": "en_14017",
@@ -84994,14 +84994,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n2",
-          "meaning": "상안",
+          "meaning": "상인 / 판매업자",
           "pronunciation": "[드르어르]",
           "pron": "[드르어르]",
           "phonetic": "[드르어르]",
-          "example_en": "a used-car dealer.",
-          "example_ko": "중고차 상인.",
-          "exampleTarget": "a used-car dealer.",
-          "exampleMeaning": "중고차 상인."
+          "example_en": "He bought the car from a local dealer.",
+          "example_ko": "그는 지역 판매업자에게서 그 차를 샀다.",
+          "exampleTarget": "He bought the car from a local dealer.",
+          "exampleMeaning": "그는 지역 판매업자에게서 그 차를 샀다."
         },
         {
           "id": "en_14019",
@@ -85015,9 +85015,9 @@
           "pronunciation": "[드이프느드어느트]",
           "pron": "[드이프느드어느트]",
           "phonetic": "[드이프느드어느트]",
-          "example_en": "The defendant stood quietly in front of judge.",
+          "example_en": "The defendant stood quietly in front of the judge.",
           "example_ko": "피고인은 판사 앞에서 조용히 서 있었습니다.",
-          "exampleTarget": "The defendant stood quietly in front of judge.",
+          "exampleTarget": "The defendant stood quietly in front of the judge.",
           "exampleMeaning": "피고인은 판사 앞에서 조용히 서 있었습니다."
         },
         {
@@ -85028,14 +85028,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n2",
-          "meaning": "뒷받침",
+          "meaning": "지원 / 예비",
           "pronunciation": "[backup]",
           "pron": "[backup]",
           "phonetic": "[backup]",
-          "example_en": "a backup of traffic.",
-          "example_ko": "교통의 정체.",
-          "exampleTarget": "a backup of traffic.",
-          "exampleMeaning": "교통의 정체."
+          "example_en": "Always keep a backup of your files.",
+          "example_ko": "항상 파일의 백업을 보관해라.",
+          "exampleTarget": "Always keep a backup of your files.",
+          "exampleMeaning": "항상 파일의 백업을 보관해라."
         },
         {
           "id": "en_14021",
@@ -85049,10 +85049,10 @@
           "pronunciation": "[아우츠]",
           "pron": "[아우츠]",
           "phonetic": "[아우츠]",
-          "example_en": "Ouch that hot coffee burned my tongue badly.",
-          "example_ko": "아야 뜨거운 커피에 혀를 심하게 데었어요.",
-          "exampleTarget": "Ouch that hot coffee burned my tongue badly.",
-          "exampleMeaning": "아야 뜨거운 커피에 혀를 심하게 데었어요."
+          "example_en": "Ouch, that coffee is really hot!",
+          "example_ko": "아야, 그 커피 정말 뜨거워!",
+          "exampleTarget": "Ouch, that coffee is really hot!",
+          "exampleMeaning": "아야, 그 커피 정말 뜨거워!"
         },
         {
           "id": "en_14022",
@@ -85079,14 +85079,14 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n5",
-          "meaning": "가까이로",
+          "meaning": "근처의",
           "pronunciation": "[느어르브이]",
           "pron": "[느어르브이]",
           "phonetic": "[느어르브이]",
-          "example_en": "a nearby lake.",
-          "example_ko": "근처의 호수.",
-          "exampleTarget": "a nearby lake.",
-          "exampleMeaning": "근처의 호수."
+          "example_en": "We had lunch at a nearby café.",
+          "example_ko": "우리는 근처 카페에서 점심을 먹었다.",
+          "exampleTarget": "We had lunch at a nearby café.",
+          "exampleMeaning": "우리는 근처 카페에서 점심을 먹었다."
         },
         {
           "id": "en_14024",
@@ -85147,13 +85147,13 @@
           "level": "B2",
           "unitId": "unit_140",
           "nodeId": "en_u140_n5",
-          "meaning": "가지다",
+          "meaning": "~했다 (have의 축약)",
           "pronunciation": "[ve]",
           "pron": "[ve]",
           "phonetic": "[ve]",
-          "example_en": "We ve already visited that famous art gallery.",
+          "example_en": "We've already visited that famous art gallery.",
           "example_ko": "우리는 이미 그 유명한 미술관을 방문했습니다.",
-          "exampleTarget": "We ve already visited that famous art gallery.",
+          "exampleTarget": "We've already visited that famous art gallery.",
           "exampleMeaning": "우리는 이미 그 유명한 미술관을 방문했습니다."
         },
         {
@@ -85331,7 +85331,7 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n1",
-          "meaning": "여자",
+          "meaning": "에바 (인명)",
           "pronunciation": "[브어]",
           "pron": "[브어]",
           "phonetic": "[브어]",
@@ -85382,14 +85382,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n1",
-          "meaning": "도심지",
+          "meaning": "시내 / 번화가",
           "pronunciation": "[downtown]",
           "pron": "[downtown]",
           "phonetic": "[downtown]",
-          "example_en": "go downtown.",
-          "example_ko": "시내로 나가다 물건을 사러 가다.",
-          "exampleTarget": "go downtown.",
-          "exampleMeaning": "시내로 나가다 물건을 사러 가다."
+          "example_en": "We walked downtown after lunch.",
+          "example_ko": "우리는 점심 후에 시내로 걸어갔다.",
+          "exampleTarget": "We walked downtown after lunch.",
+          "exampleMeaning": "우리는 점심 후에 시내로 걸어갔다."
         },
         {
           "id": "en_14106",
@@ -85416,14 +85416,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n1",
-          "meaning": "곰보를",
+          "meaning": "구덩이 / 함정",
           "pronunciation": "[프이트]",
           "pron": "[프이트]",
           "phonetic": "[프이트]",
-          "example_en": "a tiger pit.",
-          "example_ko": "호랑이 잡는 함정.",
-          "exampleTarget": "a tiger pit.",
-          "exampleMeaning": "호랑이 잡는 함정."
+          "example_en": "They dug a deep pit in the garden.",
+          "example_ko": "그들은 정원에 깊은 구덩이를 팠다.",
+          "exampleTarget": "They dug a deep pit in the garden.",
+          "exampleMeaning": "그들은 정원에 깊은 구덩이를 팠다."
         },
         {
           "id": "en_14108",
@@ -85433,14 +85433,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n1",
-          "meaning": "궂다",
+          "meaning": "썩은 / 형편없는",
           "pronunciation": "[르아트느]",
           "pron": "[르아트느]",
           "phonetic": "[르아트느]",
-          "example_en": "a rotten egg.",
-          "example_ko": "부패한 달걀.",
-          "exampleTarget": "a rotten egg.",
-          "exampleMeaning": "부패한 달걀."
+          "example_en": "The fruit in the basket was rotten.",
+          "example_ko": "바구니에 있던 과일이 썩어 있었다.",
+          "exampleTarget": "The fruit in the basket was rotten.",
+          "exampleMeaning": "바구니에 있던 과일이 썩어 있었다."
         },
         {
           "id": "en_14109",
@@ -85450,14 +85450,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n1",
-          "meaning": "극락",
+          "meaning": "낙원 / 천국",
           "pronunciation": "[프애르어드이스]",
           "pron": "[프애르어드이스]",
           "phonetic": "[프애르어드이스]",
-          "example_en": "the Paradise of the Pacific.",
-          "example_ko": "태평양의 낙원.",
-          "exampleTarget": "the Paradise of the Pacific.",
-          "exampleMeaning": "태평양의 낙원."
+          "example_en": "This island is a paradise for divers.",
+          "example_ko": "이 섬은 다이버들의 낙원이다.",
+          "exampleTarget": "This island is a paradise for divers.",
+          "exampleMeaning": "이 섬은 다이버들의 낙원이다."
         },
         {
           "id": "en_14110",
@@ -85471,10 +85471,10 @@
           "pronunciation": "[므느트이므]",
           "pron": "[므느트이므]",
           "phonetic": "[므느트이므]",
-          "example_en": "In the meantime its time to say Seasons Greetings.",
-          "example_ko": "그동안에 이럭저럭 시간을 보냈다.",
-          "exampleTarget": "In the meantime its time to say Seasons Greetings.",
-          "exampleMeaning": "그동안에 이럭저럭 시간을 보냈다."
+          "example_en": "In the meantime, let's prepare dinner.",
+          "example_ko": "그동안 우리는 저녁을 준비하자.",
+          "exampleTarget": "In the meantime, let's prepare dinner.",
+          "exampleMeaning": "그동안 우리는 저녁을 준비하자."
         },
         {
           "id": "en_14111",
@@ -85501,14 +85501,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n2",
-          "meaning": "구성체",
+          "meaning": "조직 / 단체",
           "pronunciation": "[오르어느이즈이쉬어느]",
           "pron": "[오르어느이즈이쉬어느]",
           "phonetic": "[오르어느이즈이쉬어느]",
-          "example_en": "a central organization.",
-          "example_ko": "중앙 조직.",
-          "exampleTarget": "a central organization.",
-          "exampleMeaning": "중앙 조직."
+          "example_en": "She works for a charity organization.",
+          "example_ko": "그녀는 자선 단체에서 일한다.",
+          "exampleTarget": "She works for a charity organization.",
+          "exampleMeaning": "그녀는 자선 단체에서 일한다."
         },
         {
           "id": "en_14113",
@@ -85522,10 +85522,10 @@
           "pronunciation": "[이즈애므]",
           "pron": "[이즈애므]",
           "phonetic": "[이즈애므]",
-          "example_en": "pass an exam.",
-          "example_ko": "시험에 합격하다.",
-          "exampleTarget": "pass an exam.",
-          "exampleMeaning": "시험에 합격하다."
+          "example_en": "I have an exam tomorrow morning.",
+          "example_ko": "나 내일 아침에 시험이 있어.",
+          "exampleTarget": "I have an exam tomorrow morning.",
+          "exampleMeaning": "나 내일 아침에 시험이 있어."
         },
         {
           "id": "en_14114",
@@ -85535,14 +85535,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n2",
-          "meaning": "격철",
+          "meaning": "수탉 / 남근 (속어)",
           "pronunciation": "[크아크]",
           "pron": "[크아크]",
           "phonetic": "[크아크]",
-          "example_en": "a cock lobster.",
-          "example_ko": "대하의 수컷.",
-          "exampleTarget": "a cock lobster.",
-          "exampleMeaning": "대하의 수컷."
+          "example_en": "The cock crowed at dawn.",
+          "example_ko": "수탉이 새벽에 울었다.",
+          "exampleTarget": "The cock crowed at dawn.",
+          "exampleMeaning": "수탉이 새벽에 울었다."
         },
         {
           "id": "en_14115",
@@ -85586,14 +85586,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n2",
-          "meaning": "능동적",
+          "meaning": "활동",
           "pronunciation": "[애크트브어트이]",
           "pron": "[애크트브어트이]",
           "phonetic": "[애크트브어트이]",
-          "example_en": "the activity of a volcano.",
-          "example_ko": "화산 활동.",
-          "exampleTarget": "the activity of a volcano.",
-          "exampleMeaning": "화산 활동."
+          "example_en": "The school offers many outdoor activities.",
+          "example_ko": "그 학교는 다양한 야외 활동을 제공한다.",
+          "exampleTarget": "The school offers many outdoor activities.",
+          "exampleMeaning": "그 학교는 다양한 야외 활동을 제공한다."
         },
         {
           "id": "en_14118",
@@ -85654,7 +85654,7 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n5",
-          "meaning": "술장수",
+          "meaning": "통 제조공 / 쿠퍼 (성씨)",
           "pronunciation": "[크프어르]",
           "pron": "[크프어르]",
           "phonetic": "[크프어르]",
@@ -85705,7 +85705,7 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n5",
-          "meaning": "비구",
+          "meaning": "수도사 / 승려",
           "pronunciation": "[므어으크]",
           "pron": "[므어으크]",
           "phonetic": "[므어으크]",
@@ -85743,10 +85743,10 @@
           "pronunciation": "[어느오이이으]",
           "pron": "[어느오이이으]",
           "phonetic": "[어느오이이으]",
-          "example_en": "How annoying!",
-          "example_ko": "정말 귀찮구나!",
-          "exampleTarget": "How annoying!",
-          "exampleMeaning": "정말 귀찮구나!"
+          "example_en": "His constant questions are annoying.",
+          "example_ko": "그의 끊임없는 질문은 짜증이 난다.",
+          "exampleTarget": "His constant questions are annoying.",
+          "exampleMeaning": "그의 끊임없는 질문은 짜증이 난다."
         },
         {
           "id": "en_14127",
@@ -85756,14 +85756,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n5",
-          "meaning": "가늠",
+          "meaning": "판단 / 판결",
           "pronunciation": "[즈어즈므어느트]",
           "pron": "[즈어즈므어느트]",
           "phonetic": "[즈어즈므어느트]",
-          "example_en": "on ones own judgment.",
-          "example_ko": "자기 판단으로 독단으로.",
-          "exampleTarget": "on ones own judgment.",
-          "exampleMeaning": "자기 판단으로 독단으로."
+          "example_en": "He made a fair judgment about the case.",
+          "example_ko": "그는 그 사건에 대해 공정한 판단을 내렸다.",
+          "exampleTarget": "He made a fair judgment about the case.",
+          "exampleMeaning": "그는 그 사건에 대해 공정한 판단을 내렸다."
         },
         {
           "id": "en_14128",
@@ -85794,10 +85794,10 @@
           "pronunciation": "[르우즈이]",
           "pron": "[르우즈이]",
           "phonetic": "[르우즈이]",
-          "example_en": "a lousy actor.",
-          "example_ko": "서투른 배우.",
-          "exampleTarget": "a lousy actor.",
-          "exampleMeaning": "서투른 배우."
+          "example_en": "I feel lousy today.",
+          "example_ko": "나는 오늘 기분이 형편없다.",
+          "exampleTarget": "I feel lousy today.",
+          "exampleMeaning": "나는 오늘 기분이 형편없다."
         },
         {
           "id": "en_14130",
@@ -85807,14 +85807,14 @@
           "level": "C1",
           "unitId": "unit_141",
           "nodeId": "en_u141_n5",
-          "meaning": "생존",
+          "meaning": "존재",
           "pronunciation": "[이즈스트어느스]",
           "pron": "[이즈스트어느스]",
           "phonetic": "[이즈스트어느스]",
-          "example_en": "real existence.",
-          "example_ko": "실재.",
-          "exampleTarget": "real existence.",
-          "exampleMeaning": "실재."
+          "example_en": "She doubts the existence of ghosts.",
+          "example_ko": "그녀는 유령의 존재를 의심한다.",
+          "exampleTarget": "She doubts the existence of ghosts.",
+          "exampleMeaning": "그녀는 유령의 존재를 의심한다."
         }
       ],
       "nodes": [
@@ -85927,10 +85927,10 @@
           "pronunciation": "[브르이]",
           "pron": "[브르이]",
           "phonetic": "[브르이]",
-          "example_en": "back and belly.",
-          "example_ko": "등과 배.",
-          "exampleTarget": "back and belly.",
-          "exampleMeaning": "등과 배."
+          "example_en": "The baby is lying on his belly.",
+          "example_ko": "아기가 배를 대고 누워 있다.",
+          "exampleTarget": "The baby is lying on his belly.",
+          "exampleMeaning": "아기가 배를 대고 누워 있다."
         },
         {
           "id": "en_14202",
@@ -85940,14 +85940,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n1",
-          "meaning": "해보다",
+          "meaning": "시도한다 (try의 3인칭)",
           "pronunciation": "[트르아이]",
           "pron": "[트르아이]",
           "phonetic": "[트르아이]",
-          "example_en": "try ones best.",
-          "example_ko": "전력을 다해보다.",
-          "exampleTarget": "try ones best.",
-          "exampleMeaning": "전력을 다해보다."
+          "example_en": "She tries hard in every class.",
+          "example_ko": "그녀는 모든 수업에서 열심히 노력한다.",
+          "exampleTarget": "She tries hard in every class.",
+          "exampleMeaning": "그녀는 모든 수업에서 열심히 노력한다."
         },
         {
           "id": "en_14203",
@@ -85961,10 +85961,10 @@
           "pronunciation": "[르이트어르느]",
           "pron": "[르이트어르느]",
           "phonetic": "[르이트어르느]",
-          "example_en": "return from a trip.",
-          "example_ko": "여행에서 돌아오다.",
-          "exampleTarget": "return from a trip.",
-          "exampleMeaning": "여행에서 돌아오다."
+          "example_en": "He is returning from his trip tomorrow.",
+          "example_ko": "그는 내일 여행에서 돌아온다.",
+          "exampleTarget": "He is returning from his trip tomorrow.",
+          "exampleMeaning": "그는 내일 여행에서 돌아온다."
         },
         {
           "id": "en_14204",
@@ -85974,14 +85974,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n1",
-          "meaning": "감금",
+          "meaning": "병동 / 구역",
           "pronunciation": "[우오르드]",
           "pron": "[우오르드]",
           "phonetic": "[우오르드]",
-          "example_en": "an isolation ward.",
-          "example_ko": "격리 병동.",
-          "exampleTarget": "an isolation ward.",
-          "exampleMeaning": "격리 병동."
+          "example_en": "She works in the children's ward.",
+          "example_ko": "그녀는 어린이 병동에서 일한다.",
+          "exampleTarget": "She works in the children's ward.",
+          "exampleMeaning": "그녀는 어린이 병동에서 일한다."
         },
         {
           "id": "en_14205",
@@ -86008,7 +86008,7 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n1",
-          "meaning": "귀영",
+          "meaning": "문신",
           "pronunciation": "[트애트]",
           "pron": "[트애트]",
           "phonetic": "[트애트]",
@@ -86025,14 +86025,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n1",
-          "meaning": "썩은",
+          "meaning": "불량 소년 / 펑크",
           "pronunciation": "[프어으크]",
           "pron": "[프어으크]",
           "phonetic": "[프어으크]",
-          "example_en": "a young punk.",
-          "example_ko": "불량 소년.",
-          "exampleTarget": "a young punk.",
-          "exampleMeaning": "불량 소년."
+          "example_en": "He listens to punk music every day.",
+          "example_ko": "그는 매일 펑크 음악을 듣는다.",
+          "exampleTarget": "He listens to punk music every day.",
+          "exampleMeaning": "그는 매일 펑크 음악을 듣는다."
         },
         {
           "id": "en_14208",
@@ -86042,14 +86042,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n1",
-          "meaning": "든든하다",
+          "meaning": "자신감 있는",
           "pronunciation": "[크아느프어드어느트]",
           "pron": "[크아느프어드어느트]",
           "phonetic": "[크아느프어드어느트]",
-          "example_en": "be confident of victory.",
-          "example_ko": "승리를 확신하고 있다.",
-          "exampleTarget": "be confident of victory.",
-          "exampleMeaning": "승리를 확신하고 있다."
+          "example_en": "She is confident about the interview.",
+          "example_ko": "그녀는 면접에 자신감이 있다.",
+          "exampleTarget": "She is confident about the interview.",
+          "exampleMeaning": "그녀는 면접에 자신감이 있다."
         },
         {
           "id": "en_14209",
@@ -86097,10 +86097,10 @@
           "pronunciation": "[브아드어르]",
           "pron": "[브아드어르]",
           "phonetic": "[브아드어르]",
-          "example_en": "Thats what bothers me most.",
-          "example_ko": "그것이 바로 나를 제일 괴롭히는 일이야.",
-          "exampleTarget": "Thats what bothers me most.",
-          "exampleMeaning": "그것이 바로 나를 제일 괴롭히는 일이야."
+          "example_en": "Stop bothering your sister.",
+          "example_ko": "여동생 괴롭히지 마라.",
+          "exampleTarget": "Stop bothering your sister.",
+          "exampleMeaning": "여동생 괴롭히지 마라."
         },
         {
           "id": "en_14212",
@@ -86110,7 +86110,7 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n2",
-          "meaning": "접미사",
+          "meaning": "거리 (Street의 약자)",
           "pronunciation": "[이스트]",
           "pron": "[이스트]",
           "phonetic": "[이스트]",
@@ -86127,14 +86127,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n2",
-          "meaning": "기분이",
+          "meaning": "불편한",
           "pronunciation": "[uncomfortable]",
           "pron": "[uncomfortable]",
           "phonetic": "[uncomfortable]",
-          "example_en": "an uncomfortable pair of shoes.",
-          "example_ko": "편치 않은 신.",
-          "exampleTarget": "an uncomfortable pair of shoes.",
-          "exampleMeaning": "편치 않은 신."
+          "example_en": "These shoes are very uncomfortable.",
+          "example_ko": "이 신발은 아주 불편하다.",
+          "exampleTarget": "These shoes are very uncomfortable.",
+          "exampleMeaning": "이 신발은 아주 불편하다."
         },
         {
           "id": "en_14214",
@@ -86165,10 +86165,10 @@
           "pronunciation": "[프어르스므어느]",
           "pron": "[프어르스므어느]",
           "phonetic": "[프어르스므어느]",
-          "example_en": "a policeman in plain clothes.",
-          "example_ko": "사복 경관.",
-          "exampleTarget": "a policeman in plain clothes.",
-          "exampleMeaning": "사복 경관."
+          "example_en": "The policeman helped the lost child.",
+          "example_ko": "그 경찰관은 길 잃은 아이를 도왔다.",
+          "exampleTarget": "The policeman helped the lost child.",
+          "exampleMeaning": "그 경찰관은 길 잃은 아이를 도왔다."
         },
         {
           "id": "en_14216",
@@ -86178,13 +86178,13 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n2",
-          "meaning": "하려고",
+          "meaning": "~할 (gonna의 일부)",
           "pronunciation": "[느아]",
           "pron": "[느아]",
           "phonetic": "[느아]",
-          "example_en": "I am gon na call you later tonight.",
+          "example_en": "I'm gonna call you later tonight.",
           "example_ko": "오늘 밤 늦게 너에게 전화할게.",
-          "exampleTarget": "I am gon na call you later tonight.",
+          "exampleTarget": "I'm gonna call you later tonight.",
           "exampleMeaning": "오늘 밤 늦게 너에게 전화할게."
         },
         {
@@ -86199,10 +86199,10 @@
           "pronunciation": "[프르이스이스르이]",
           "pron": "[프르이스이스르이]",
           "phonetic": "[프르이스이스르이]",
-          "example_en": "at 5 p.m. precisely.",
-          "example_ko": "오후 5시 정각에.",
-          "exampleTarget": "at 5 p.m. precisely.",
-          "exampleMeaning": "오후 5시 정각에."
+          "example_en": "The train left at five precisely.",
+          "example_ko": "기차는 정확히 다섯 시에 떠났다.",
+          "exampleTarget": "The train left at five precisely.",
+          "exampleMeaning": "기차는 정확히 다섯 시에 떠났다."
         },
         {
           "id": "en_14218",
@@ -86212,14 +86212,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n2",
-          "meaning": "그시스의",
+          "meaning": "그리스의 / 그리스어",
           "pronunciation": "[르이크]",
           "pron": "[르이크]",
           "phonetic": "[르이크]",
-          "example_en": "Greek letters.",
-          "example_ko": "그리스 문자.",
-          "exampleTarget": "Greek letters.",
-          "exampleMeaning": "그리스 문자."
+          "example_en": "She is studying Greek history.",
+          "example_ko": "그녀는 그리스 역사를 공부하고 있다.",
+          "exampleTarget": "She is studying Greek history.",
+          "exampleMeaning": "그녀는 그리스 역사를 공부하고 있다."
         },
         {
           "id": "en_14219",
@@ -86246,14 +86246,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n2",
-          "meaning": "범죄의",
+          "meaning": "범죄자들",
           "pronunciation": "[크르므어느르]",
           "pron": "[크르므어느르]",
           "phonetic": "[크르므어느르]",
-          "example_en": "a criminal case.",
-          "example_ko": "형사 사건.",
-          "exampleTarget": "a criminal case.",
-          "exampleMeaning": "형사 사건."
+          "example_en": "Two criminals escaped from prison.",
+          "example_ko": "두 명의 범죄자가 감옥에서 탈출했다.",
+          "exampleTarget": "Two criminals escaped from prison.",
+          "exampleMeaning": "두 명의 범죄자가 감옥에서 탈출했다."
         },
         {
           "id": "en_14221",
@@ -86314,7 +86314,7 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n5",
-          "meaning": "베트맨",
+          "meaning": "배트맨",
           "pronunciation": "[브애트므어느]",
           "pron": "[브애트므어느]",
           "phonetic": "[브애트므어느]",
@@ -86348,7 +86348,7 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n5",
-          "meaning": "복수형",
+          "meaning": "아내들 (wife의 복수)",
           "pronunciation": "[우아이브즈]",
           "pron": "[우아이브즈]",
           "phonetic": "[우아이브즈]",
@@ -86365,7 +86365,7 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n5",
-          "meaning": "국기게양식",
+          "meaning": "색 / 색깔",
           "pronunciation": "[크어르어르]",
           "pron": "[크어르어르]",
           "phonetic": "[크어르어르]",
@@ -86386,10 +86386,10 @@
           "pronunciation": "[우어르크어르]",
           "pron": "[우어르크어르]",
           "phonetic": "[우어르크어르]",
-          "example_en": "a good worker.",
-          "example_ko": "일 잘하는 사람.",
-          "exampleTarget": "a good worker.",
-          "exampleMeaning": "일 잘하는 사람."
+          "example_en": "She is a hard worker.",
+          "example_ko": "그녀는 열심히 일하는 사람이다.",
+          "exampleTarget": "She is a hard worker.",
+          "exampleMeaning": "그녀는 열심히 일하는 사람이다."
         },
         {
           "id": "en_14229",
@@ -86416,14 +86416,14 @@
           "level": "C1",
           "unitId": "unit_142",
           "nodeId": "en_u142_n5",
-          "meaning": "훈령",
+          "meaning": "지시 / 설명서",
           "pronunciation": "[이느스트르어크쉬어느]",
           "pron": "[이느스트르어크쉬어느]",
           "phonetic": "[이느스트르어크쉬어느]",
-          "example_en": "give instruction in Chinese.",
-          "example_ko": "중국어를 가르치다.",
-          "exampleTarget": "give instruction in Chinese.",
-          "exampleMeaning": "중국어를 가르치다."
+          "example_en": "Please read the instructions carefully.",
+          "example_ko": "설명서를 주의 깊게 읽어 주세요.",
+          "exampleTarget": "Please read the instructions carefully.",
+          "exampleMeaning": "설명서를 주의 깊게 읽어 주세요."
         }
       ],
       "nodes": [
@@ -86536,10 +86536,10 @@
           "pronunciation": "[우어르이이으]",
           "pron": "[우어르이이으]",
           "phonetic": "[우어르이이으]",
-          "example_en": "I had a worrying time.",
-          "example_ko": "몹시 마음이 조마조마했다.",
-          "exampleTarget": "I had a worrying time.",
-          "exampleMeaning": "몹시 마음이 조마조마했다."
+          "example_en": "The news was very worrying.",
+          "example_ko": "그 소식은 아주 걱정스러웠다.",
+          "exampleTarget": "The news was very worrying.",
+          "exampleMeaning": "그 소식은 아주 걱정스러웠다."
         },
         {
           "id": "en_14302",
@@ -86570,9 +86570,9 @@
           "pronunciation": "[comin]",
           "pron": "[comin]",
           "phonetic": "[comin]",
-          "example_en": "Wait for me, I am comin right now.",
+          "example_en": "Wait for me, I'm comin' right now.",
           "example_ko": "나 기다려, 지금 바로 가는 중이야.",
-          "exampleTarget": "Wait for me, I am comin right now.",
+          "exampleTarget": "Wait for me, I'm comin' right now.",
           "exampleMeaning": "나 기다려, 지금 바로 가는 중이야."
         },
         {
@@ -86587,10 +86587,10 @@
           "pronunciation": "[크르아이]",
           "pron": "[크르아이]",
           "phonetic": "[크르아이]",
-          "example_en": "cry with pain.",
-          "example_ko": "아파서 소리치다.",
-          "exampleTarget": "cry with pain.",
-          "exampleMeaning": "아파서 소리치다."
+          "example_en": "The baby cried all night.",
+          "example_ko": "아기가 밤새 울었다.",
+          "exampleTarget": "The baby cried all night.",
+          "exampleMeaning": "아기가 밤새 울었다."
         },
         {
           "id": "en_14305",
@@ -86604,10 +86604,10 @@
           "pronunciation": "[트르애브어르이으]",
           "pron": "[트르애브어르이으]",
           "phonetic": "[트르애브어르이으]",
-          "example_en": "a traveling kit.",
-          "example_ko": "여행 용구.",
-          "exampleTarget": "a traveling kit.",
-          "exampleMeaning": "여행 용구."
+          "example_en": "She is traveling in Spain this month.",
+          "example_ko": "그녀는 이번 달 스페인을 여행하고 있다.",
+          "exampleTarget": "She is traveling in Spain this month.",
+          "exampleMeaning": "그녀는 이번 달 스페인을 여행하고 있다."
         },
         {
           "id": "en_14306",
@@ -86651,14 +86651,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n1",
-          "meaning": "소년단의",
+          "meaning": "순찰",
           "pronunciation": "[프어트르우르]",
           "pron": "[프어트르우르]",
           "phonetic": "[프어트르우르]",
-          "example_en": "a patrol boat.",
-          "example_ko": "경비정.",
-          "exampleTarget": "a patrol boat.",
-          "exampleMeaning": "경비정."
+          "example_en": "The police patrol the streets at night.",
+          "example_ko": "경찰은 밤에 거리를 순찰한다.",
+          "exampleTarget": "The police patrol the streets at night.",
+          "exampleMeaning": "경찰은 밤에 거리를 순찰한다."
         },
         {
           "id": "en_14309",
@@ -86668,14 +86668,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n1",
-          "meaning": "원형",
+          "meaning": "서커스",
           "pronunciation": "[스어르크어스]",
           "pron": "[스어르크어스]",
           "phonetic": "[스어르크어스]",
-          "example_en": "a traveling circus.",
-          "example_ko": "지방을 순회하는 서커스단.",
-          "exampleTarget": "a traveling circus.",
-          "exampleMeaning": "지방을 순회하는 서커스단."
+          "example_en": "The circus came to our town last week.",
+          "example_ko": "지난주에 서커스가 우리 마을에 왔다.",
+          "exampleTarget": "The circus came to our town last week.",
+          "exampleMeaning": "지난주에 서커스가 우리 마을에 왔다."
         },
         {
           "id": "en_14310",
@@ -86685,14 +86685,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n1",
-          "meaning": "박동으로",
+          "meaning": "맥박",
           "pronunciation": "[프어르스]",
           "pron": "[프어르스]",
           "phonetic": "[프어르스]",
-          "example_en": "a regular pulse.",
-          "example_ko": "정맥.",
-          "exampleTarget": "a regular pulse.",
-          "exampleMeaning": "정맥."
+          "example_en": "The nurse checked my pulse.",
+          "example_ko": "간호사가 내 맥박을 확인했다.",
+          "exampleTarget": "The nurse checked my pulse.",
+          "exampleMeaning": "간호사가 내 맥박을 확인했다."
         },
         {
           "id": "en_14311",
@@ -86702,7 +86702,7 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n2",
-          "meaning": "「…로」",
+          "meaning": "광고",
           "pronunciation": "[애드]",
           "pron": "[애드]",
           "phonetic": "[애드]",
@@ -86719,14 +86719,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n2",
-          "meaning": "다이아몬드",
+          "meaning": "다이아몬드들",
           "pronunciation": "[드이어므어느드]",
           "pron": "[드이어므어느드]",
           "phonetic": "[드이어므어느드]",
-          "example_en": "a small diamond.",
-          "example_ko": "점수가 낮은 다이아 패.",
-          "exampleTarget": "a small diamond.",
-          "exampleMeaning": "점수가 낮은 다이아 패."
+          "example_en": "The ring has three diamonds.",
+          "example_ko": "그 반지에는 다이아몬드 세 개가 박혀 있다.",
+          "exampleTarget": "The ring has three diamonds.",
+          "exampleMeaning": "그 반지에는 다이아몬드 세 개가 박혀 있다."
         },
         {
           "id": "en_14313",
@@ -86741,9 +86741,9 @@
           "pron": "[므애스유]",
           "phonetic": "[므애스유]",
           "example_en": "Matthew answered all questions during the interview.",
-          "example_ko": "매튜는 면접 동안 모든 질문에 답했습니다.",
+          "example_ko": "매슈는 면접 동안 모든 질문에 답했습니다.",
           "exampleTarget": "Matthew answered all questions during the interview.",
-          "exampleMeaning": "매튜는 면접 동안 모든 질문에 답했습니다."
+          "exampleMeaning": "매슈는 면접 동안 모든 질문에 답했습니다."
         },
         {
           "id": "en_14314",
@@ -86787,14 +86787,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n2",
-          "meaning": "접지",
+          "meaning": "서명",
           "pronunciation": "[스느어츠어르]",
           "pron": "[스느어츠어르]",
           "phonetic": "[스느어츠어르]",
-          "example_en": "write ones signature.",
-          "example_ko": "사인하다.",
-          "exampleTarget": "write ones signature.",
-          "exampleMeaning": "사인하다."
+          "example_en": "Please write your signature here.",
+          "example_ko": "여기에 서명해 주세요.",
+          "exampleTarget": "Please write your signature here.",
+          "exampleMeaning": "여기에 서명해 주세요."
         },
         {
           "id": "en_14317",
@@ -86808,10 +86808,10 @@
           "pronunciation": "[브르아]",
           "pron": "[브르아]",
           "phonetic": "[브르아]",
-          "example_en": "She talked about her boyfriends money blah blah blah.",
-          "example_ko": "그녀는 남자 친구 돈 어쩌고 저쩌고에 대해 이야기했다.",
-          "exampleTarget": "She talked about her boyfriends money blah blah blah.",
-          "exampleMeaning": "그녀는 남자 친구 돈 어쩌고 저쩌고에 대해 이야기했다."
+          "example_en": "She talked about her boyfriend's money, blah blah blah.",
+          "example_ko": "그녀는 남자 친구 돈이 어쩌고저쩌고 하는 이야기를 늘어놓았다.",
+          "exampleTarget": "She talked about her boyfriend's money, blah blah blah.",
+          "exampleMeaning": "그녀는 남자 친구 돈이 어쩌고저쩌고 하는 이야기를 늘어놓았다."
         },
         {
           "id": "en_14318",
@@ -86825,10 +86825,10 @@
           "pronunciation": "[아프쉬어느]",
           "pron": "[아프쉬어느]",
           "phonetic": "[아프쉬어느]",
-          "example_en": "the first option.",
-          "example_ko": "맨 처음으로 선택할 권리.",
-          "exampleTarget": "the first option.",
-          "exampleMeaning": "맨 처음으로 선택할 권리."
+          "example_en": "We have several options to choose from.",
+          "example_ko": "우리에게는 고를 수 있는 몇 가지 선택이 있다.",
+          "exampleTarget": "We have several options to choose from.",
+          "exampleMeaning": "우리에게는 고를 수 있는 몇 가지 선택이 있다."
         },
         {
           "id": "en_14319",
@@ -86838,14 +86838,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n2",
-          "meaning": "바지",
+          "meaning": "파리들 / 바지 지퍼",
           "pronunciation": "[프르아이]",
           "pron": "[프르아이]",
           "phonetic": "[프르아이]",
-          "example_en": "an undone fly.",
-          "example_ko": "열린 바지 앞섶.",
-          "exampleTarget": "an undone fly.",
-          "exampleMeaning": "열린 바지 앞섶."
+          "example_en": "The flies are buzzing around the food.",
+          "example_ko": "파리들이 음식 주위를 윙윙거리고 있다.",
+          "exampleTarget": "The flies are buzzing around the food.",
+          "exampleMeaning": "파리들이 음식 주위를 윙윙거리고 있다."
         },
         {
           "id": "en_14320",
@@ -86855,7 +86855,7 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n2",
-          "meaning": "대브리톤",
+          "meaning": "영국",
           "pronunciation": "[브르트느]",
           "pron": "[브르트느]",
           "phonetic": "[브르트느]",
@@ -86872,7 +86872,7 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n5",
-          "meaning": "¹의",
+          "meaning": "숨었다 (hide의 과거형)",
           "pronunciation": "[흐이드]",
           "pron": "[흐이드]",
           "phonetic": "[흐이드]",
@@ -86906,14 +86906,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n5",
-          "meaning": "지역",
+          "meaning": "나라들",
           "pronunciation": "[크어느트르이]",
           "pron": "[크어느트르이]",
           "phonetic": "[크어느트르이]",
-          "example_en": "open country.",
-          "example_ko": "넓은 땅.",
-          "exampleTarget": "open country.",
-          "exampleMeaning": "넓은 땅."
+          "example_en": "She has visited many countries in Europe.",
+          "example_ko": "그녀는 유럽의 많은 나라를 방문했다.",
+          "exampleTarget": "She has visited many countries in Europe.",
+          "exampleMeaning": "그녀는 유럽의 많은 나라를 방문했다."
         },
         {
           "id": "en_14324",
@@ -86940,14 +86940,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n5",
-          "meaning": "사귐",
+          "meaning": "회사들",
           "pronunciation": "[크어므프어느이]",
           "pron": "[크어므프어느이]",
           "phonetic": "[크어므프어느이]",
-          "example_en": "in each others company.",
-          "example_ko": "둘이서만.",
-          "exampleTarget": "in each others company.",
-          "exampleMeaning": "둘이서만."
+          "example_en": "Many companies moved to this city.",
+          "example_ko": "많은 회사가 이 도시로 이전했다.",
+          "exampleTarget": "Many companies moved to this city.",
+          "exampleMeaning": "많은 회사가 이 도시로 이전했다."
         },
         {
           "id": "en_14326",
@@ -86957,14 +86957,14 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n5",
-          "meaning": "공상",
+          "meaning": "공상 / 판타지",
           "pronunciation": "[프애느트어스이]",
           "pron": "[프애느트어스이]",
           "phonetic": "[프애느트어스이]",
-          "example_en": "sexual fantasies.",
-          "example_ko": "성적 공상.",
-          "exampleTarget": "sexual fantasies.",
-          "exampleMeaning": "성적 공상."
+          "example_en": "The book is a fantasy about dragons.",
+          "example_ko": "그 책은 용에 관한 판타지다.",
+          "exampleTarget": "The book is a fantasy about dragons.",
+          "exampleMeaning": "그 책은 용에 관한 판타지다."
         },
         {
           "id": "en_14327",
@@ -87008,7 +87008,7 @@
           "level": "C1",
           "unitId": "unit_143",
           "nodeId": "en_u143_n5",
-          "meaning": "¹의",
+          "meaning": "날았다 (fly의 과거형)",
           "pronunciation": "[프르우]",
           "pron": "[프르우]",
           "phonetic": "[프르우]",
@@ -87030,9 +87030,9 @@
           "pron": "[즈이크어브]",
           "phonetic": "[즈이크어브]",
           "example_en": "Jacob helps his younger sister with math homework.",
-          "example_ko": "제이콥은 여동생의 수학 숙제를 도와줍니다.",
+          "example_ko": "제이컵은 여동생의 수학 숙제를 도와줍니다.",
           "exampleTarget": "Jacob helps his younger sister with math homework.",
-          "exampleMeaning": "제이콥은 여동생의 수학 숙제를 도와줍니다."
+          "exampleMeaning": "제이컵은 여동생의 수학 숙제를 도와줍니다."
         }
       ],
       "nodes": [
@@ -87141,14 +87141,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n1",
-          "meaning": "손바닥으로",
+          "meaning": "찰싹 때리기",
           "pronunciation": "[스르애프]",
           "pron": "[스르애프]",
           "phonetic": "[스르애프]",
-          "example_en": "get a slap on the cheek.",
-          "example_ko": "따귀를 한 대 맞다.",
-          "exampleTarget": "get a slap on the cheek.",
-          "exampleMeaning": "따귀를 한 대 맞다."
+          "example_en": "She gave him a light slap on the arm.",
+          "example_ko": "그녀는 그의 팔을 가볍게 찰싹 때렸다.",
+          "exampleTarget": "She gave him a light slap on the arm.",
+          "exampleMeaning": "그녀는 그의 팔을 가볍게 찰싹 때렸다."
         },
         {
           "id": "en_14402",
@@ -87179,10 +87179,10 @@
           "pronunciation": "[드이스크어브어르]",
           "pron": "[드이스크어브어르]",
           "phonetic": "[드이스크어브어르]",
-          "example_en": "discover the New World.",
-          "example_ko": "신세계를 발견하다.",
-          "exampleTarget": "discover the New World.",
-          "exampleMeaning": "신세계를 발견하다."
+          "example_en": "We discovered a small café near the beach.",
+          "example_ko": "우리는 해변 근처에서 작은 카페를 발견했다.",
+          "exampleTarget": "We discovered a small café near the beach.",
+          "exampleMeaning": "우리는 해변 근처에서 작은 카페를 발견했다."
         },
         {
           "id": "en_14404",
@@ -87192,14 +87192,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n1",
-          "meaning": "권위",
+          "meaning": "당국",
           "pronunciation": "[어스오르어트이]",
           "pron": "[어스오르어트이]",
           "phonetic": "[어스오르어트이]",
-          "example_en": "a person in authority.",
-          "example_ko": "권력을 쥐고 있는 사람.",
-          "exampleTarget": "a person in authority.",
-          "exampleMeaning": "권력을 쥐고 있는 사람."
+          "example_en": "The authorities closed the road after the storm.",
+          "example_ko": "당국은 폭풍 후에 도로를 폐쇄했다.",
+          "exampleTarget": "The authorities closed the road after the storm.",
+          "exampleMeaning": "당국은 폭풍 후에 도로를 폐쇄했다."
         },
         {
           "id": "en_14405",
@@ -87213,10 +87213,10 @@
           "pronunciation": "[므오느]",
           "pron": "[므오느]",
           "phonetic": "[므오느]",
-          "example_en": "with a moan of pain.",
-          "example_ko": "고통으로 신음 소리를 내며.",
-          "exampleTarget": "with a moan of pain.",
-          "exampleMeaning": "고통으로 신음 소리를 내며."
+          "example_en": "He was moaning in his sleep.",
+          "example_ko": "그는 잠결에 신음하고 있었다.",
+          "exampleTarget": "He was moaning in his sleep.",
+          "exampleMeaning": "그는 잠결에 신음하고 있었다."
         },
         {
           "id": "en_14406",
@@ -87230,10 +87230,10 @@
           "pronunciation": "[프프트이]",
           "pron": "[프프트이]",
           "phonetic": "[프프트이]",
-          "example_en": "by fifties50.",
-          "example_ko": "명씩.",
-          "exampleTarget": "by fifties50.",
-          "exampleMeaning": "명씩."
+          "example_en": "There are fifty students in this class.",
+          "example_ko": "이 반에는 학생이 50명 있다.",
+          "exampleTarget": "There are fifty students in this class.",
+          "exampleMeaning": "이 반에는 학생이 50명 있다."
         },
         {
           "id": "en_14407",
@@ -87281,10 +87281,10 @@
           "pronunciation": "[스르이프]",
           "pron": "[스르이프]",
           "phonetic": "[스르이프]",
-          "example_en": "He often slips in his grammar.",
-          "example_ko": "그는 종종 어법을 잘못 쓴다.",
-          "exampleTarget": "He often slips in his grammar.",
-          "exampleMeaning": "그는 종종 어법을 잘못 쓴다."
+          "example_en": "I slipped on the wet floor.",
+          "example_ko": "나는 젖은 바닥에서 미끄러졌다.",
+          "exampleTarget": "I slipped on the wet floor.",
+          "exampleMeaning": "나는 젖은 바닥에서 미끄러졌다."
         },
         {
           "id": "en_14410",
@@ -87298,10 +87298,10 @@
           "pronunciation": "[드에프]",
           "pron": "[드에프]",
           "phonetic": "[드에프]",
-          "example_en": "a special school for the deaf.",
-          "example_ko": "청각 장애인을 위한 특수 학교.",
-          "exampleTarget": "a special school for the deaf.",
-          "exampleMeaning": "청각 장애인을 위한 특수 학교."
+          "example_en": "He has been deaf since birth.",
+          "example_ko": "그는 태어날 때부터 귀머거리다.",
+          "exampleTarget": "He has been deaf since birth.",
+          "exampleMeaning": "그는 태어날 때부터 귀머거리다."
         },
         {
           "id": "en_14411",
@@ -87328,14 +87328,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n2",
-          "meaning": "반칙",
+          "meaning": "위반 / 모욕",
           "pronunciation": "[어프느스]",
           "pron": "[어프느스]",
           "phonetic": "[어프느스]",
-          "example_en": "a capital offense.",
-          "example_ko": "사죄 죽을 죄.",
-          "exampleTarget": "a capital offense.",
-          "exampleMeaning": "사죄 죽을 죄."
+          "example_en": "That remark was an offense to everyone.",
+          "example_ko": "그 발언은 모두에게 모욕이었다.",
+          "exampleTarget": "That remark was an offense to everyone.",
+          "exampleMeaning": "그 발언은 모두에게 모욕이었다."
         },
         {
           "id": "en_14413",
@@ -87349,10 +87349,10 @@
           "pronunciation": "[크르아우느]",
           "pron": "[크르아우느]",
           "phonetic": "[크르아우느]",
-          "example_en": "a class clown.",
-          "example_ko": "학급의 익살꾼.",
-          "exampleTarget": "a class clown.",
-          "exampleMeaning": "학급의 익살꾼."
+          "example_en": "The clown made all the children laugh.",
+          "example_ko": "그 광대는 모든 아이들을 웃겼다.",
+          "exampleTarget": "The clown made all the children laugh.",
+          "exampleMeaning": "그 광대는 모든 아이들을 웃겼다."
         },
         {
           "id": "en_14414",
@@ -87366,10 +87366,10 @@
           "pronunciation": "[므에스]",
           "pron": "[므에스]",
           "phonetic": "[므에스]",
-          "example_en": "a mess of papers.",
-          "example_ko": "마구 흩어진 서류.",
-          "exampleTarget": "a mess of papers.",
-          "exampleMeaning": "마구 흩어진 서류."
+          "example_en": "Stop messing with my computer.",
+          "example_ko": "내 컴퓨터로 장난치지 마라.",
+          "exampleTarget": "Stop messing with my computer.",
+          "exampleMeaning": "내 컴퓨터로 장난치지 마라."
         },
         {
           "id": "en_14415",
@@ -87379,14 +87379,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n2",
-          "meaning": "덮개",
+          "meaning": "덮개 / 보닛",
           "pronunciation": "[hood]",
           "pron": "[hood]",
           "phonetic": "[hood]",
-          "example_en": "This is still Internet Explorer under the hood so all other plug-ins are equally supported.",
-          "example_ko": "이것이 아직도 프로그램밍 작업 중에 있는 인터넷 익스플로러이다. 그러니 모든 다른 플러그인들이 동일하게 지원을 받는다.",
-          "exampleTarget": "This is still Internet Explorer under the hood so all other plug-ins are equally supported.",
-          "exampleMeaning": "이것이 아직도 프로그램밍 작업 중에 있는 인터넷 익스플로러이다. 그러니 모든 다른 플러그인들이 동일하게 지원을 받는다."
+          "example_en": "He raised the hood of the car.",
+          "example_ko": "그는 차의 보닛을 열었다.",
+          "exampleTarget": "He raised the hood of the car.",
+          "exampleMeaning": "그는 차의 보닛을 열었다."
         },
         {
           "id": "en_14416",
@@ -87396,14 +87396,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n2",
-          "meaning": "속은 / 사기당한",
+          "meaning": "속았다 / 사기당했다",
           "pronunciation": "[츠이트]",
           "pron": "[츠이트]",
           "phonetic": "[츠이트]",
-          "example_en": "The land sale turned out to be a cheat.",
-          "example_ko": "그 토지의 매각은 나중에 사기임이 드러났다.",
-          "exampleTarget": "The land sale turned out to be a cheat.",
-          "exampleMeaning": "그 토지의 매각은 나중에 사기임이 드러났다."
+          "example_en": "I was cheated by the seller.",
+          "example_ko": "나는 그 판매자에게 속았다.",
+          "exampleTarget": "I was cheated by the seller.",
+          "exampleMeaning": "나는 그 판매자에게 속았다."
         },
         {
           "id": "en_14417",
@@ -87430,7 +87430,7 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n2",
-          "meaning": "라틴",
+          "meaning": "인류 / 인간성",
           "pronunciation": "[흐유므애느어트이]",
           "pron": "[흐유므애느어트이]",
           "phonetic": "[흐유므애느어트이]",
@@ -87447,14 +87447,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n2",
-          "meaning": "생산자",
+          "meaning": "생산자 / 제작자",
           "pronunciation": "[프르어드이스어르]",
           "pron": "[프르어드이스어르]",
           "phonetic": "[프르어드이스어르]",
-          "example_en": "a producer price index.",
-          "example_ko": "생산자 물가 지수.",
-          "exampleTarget": "a producer price index.",
-          "exampleMeaning": "생산자 물가 지수."
+          "example_en": "Spain is a major producer of olive oil.",
+          "example_ko": "스페인은 올리브유의 주요 생산국이다.",
+          "exampleTarget": "Spain is a major producer of olive oil.",
+          "exampleMeaning": "스페인은 올리브유의 주요 생산국이다."
         },
         {
           "id": "en_14420",
@@ -87481,14 +87481,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n5",
-          "meaning": "얻다",
+          "meaning": "얻는 (getting의 구어체)",
           "pronunciation": "[에트]",
           "pron": "[에트]",
           "phonetic": "[에트]",
-          "example_en": "get a gift.",
-          "example_ko": "선물을 받다.",
-          "exampleTarget": "get a gift.",
-          "exampleMeaning": "선물을 받다."
+          "example_en": "I'm gettin' tired of waiting.",
+          "example_ko": "나는 기다리는 것에 지겨워지고 있다.",
+          "exampleTarget": "I'm gettin' tired of waiting.",
+          "exampleMeaning": "나는 기다리는 것에 지겨워지고 있다."
         },
         {
           "id": "en_14422",
@@ -87553,10 +87553,10 @@
           "pronunciation": "[즈이즈]",
           "pron": "[즈이즈]",
           "phonetic": "[즈이즈]",
-          "example_en": "Jeez we almost missed our morning flight today.",
-          "example_ko": "이런 우리 오늘 아침 비행기를 거의 놓칠 뻔했네.",
-          "exampleTarget": "Jeez we almost missed our morning flight today.",
-          "exampleMeaning": "이런 우리 오늘 아침 비행기를 거의 놓칠 뻔했네."
+          "example_en": "Jeez, we almost missed our flight.",
+          "example_ko": "이런, 하마터면 비행기를 놓칠 뻔했네.",
+          "exampleTarget": "Jeez, we almost missed our flight.",
+          "exampleMeaning": "이런, 하마터면 비행기를 놓칠 뻔했네."
         },
         {
           "id": "en_14426",
@@ -87566,7 +87566,7 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n5",
-          "meaning": "시험",
+          "meaning": "전 남자/여자친구",
           "pronunciation": "[에크스]",
           "pron": "[에크스]",
           "phonetic": "[에크스]",
@@ -87587,10 +87587,10 @@
           "pronunciation": "[스어트어르]",
           "pron": "[스어트어르]",
           "phonetic": "[스어트어르]",
-          "example_en": "a drive-in theater.",
-          "example_ko": "드라이브인 극장.",
-          "exampleTarget": "a drive-in theater.",
-          "exampleMeaning": "드라이브인 극장."
+          "example_en": "We watched a play at the theatre.",
+          "example_ko": "우리는 극장에서 연극을 봤다.",
+          "exampleTarget": "We watched a play at the theatre.",
+          "exampleMeaning": "우리는 극장에서 연극을 봤다."
         },
         {
           "id": "en_14428",
@@ -87604,10 +87604,10 @@
           "pronunciation": "[스이어느트프이크]",
           "pron": "[스이어느트프이크]",
           "phonetic": "[스이어느트프이크]",
-          "example_en": "a scientific theory.",
-          "example_ko": "과학 이론.",
-          "exampleTarget": "a scientific theory.",
-          "exampleMeaning": "과학 이론."
+          "example_en": "They conducted a scientific experiment.",
+          "example_ko": "그들은 과학적인 실험을 했다.",
+          "exampleTarget": "They conducted a scientific experiment.",
+          "exampleMeaning": "그들은 과학적인 실험을 했다."
         },
         {
           "id": "en_14429",
@@ -87617,7 +87617,7 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n5",
-          "meaning": "수리",
+          "meaning": "수학",
           "pronunciation": "[므애스]",
           "pron": "[므애스]",
           "phonetic": "[므애스]",
@@ -87634,14 +87634,14 @@
           "level": "C1",
           "unitId": "unit_144",
           "nodeId": "en_u144_n5",
-          "meaning": "다루기",
+          "meaning": "고집 센",
           "pronunciation": "[스트어브어르느]",
           "pron": "[스트어브어르느]",
           "phonetic": "[스트어브어르느]",
-          "example_en": "a stubborn child who wont listen to his parents.",
-          "example_ko": "부모 말을 듣지 않으려는 고집 센 아이.",
-          "exampleTarget": "a stubborn child who wont listen to his parents.",
-          "exampleMeaning": "부모 말을 듣지 않으려는 고집 센 아이."
+          "example_en": "He is too stubborn to admit his mistake.",
+          "example_ko": "그는 너무 고집이 세서 자기 실수를 인정하지 않는다.",
+          "exampleTarget": "He is too stubborn to admit his mistake.",
+          "exampleMeaning": "그는 너무 고집이 세서 자기 실수를 인정하지 않는다."
         }
       ],
       "nodes": [
@@ -87750,14 +87750,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n1",
-          "meaning": "팔월",
+          "meaning": "8월 / 위엄 있는",
           "pronunciation": "[오어스트]",
           "pron": "[오어스트]",
           "phonetic": "[오어스트]",
-          "example_en": "an august statesman.",
-          "example_ko": "위엄 있는 정치가.",
-          "exampleTarget": "an august statesman.",
-          "exampleMeaning": "위엄 있는 정치가."
+          "example_en": "We are going on holiday in August.",
+          "example_ko": "우리는 8월에 휴가를 갈 것이다.",
+          "exampleTarget": "We are going on holiday in August.",
+          "exampleMeaning": "우리는 8월에 휴가를 갈 것이다."
         },
         {
           "id": "en_14502",
@@ -87771,10 +87771,10 @@
           "pronunciation": "[오이]",
           "pron": "[오이]",
           "phonetic": "[오이]",
-          "example_en": "Oi watch your step on the icy pavement.",
-          "example_ko": "어이 빙판길에서 발밑을 조심해.",
-          "exampleTarget": "Oi watch your step on the icy pavement.",
-          "exampleMeaning": "어이 빙판길에서 발밑을 조심해."
+          "example_en": "Oi, watch your step on the icy pavement.",
+          "example_ko": "어이, 빙판길에서 발밑을 조심해.",
+          "exampleTarget": "Oi, watch your step on the icy pavement.",
+          "exampleMeaning": "어이, 빙판길에서 발밑을 조심해."
         },
         {
           "id": "en_14503",
@@ -87805,9 +87805,9 @@
           "pronunciation": "[talkin]",
           "pron": "[talkin]",
           "phonetic": "[talkin]",
-          "example_en": "What are you talkin about?",
+          "example_en": "What are you talkin' about?",
           "example_ko": "너 지금 무슨 이야기를 하고 있는 거야?",
-          "exampleTarget": "What are you talkin about?",
+          "exampleTarget": "What are you talkin' about?",
           "exampleMeaning": "너 지금 무슨 이야기를 하고 있는 거야?"
         },
         {
@@ -87835,14 +87835,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n1",
-          "meaning": "권유",
+          "meaning": "초대",
           "pronunciation": "[느브이트이쉬어느]",
           "pron": "[느브이트이쉬어느]",
           "phonetic": "[느브이트이쉬어느]",
-          "example_en": "accept an invitation to dinner.",
-          "example_ko": "정찬에의 초대에 응하다.",
-          "exampleTarget": "accept an invitation to dinner.",
-          "exampleMeaning": "정찬에의 초대에 응하다."
+          "example_en": "I received an invitation to their wedding.",
+          "example_ko": "나는 그들의 결혼식 초대를 받았다.",
+          "exampleTarget": "I received an invitation to their wedding.",
+          "exampleMeaning": "나는 그들의 결혼식 초대를 받았다."
         },
         {
           "id": "en_14507",
@@ -87886,14 +87886,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n1",
-          "meaning": "굼뜨다",
+          "meaning": "절차",
           "pronunciation": "[프르어스즈어르]",
           "pron": "[프르어스즈어르]",
           "phonetic": "[프르어스즈어르]",
-          "example_en": "follow the prearranged procedure.",
-          "example_ko": "미리 정한 순서대로 해나가다.",
-          "exampleTarget": "follow the prearranged procedure.",
-          "exampleMeaning": "미리 정한 순서대로 해나가다."
+          "example_en": "Please follow the safety procedure.",
+          "example_ko": "안전 절차를 따라 주세요.",
+          "exampleTarget": "Please follow the safety procedure.",
+          "exampleMeaning": "안전 절차를 따라 주세요."
         },
         {
           "id": "en_14510",
@@ -87907,10 +87907,10 @@
           "pronunciation": "[트르애즈어드이]",
           "pron": "[트르애즈어드이]",
           "phonetic": "[트르애즈어드이]",
-          "example_en": "the tragedy of war.",
-          "example_ko": "전쟁의 비극.",
-          "exampleTarget": "the tragedy of war.",
-          "exampleMeaning": "전쟁의 비극."
+          "example_en": "The play is a famous tragedy.",
+          "example_ko": "그 연극은 유명한 비극이다.",
+          "exampleTarget": "The play is a famous tragedy.",
+          "exampleMeaning": "그 연극은 유명한 비극이다."
         },
         {
           "id": "en_14511",
@@ -87924,10 +87924,10 @@
           "pronunciation": "[므애르이이으]",
           "pron": "[므애르이이으]",
           "phonetic": "[므애르이이으]",
-          "example_en": "marrying couple.",
-          "example_ko": "결혼할 커플.",
-          "exampleTarget": "marrying couple.",
-          "exampleMeaning": "결혼할 커플."
+          "example_en": "They are marrying next month.",
+          "example_ko": "그들은 다음 달에 결혼한다.",
+          "exampleTarget": "They are marrying next month.",
+          "exampleMeaning": "그들은 다음 달에 결혼한다."
         },
         {
           "id": "en_14512",
@@ -87988,14 +87988,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n2",
-          "meaning": "예술",
+          "meaning": "예술가들",
           "pronunciation": "[아르트이스트]",
           "pron": "[아르트이스트]",
           "phonetic": "[아르트이스트]",
-          "example_en": "a professional artist.",
-          "example_ko": "전문 예술가.",
-          "exampleTarget": "a professional artist.",
-          "exampleMeaning": "전문 예술가."
+          "example_en": "The gallery shows works by local artists.",
+          "example_ko": "그 갤러리는 지역 예술가들의 작품을 전시한다.",
+          "exampleTarget": "The gallery shows works by local artists.",
+          "exampleMeaning": "그 갤러리는 지역 예술가들의 작품을 전시한다."
         },
         {
           "id": "en_14516",
@@ -88026,10 +88026,10 @@
           "pronunciation": "[흐우어르]",
           "pron": "[흐우어르]",
           "phonetic": "[흐우어르]",
-          "example_en": "the whir of the sewing machine.",
-          "example_ko": "재봉틀의 윙윙거리는 소리.",
-          "exampleTarget": "the whir of the sewing machine.",
-          "exampleMeaning": "재봉틀의 윙윙거리는 소리."
+          "example_en": "The fan was whirring all night.",
+          "example_ko": "선풍기가 밤새 웅웅거렸다.",
+          "exampleTarget": "The fan was whirring all night.",
+          "exampleMeaning": "선풍기가 밤새 웅웅거렸다."
         },
         {
           "id": "en_14518",
@@ -88060,10 +88060,10 @@
           "pronunciation": "[르애브]",
           "pron": "[르애브]",
           "phonetic": "[르애브]",
-          "example_en": "Grab a chair.",
-          "example_ko": "의자에 앉아요.",
-          "exampleTarget": "Grab a chair.",
-          "exampleMeaning": "의자에 앉아요."
+          "example_en": "He grabbed my arm and pulled me back.",
+          "example_ko": "그는 내 팔을 붙잡아 뒤로 끌어당겼다.",
+          "exampleTarget": "He grabbed my arm and pulled me back.",
+          "exampleMeaning": "그는 내 팔을 붙잡아 뒤로 끌어당겼다."
         },
         {
           "id": "en_14520",
@@ -88077,10 +88077,10 @@
           "pronunciation": "[오르브이어]",
           "pron": "[오르브이어]",
           "phonetic": "[오르브이어]",
-          "example_en": "Olivia plays piano very well after years practice.",
-          "example_ko": "올리비아는 수년간의 연습 끝에 피아노를 아주 잘 칩니다.",
-          "exampleTarget": "Olivia plays piano very well after years practice.",
-          "exampleMeaning": "올리비아는 수년간의 연습 끝에 피아노를 아주 잘 칩니다."
+          "example_en": "Olivia plays piano very well after years of practice.",
+          "example_ko": "올리비아는 수년간의 연습 끝에 피아노를 아주 잘 친다.",
+          "exampleTarget": "Olivia plays piano very well after years of practice.",
+          "exampleMeaning": "올리비아는 수년간의 연습 끝에 피아노를 아주 잘 친다."
         },
         {
           "id": "en_14521",
@@ -88090,14 +88090,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n5",
-          "meaning": "거룩한",
+          "meaning": "목사 (호칭)",
           "pronunciation": "[르브어르어느드]",
           "pron": "[르브어르어느드]",
           "phonetic": "[르브어르어느드]",
-          "example_en": "the Reverend James Wilson.",
-          "example_ko": "제임스 윌슨 신부.",
-          "exampleTarget": "the Reverend James Wilson.",
-          "exampleMeaning": "제임스 윌슨 신부."
+          "example_en": "The Reverend Wilson spoke at the service.",
+          "example_ko": "윌슨 목사님이 예배에서 설교했다.",
+          "exampleTarget": "The Reverend Wilson spoke at the service.",
+          "exampleMeaning": "윌슨 목사님이 예배에서 설교했다."
         },
         {
           "id": "en_14522",
@@ -88107,14 +88107,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n5",
-          "meaning": "광고",
+          "meaning": "상업의 / 광고",
           "pronunciation": "[크어므어르쉬어르]",
           "pron": "[크어므어르쉬어르]",
           "phonetic": "[크어므어르쉬어르]",
-          "example_en": "commercial correspondence.",
-          "example_ko": "상업 통신.",
-          "exampleTarget": "commercial correspondence.",
-          "exampleMeaning": "상업 통신."
+          "example_en": "I saw the new commercial on television.",
+          "example_ko": "나는 텔레비전에서 그 새 광고를 보았다.",
+          "exampleTarget": "I saw the new commercial on television.",
+          "exampleMeaning": "나는 텔레비전에서 그 새 광고를 보았다."
         },
         {
           "id": "en_14523",
@@ -88124,14 +88124,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n5",
-          "meaning": "동반",
+          "meaning": "호위 / 수행원",
           "pronunciation": "[스크오르트]",
           "pron": "[스크오르트]",
           "phonetic": "[스크오르트]",
-          "example_en": "The VIP was provided with a security escort.",
-          "example_ko": "그 중요 인물은 경호를 받고 있었다.",
-          "exampleTarget": "The VIP was provided with a security escort.",
-          "exampleMeaning": "그 중요 인물은 경호를 받고 있었다."
+          "example_en": "The police provided an escort for the team.",
+          "example_ko": "경찰이 그 팀에게 호위를 제공했다.",
+          "exampleTarget": "The police provided an escort for the team.",
+          "exampleMeaning": "경찰이 그 팀에게 호위를 제공했다."
         },
         {
           "id": "en_14524",
@@ -88141,14 +88141,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n5",
-          "meaning": "고용",
+          "meaning": "약혼 / 약속",
           "pronunciation": "[이느이즈므어느트]",
           "pron": "[이느이즈므어느트]",
           "phonetic": "[이느이즈므어느트]",
-          "example_en": "be under engagement.",
-          "example_ko": "계약되어 있다.",
-          "exampleTarget": "be under engagement.",
-          "exampleMeaning": "계약되어 있다."
+          "example_en": "They announced their engagement last week.",
+          "example_ko": "그들은 지난주에 약혼을 발표했다.",
+          "exampleTarget": "They announced their engagement last week.",
+          "exampleMeaning": "그들은 지난주에 약혼을 발표했다."
         },
         {
           "id": "en_14525",
@@ -88158,14 +88158,14 @@
           "level": "C1",
           "unitId": "unit_145",
           "nodeId": "en_u145_n5",
-          "meaning": "송장",
+          "meaning": "시체",
           "pronunciation": "[크오르프스]",
           "pron": "[크오르프스]",
           "phonetic": "[크오르프스]",
-          "example_en": "a living corpse.",
-          "example_ko": "산 송장.",
-          "exampleTarget": "a living corpse.",
-          "exampleMeaning": "산 송장."
+          "example_en": "The police found a corpse near the river.",
+          "example_ko": "경찰은 강 근처에서 시체를 발견했다.",
+          "exampleTarget": "The police found a corpse near the river.",
+          "exampleMeaning": "경찰은 강 근처에서 시체를 발견했다."
         },
         {
           "id": "en_14526",
@@ -88180,9 +88180,9 @@
           "pron": "[louise]",
           "phonetic": "[louise]",
           "example_en": "Louise enjoys painting landscapes on weekends.",
-          "example_ko": "루이스는 주말마다 풍경화 그리는 것을 즐긴다.",
+          "example_ko": "루이즈는 주말마다 풍경화 그리는 것을 즐긴다.",
           "exampleTarget": "Louise enjoys painting landscapes on weekends.",
-          "exampleMeaning": "루이스는 주말마다 풍경화 그리는 것을 즐긴다."
+          "exampleMeaning": "루이즈는 주말마다 풍경화 그리는 것을 즐긴다."
         },
         {
           "id": "en_14527",
@@ -88196,10 +88196,10 @@
           "pronunciation": "[우어르드이]",
           "pron": "[우어르드이]",
           "phonetic": "[우어르드이]",
-          "example_en": "a worthy endeavor.",
-          "example_ko": "훌륭한 노력.",
-          "exampleTarget": "a worthy endeavor.",
-          "exampleMeaning": "훌륭한 노력."
+          "example_en": "The cause is worthy of our support.",
+          "example_ko": "그 일은 우리의 지지를 받을 만하다.",
+          "exampleTarget": "The cause is worthy of our support.",
+          "exampleMeaning": "그 일은 우리의 지지를 받을 만하다."
         },
         {
           "id": "en_14528",
@@ -88230,10 +88230,10 @@
           "pronunciation": "[스르트느이으]",
           "pron": "[스르트느이으]",
           "phonetic": "[스르트느이으]",
-          "example_en": "a threatening letter.",
-          "example_ko": "협박장.",
-          "exampleTarget": "a threatening letter.",
-          "exampleMeaning": "협박장."
+          "example_en": "He sent her a threatening message.",
+          "example_ko": "그는 그녀에게 협박하는 메시지를 보냈다.",
+          "exampleTarget": "He sent her a threatening message.",
+          "exampleMeaning": "그는 그녀에게 협박하는 메시지를 보냈다."
         },
         {
           "id": "en_14530",
@@ -88247,10 +88247,10 @@
           "pronunciation": "[흐아프]",
           "pron": "[흐아프]",
           "phonetic": "[흐아프]",
-          "example_en": "hop into a car.",
-          "example_ko": "차에 뛰어오르다.",
-          "exampleTarget": "hop into a car.",
-          "exampleMeaning": "차에 뛰어오르다."
+          "example_en": "The rabbit hopped across the field.",
+          "example_ko": "토끼가 들판을 가로질러 깡충깡충 뛰었다.",
+          "exampleTarget": "The rabbit hopped across the field.",
+          "exampleMeaning": "토끼가 들판을 가로질러 깡충깡충 뛰었다."
         }
       ],
       "nodes": [
@@ -88376,14 +88376,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "영향",
+          "meaning": "결과",
           "pronunciation": "[크아느스어크우느스]",
           "pron": "[크아느스어크우느스]",
           "phonetic": "[크아느스어크우느스]",
-          "example_en": "by natural consequences.",
-          "example_ko": "자연적인 결과로.",
-          "exampleTarget": "by natural consequences.",
-          "exampleMeaning": "자연적인 결과로."
+          "example_en": "You must accept the consequences of your actions.",
+          "example_ko": "너는 네 행동의 결과를 받아들여야 한다.",
+          "exampleTarget": "You must accept the consequences of your actions.",
+          "exampleMeaning": "너는 네 행동의 결과를 받아들여야 한다."
         },
         {
           "id": "en_14603",
@@ -88393,7 +88393,7 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "사분사분",
+          "meaning": "부드럽게 / 조용히",
           "pronunciation": "[스오프트르이]",
           "pron": "[스오프트르이]",
           "phonetic": "[스오프트르이]",
@@ -88415,9 +88415,9 @@
           "pron": "[크애르어르이느]",
           "phonetic": "[크애르어르이느]",
           "example_en": "Caroline sent me an email about the project.",
-          "example_ko": "캐롤라인은 프로젝트에 관한 이메일을 내게 보냈습니다.",
+          "example_ko": "캐럴라인은 프로젝트에 관한 이메일을 내게 보냈습니다.",
           "exampleTarget": "Caroline sent me an email about the project.",
-          "exampleMeaning": "캐롤라인은 프로젝트에 관한 이메일을 내게 보냈습니다."
+          "exampleMeaning": "캐럴라인은 프로젝트에 관한 이메일을 내게 보냈습니다."
         },
         {
           "id": "en_14605",
@@ -88444,14 +88444,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "모집단",
+          "meaning": "인구",
           "pronunciation": "[프아프유르이쉬어느]",
           "pron": "[프아프유르이쉬어느]",
           "phonetic": "[프아프유르이쉬어느]",
-          "example_en": "increase in population.",
-          "example_ko": "인구가 증가하다.",
-          "exampleTarget": "increase in population.",
-          "exampleMeaning": "인구가 증가하다."
+          "example_en": "The population of this city is growing fast.",
+          "example_ko": "이 도시의 인구가 빠르게 늘고 있다.",
+          "exampleTarget": "The population of this city is growing fast.",
+          "exampleMeaning": "이 도시의 인구가 빠르게 늘고 있다."
         },
         {
           "id": "en_14607",
@@ -88461,7 +88461,7 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "괴상하다",
+          "meaning": "으스스한 / 기분 나쁜",
           "pronunciation": "[크르프이]",
           "pron": "[크르프이]",
           "phonetic": "[크르프이]",
@@ -88478,14 +88478,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "공부",
+          "meaning": "공부들 / 공부한다",
           "pronunciation": "[스트어드이]",
           "pron": "[스트어드이]",
           "phonetic": "[스트어드이]",
-          "example_en": "be very fond of study.",
-          "example_ko": "공부를 무척 좋아하다.",
-          "exampleTarget": "be very fond of study.",
-          "exampleMeaning": "공부를 무척 좋아하다."
+          "example_en": "She studies English every evening.",
+          "example_ko": "그녀는 매일 저녁 영어를 공부한다.",
+          "exampleTarget": "She studies English every evening.",
+          "exampleMeaning": "그녀는 매일 저녁 영어를 공부한다."
         },
         {
           "id": "en_14609",
@@ -88495,14 +88495,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n1",
-          "meaning": "멸망",
+          "meaning": "파괴",
           "pronunciation": "[드이스트르어크쉬어느]",
           "pron": "[드이스트르어크쉬어느]",
           "phonetic": "[드이스트르어크쉬어느]",
-          "example_en": "Greed is the destruction of all.",
-          "example_ko": "욕심은 파멸의 원인이다.",
-          "exampleTarget": "Greed is the destruction of all.",
-          "exampleMeaning": "욕심은 파멸의 원인이다."
+          "example_en": "The storm caused terrible destruction.",
+          "example_ko": "그 폭풍은 끔찍한 파괴를 일으켰다.",
+          "exampleTarget": "The storm caused terrible destruction.",
+          "exampleMeaning": "그 폭풍은 끔찍한 파괴를 일으켰다."
         },
         {
           "id": "en_14610",
@@ -88550,10 +88550,10 @@
           "pronunciation": "[르이트느이으]",
           "pron": "[르이트느이으]",
           "phonetic": "[르이트느이으]",
-          "example_en": "forked lightning.",
-          "example_ko": "분기 전광.",
-          "exampleTarget": "forked lightning.",
-          "exampleMeaning": "분기 전광."
+          "example_en": "The lightning lit up the sky.",
+          "example_ko": "번개가 하늘을 비췄다.",
+          "exampleTarget": "The lightning lit up the sky.",
+          "exampleMeaning": "번개가 하늘을 비췄다."
         },
         {
           "id": "en_14613",
@@ -88568,9 +88568,9 @@
           "pron": "[므애르크어므]",
           "phonetic": "[므애르크어므]",
           "example_en": "Malcolm prepared a great slide presentation for clients.",
-          "example_ko": "맬컴은 고객들을 위한 멋진 슬라이드 발표를 준비했습니다.",
+          "example_ko": "말콤은 고객들을 위한 멋진 슬라이드 발표를 준비했습니다.",
           "exampleTarget": "Malcolm prepared a great slide presentation for clients.",
-          "exampleMeaning": "맬컴은 고객들을 위한 멋진 슬라이드 발표를 준비했습니다."
+          "exampleMeaning": "말콤은 고객들을 위한 멋진 슬라이드 발표를 준비했습니다."
         },
         {
           "id": "en_14614",
@@ -88602,9 +88602,9 @@
           "pron": "[스어느]",
           "phonetic": "[스어느]",
           "example_en": "Ethan finished his homework before dinner this evening.",
-          "example_ko": "이선은 오늘 저녁 식사 전에 숙제를 마쳤습니다.",
+          "example_ko": "에단은 오늘 저녁 식사 전에 숙제를 마쳤습니다.",
           "exampleTarget": "Ethan finished his homework before dinner this evening.",
-          "exampleMeaning": "이선은 오늘 저녁 식사 전에 숙제를 마쳤습니다."
+          "exampleMeaning": "에단은 오늘 저녁 식사 전에 숙제를 마쳤습니다."
         },
         {
           "id": "en_14616",
@@ -88614,14 +88614,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n2",
-          "meaning": "공상벽",
+          "meaning": "로맨스 / 연애",
           "pronunciation": "[르오므애느스]",
           "pron": "[르오므애느스]",
           "phonetic": "[르오므애느스]",
-          "example_en": "a whirlwind romance.",
-          "example_ko": "단숨에 타오르는 사랑.",
-          "exampleTarget": "a whirlwind romance.",
-          "exampleMeaning": "단숨에 타오르는 사랑."
+          "example_en": "They had a summer romance in Paris.",
+          "example_ko": "그들은 파리에서 여름 연애를 했다.",
+          "exampleTarget": "They had a summer romance in Paris.",
+          "exampleMeaning": "그들은 파리에서 여름 연애를 했다."
         },
         {
           "id": "en_14617",
@@ -88648,14 +88648,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n2",
-          "meaning": "유감의",
+          "meaning": "증언하다",
           "pronunciation": "[트스트어프이]",
           "pron": "[트스트어프이]",
           "phonetic": "[트스트어프이]",
-          "example_en": "testify to a persons ability.",
-          "example_ko": "남의 능력을 증명하다.",
-          "exampleTarget": "testify to a persons ability.",
-          "exampleMeaning": "남의 능력을 증명하다."
+          "example_en": "She will testify in court tomorrow.",
+          "example_ko": "그녀는 내일 법정에서 증언할 것이다.",
+          "exampleTarget": "She will testify in court tomorrow.",
+          "exampleMeaning": "그녀는 내일 법정에서 증언할 것이다."
         },
         {
           "id": "en_14619",
@@ -88665,14 +88665,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n2",
-          "meaning": "부자연스러운 / 연구된",
+          "meaning": "공부했다 / 의도적인",
           "pronunciation": "[스트어드이드]",
           "pron": "[스트어드이드]",
           "phonetic": "[스트어드이드]",
-          "example_en": "a studied grin.",
-          "example_ko": "부자연스러운 웃음.",
-          "exampleTarget": "a studied grin.",
-          "exampleMeaning": "부자연스러운 웃음."
+          "example_en": "He studied medicine for six years.",
+          "example_ko": "그는 6년 동안 의학을 공부했다.",
+          "exampleTarget": "He studied medicine for six years.",
+          "exampleMeaning": "그는 6년 동안 의학을 공부했다."
         },
         {
           "id": "en_14620",
@@ -88703,10 +88703,10 @@
           "pronunciation": "[investigating]",
           "pron": "[investigating]",
           "phonetic": "[investigating]",
-          "example_en": "The police are investigating the cause of accident.",
-          "example_ko": "경찰은 사고 원인을 면밀히 조사하고 있습니다.",
-          "exampleTarget": "The police are investigating the cause of accident.",
-          "exampleMeaning": "경찰은 사고 원인을 면밀히 조사하고 있습니다."
+          "example_en": "The police are investigating the cause of the accident.",
+          "example_ko": "경찰은 사고 원인을 조사하고 있습니다.",
+          "exampleTarget": "The police are investigating the cause of the accident.",
+          "exampleMeaning": "경찰은 사고 원인을 조사하고 있습니다."
         },
         {
           "id": "en_14622",
@@ -88767,14 +88767,14 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n5",
-          "meaning": "로열티",
+          "meaning": "충성심 / 충실",
           "pronunciation": "[르오이어르트이]",
           "pron": "[르오이어르트이]",
           "phonetic": "[르오이어르트이]",
-          "example_en": "ones loyalty to the cause.",
-          "example_ko": "그 신조에 대한 충실함.",
-          "exampleTarget": "ones loyalty to the cause.",
-          "exampleMeaning": "그 신조에 대한 충실함."
+          "example_en": "Her loyalty to her friends is strong.",
+          "example_ko": "그녀의 친구들에 대한 충성심은 강하다.",
+          "exampleTarget": "Her loyalty to her friends is strong.",
+          "exampleMeaning": "그녀의 친구들에 대한 충성심은 강하다."
         },
         {
           "id": "en_14626",
@@ -88801,7 +88801,7 @@
           "level": "C1",
           "unitId": "unit_146",
           "nodeId": "en_u146_n5",
-          "meaning": "서양평지",
+          "meaning": "콜 (인명)",
           "pronunciation": "[크오르]",
           "pron": "[크오르]",
           "phonetic": "[크오르]",
@@ -88822,10 +88822,10 @@
           "pronunciation": "[크르아이]",
           "pron": "[크르아이]",
           "phonetic": "[크르아이]",
-          "example_en": "cry with pain.",
-          "example_ko": "아파서 소리치다.",
-          "exampleTarget": "cry with pain.",
-          "exampleMeaning": "아파서 소리치다."
+          "example_en": "The baby cries when she is hungry.",
+          "example_ko": "아기는 배가 고플 때 운다.",
+          "exampleTarget": "The baby cries when she is hungry.",
+          "exampleMeaning": "아기는 배가 고플 때 운다."
         },
         {
           "id": "en_14629",
@@ -89002,7 +89002,7 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n1",
-          "meaning": "마야말",
+          "meaning": "마야 (인명·문명)",
           "pronunciation": "[므아이아]",
           "pron": "[므아이아]",
           "phonetic": "[므아이아]",
@@ -89023,10 +89023,10 @@
           "pronunciation": "[르브어르]",
           "pron": "[르브어르]",
           "phonetic": "[르브어르]",
-          "example_en": "a liver transplant.",
-          "example_ko": "간 이식.",
-          "exampleTarget": "a liver transplant.",
-          "exampleMeaning": "간 이식."
+          "example_en": "Fatty food is bad for your liver.",
+          "example_ko": "기름진 음식은 간에 나쁘다.",
+          "exampleTarget": "Fatty food is bad for your liver.",
+          "exampleMeaning": "기름진 음식은 간에 나쁘다."
         },
         {
           "id": "en_14705",
@@ -89053,7 +89053,7 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n1",
-          "meaning": "군의관",
+          "meaning": "외과 의사",
           "pronunciation": "[스어르즈어느]",
           "pron": "[스어르즈어느]",
           "phonetic": "[스어르즈어느]",
@@ -89070,14 +89070,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n1",
-          "meaning": "법석",
+          "meaning": "재즈",
           "pronunciation": "[즈애즈]",
           "pron": "[즈애즈]",
           "phonetic": "[즈애즈]",
-          "example_en": "a jazz band.",
-          "example_ko": "재즈 밴드.",
-          "exampleTarget": "a jazz band.",
-          "exampleMeaning": "재즈 밴드."
+          "example_en": "She listens to jazz every evening.",
+          "example_ko": "그녀는 매일 저녁 재즈를 듣는다.",
+          "exampleTarget": "She listens to jazz every evening.",
+          "exampleMeaning": "그녀는 매일 저녁 재즈를 듣는다."
         },
         {
           "id": "en_14708",
@@ -89104,14 +89104,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n1",
-          "meaning": "학용품",
+          "meaning": "공급품 / 보급품",
           "pronunciation": "[스어프르이]",
           "pron": "[스어프르이]",
           "phonetic": "[스어프르이]",
-          "example_en": "supply a village with electricity.",
-          "example_ko": "마을에 전기를 공급하다.",
-          "exampleTarget": "supply a village with electricity.",
-          "exampleMeaning": "마을에 전기를 공급하다."
+          "example_en": "The shop supplies all the local schools.",
+          "example_ko": "그 가게는 지역 모든 학교에 물품을 공급한다.",
+          "exampleTarget": "The shop supplies all the local schools.",
+          "exampleMeaning": "그 가게는 지역 모든 학교에 물품을 공급한다."
         },
         {
           "id": "en_14710",
@@ -89121,14 +89121,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n1",
-          "meaning": "깊은",
+          "meaning": "더 깊은",
           "pronunciation": "[드이프]",
           "pron": "[드이프]",
           "phonetic": "[드이프]",
-          "example_en": "a deep river.",
-          "example_ko": "깊은 강.",
-          "exampleTarget": "a deep river.",
-          "exampleMeaning": "깊은 강."
+          "example_en": "The lake is deeper than it looks.",
+          "example_ko": "그 호수는 보기보다 깊다.",
+          "exampleTarget": "The lake is deeper than it looks.",
+          "exampleMeaning": "그 호수는 보기보다 깊다."
         },
         {
           "id": "en_14711",
@@ -89142,10 +89142,10 @@
           "pronunciation": "[트프이크어르]",
           "pron": "[트프이크어르]",
           "phonetic": "[트프이크어르]",
-          "example_en": "the typical businessman.",
-          "example_ko": "전형적인 실업가.",
-          "exampleTarget": "the typical businessman.",
-          "exampleMeaning": "전형적인 실업가."
+          "example_en": "This is a typical Spanish meal.",
+          "example_ko": "이것은 전형적인 스페인 음식이다.",
+          "exampleTarget": "This is a typical Spanish meal.",
+          "exampleMeaning": "이것은 전형적인 스페인 음식이다."
         },
         {
           "id": "en_14712",
@@ -89159,10 +89159,10 @@
           "pronunciation": "[크이크]",
           "pron": "[크이크]",
           "phonetic": "[크이크]",
-          "example_en": "kick down a door.",
-          "example_ko": "문을 차서 쓰러뜨리다.",
-          "exampleTarget": "kick down a door.",
-          "exampleMeaning": "문을 차서 쓰러뜨리다."
+          "example_en": "The boy is kicking the ball.",
+          "example_ko": "그 소년은 공을 차고 있다.",
+          "exampleTarget": "The boy is kicking the ball.",
+          "exampleMeaning": "그 소년은 공을 차고 있다."
         },
         {
           "id": "en_14713",
@@ -89193,10 +89193,10 @@
           "pronunciation": "[므오르아느]",
           "pron": "[므오르아느]",
           "phonetic": "[므오르아느]",
-          "example_en": "Dont leave it there you moron!",
-          "example_ko": "거기 놓지 마 이 바보야!",
-          "exampleTarget": "Dont leave it there you moron!",
-          "exampleMeaning": "거기 놓지 마 이 바보야!"
+          "example_en": "Don't leave it there, you moron!",
+          "example_ko": "거기 두지 마, 이 바보야!",
+          "exampleTarget": "Don't leave it there, you moron!",
+          "exampleMeaning": "거기 두지 마, 이 바보야!"
         },
         {
           "id": "en_14715",
@@ -89206,14 +89206,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n2",
-          "meaning": "라틴어",
+          "meaning": "라틴어 / 라틴의",
           "pronunciation": "[르애트어느]",
           "pron": "[르애트어느]",
           "phonetic": "[르애트어느]",
-          "example_en": "Old Latin.",
-          "example_ko": "고대 라틴어.",
-          "exampleTarget": "Old Latin.",
-          "exampleMeaning": "고대 라틴어."
+          "example_en": "Latin is still taught in some schools.",
+          "example_ko": "라틴어는 아직 일부 학교에서 가르쳐진다.",
+          "exampleTarget": "Latin is still taught in some schools.",
+          "exampleMeaning": "라틴어는 아직 일부 학교에서 가르쳐진다."
         },
         {
           "id": "en_14716",
@@ -89223,14 +89223,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n2",
-          "meaning": "르치는",
+          "meaning": "선생님들",
           "pronunciation": "[트츠어르]",
           "pron": "[트츠어르]",
           "phonetic": "[트츠어르]",
-          "example_en": "teacher training.",
-          "example_ko": "교원 양성.",
-          "exampleTarget": "teacher training.",
-          "exampleMeaning": "교원 양성."
+          "example_en": "The teachers are preparing for the new term.",
+          "example_ko": "선생님들은 새 학기를 준비하고 있다.",
+          "exampleTarget": "The teachers are preparing for the new term.",
+          "exampleMeaning": "선생님들은 새 학기를 준비하고 있다."
         },
         {
           "id": "en_14717",
@@ -89278,10 +89278,10 @@
           "pronunciation": "[드르애]",
           "pron": "[드르애]",
           "phonetic": "[드르애]",
-          "example_en": "drag a table over to the door.",
-          "example_ko": "탁자를 문까지 끌어당겼다.",
-          "exampleTarget": "drag a table over to the door.",
-          "exampleMeaning": "탁자를 문까지 끌어당겼다."
+          "example_en": "He dragged the heavy box across the floor.",
+          "example_ko": "그는 무거운 상자를 바닥으로 질질 끌었다.",
+          "exampleTarget": "He dragged the heavy box across the floor.",
+          "exampleMeaning": "그는 무거운 상자를 바닥으로 질질 끌었다."
         },
         {
           "id": "en_14720",
@@ -89308,14 +89308,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n5",
-          "meaning": "시시하다!",
+          "meaning": "쓰레기",
           "pronunciation": "[르어브이쉬]",
           "pron": "[르어브이쉬]",
           "phonetic": "[르어브이쉬]",
-          "example_en": "dump rubbish.",
-          "example_ko": "쓰레기를 버리다.",
-          "exampleTarget": "dump rubbish.",
-          "exampleMeaning": "쓰레기를 버리다."
+          "example_en": "Don't throw rubbish in the street.",
+          "example_ko": "길에 쓰레기를 버리지 마라.",
+          "exampleTarget": "Don't throw rubbish in the street.",
+          "exampleMeaning": "길에 쓰레기를 버리지 마라."
         },
         {
           "id": "en_14722",
@@ -89325,14 +89325,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n5",
-          "meaning": "도움이",
+          "meaning": "도움이 되는",
           "pronunciation": "[흐르프프어르]",
           "pron": "[흐르프프어르]",
           "phonetic": "[흐르프프어르]",
-          "example_en": "It was very helpful of you to typewrite the manuscript for me.",
-          "example_ko": "원고를 타이핑해 주신 것이 큰 도움이 됐습니다.",
-          "exampleTarget": "It was very helpful of you to typewrite the manuscript for me.",
-          "exampleMeaning": "원고를 타이핑해 주신 것이 큰 도움이 됐습니다."
+          "example_en": "Thank you, you have been very helpful.",
+          "example_ko": "고마워요, 정말 큰 도움이 되었어요.",
+          "exampleTarget": "Thank you, you have been very helpful.",
+          "exampleMeaning": "고마워요, 정말 큰 도움이 되었어요."
         },
         {
           "id": "en_14723",
@@ -89346,10 +89346,10 @@
           "pronunciation": "[스이느크]",
           "pron": "[스이느크]",
           "phonetic": "[스이느크]",
-          "example_en": "You can sync all songs on an iPod to a particular computer using iTunes and an iPod USB cable.",
-          "example_ko": "아이튠즈와 아이팟 USB 케이블을 이용하여 아이팟에 있는 모든 노래를 특정 컴퓨터에 동기화할 수 있다.",
-          "exampleTarget": "You can sync all songs on an iPod to a particular computer using iTunes and an iPod USB cable.",
-          "exampleMeaning": "아이튠즈와 아이팟 USB 케이블을 이용하여 아이팟에 있는 모든 노래를 특정 컴퓨터에 동기화할 수 있다."
+          "example_en": "You need to sync your phone with the computer.",
+          "example_ko": "당신은 휴대폰을 컴퓨터와 동기화해야 한다.",
+          "exampleTarget": "You need to sync your phone with the computer.",
+          "exampleMeaning": "당신은 휴대폰을 컴퓨터와 동기화해야 한다."
         },
         {
           "id": "en_14724",
@@ -89359,14 +89359,14 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n5",
-          "meaning": "게으름뱅이",
+          "meaning": "게으름뱅이 / 부랑자",
           "pronunciation": "[브어므]",
           "pron": "[브어므]",
           "phonetic": "[브어므]",
-          "example_en": "a bum on the plush.",
-          "example_ko": "돈 많은 게으름쟁이.",
-          "exampleTarget": "a bum on the plush.",
-          "exampleMeaning": "돈 많은 게으름쟁이."
+          "example_en": "A bum asked me for some change.",
+          "example_ko": "한 부랑자가 나에게 잔돈을 달라고 했다.",
+          "exampleTarget": "A bum asked me for some change.",
+          "exampleMeaning": "한 부랑자가 나에게 잔돈을 달라고 했다."
         },
         {
           "id": "en_14725",
@@ -89431,10 +89431,10 @@
           "pronunciation": "[애르어브이]",
           "pron": "[애르어브이]",
           "phonetic": "[애르어브이]",
-          "example_en": "a cast-iron alibi.",
-          "example_ko": "논박의 여지가 없는 알리바이.",
-          "exampleTarget": "a cast-iron alibi.",
-          "exampleMeaning": "논박의 여지가 없는 알리바이."
+          "example_en": "He has a solid alibi for that night.",
+          "example_ko": "그는 그날 밤에 확실한 알리바이가 있다.",
+          "exampleTarget": "He has a solid alibi for that night.",
+          "exampleMeaning": "그는 그날 밤에 확실한 알리바이가 있다."
         },
         {
           "id": "en_14729",
@@ -89444,7 +89444,7 @@
           "level": "C1",
           "unitId": "unit_147",
           "nodeId": "en_u147_n5",
-          "meaning": "코크스",
+          "meaning": "콜라 / 코크스",
           "pronunciation": "[크오크]",
           "pron": "[크오크]",
           "phonetic": "[크오크]",
@@ -89577,14 +89577,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n1",
-          "meaning": "권투선수",
+          "meaning": "전투기 / 투사",
           "pronunciation": "[프이트어르]",
           "pron": "[프이트어르]",
           "phonetic": "[프이트어르]",
-          "example_en": "a fighter pilot.",
-          "example_ko": "전투기 조종사.",
-          "exampleTarget": "a fighter pilot.",
-          "exampleMeaning": "전투기 조종사."
+          "example_en": "The fighter jets flew over the city.",
+          "example_ko": "전투기들이 도시 상공을 날았다.",
+          "exampleTarget": "The fighter jets flew over the city.",
+          "exampleMeaning": "전투기들이 도시 상공을 날았다."
         },
         {
           "id": "en_14802",
@@ -89594,14 +89594,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n1",
-          "meaning": "멋장이",
+          "meaning": "날 / 칼날",
           "pronunciation": "[브르에이드]",
           "pron": "[브르에이드]",
           "phonetic": "[브르에이드]",
-          "example_en": "a knowing blade.",
-          "example_ko": "빈틈이 없는 사람.",
-          "exampleTarget": "a knowing blade.",
-          "exampleMeaning": "빈틈이 없는 사람."
+          "example_en": "Be careful, the blade is very sharp.",
+          "example_ko": "조심해, 칼날이 아주 날카로워.",
+          "exampleTarget": "Be careful, the blade is very sharp.",
+          "exampleMeaning": "조심해, 칼날이 아주 날카로워."
         },
         {
           "id": "en_14803",
@@ -89611,7 +89611,7 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n1",
-          "meaning": "그리스자모의",
+          "meaning": "알파 (그리스 첫 글자)",
           "pronunciation": "[애르프어]",
           "pron": "[애르프어]",
           "phonetic": "[애르프어]",
@@ -89645,14 +89645,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n1",
-          "meaning": "분출",
+          "meaning": "제트기 / 분사",
           "pronunciation": "[즈에트]",
           "pron": "[즈에트]",
           "phonetic": "[즈에트]",
-          "example_en": "a jet of light.",
-          "example_ko": "한 줄기 빛.",
-          "exampleTarget": "a jet of light.",
-          "exampleMeaning": "한 줄기 빛."
+          "example_en": "The jet landed safely in Madrid.",
+          "example_ko": "그 제트기는 마드리드에 안전하게 착륙했다.",
+          "exampleTarget": "The jet landed safely in Madrid.",
+          "exampleMeaning": "그 제트기는 마드리드에 안전하게 착륙했다."
         },
         {
           "id": "en_14806",
@@ -89662,14 +89662,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n1",
-          "meaning": "과부",
+          "meaning": "과부 / 미망인",
           "pronunciation": "[우드오]",
           "pron": "[우드오]",
           "phonetic": "[우드오]",
-          "example_en": "a golf widow.",
-          "example_ko": "골프 과부.",
-          "exampleTarget": "a golf widow.",
-          "exampleMeaning": "골프 과부."
+          "example_en": "The widow lives alone with her dog.",
+          "example_ko": "그 미망인은 개와 함께 혼자 산다.",
+          "exampleTarget": "The widow lives alone with her dog.",
+          "exampleMeaning": "그 미망인은 개와 함께 혼자 산다."
         },
         {
           "id": "en_14807",
@@ -89717,10 +89717,10 @@
           "pronunciation": "[스어르스트이]",
           "pron": "[스어르스트이]",
           "phonetic": "[스어르스트이]",
-          "example_en": "be thirsty from working.",
-          "example_ko": "일을 해서 목이 마르다.",
-          "exampleTarget": "be thirsty from working.",
-          "exampleMeaning": "일을 해서 목이 마르다."
+          "example_en": "I am very thirsty after the run.",
+          "example_ko": "달리기 후에 나는 몹시 목이 마르다.",
+          "exampleTarget": "I am very thirsty after the run.",
+          "exampleMeaning": "달리기 후에 나는 몹시 목이 마르다."
         },
         {
           "id": "en_14810",
@@ -89747,14 +89747,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n2",
-          "meaning": "결혼할",
+          "meaning": "의도 / 의향",
           "pronunciation": "[이느트느쉬어느]",
           "pron": "[이느트느쉬어느]",
           "phonetic": "[이느트느쉬어느]",
-          "example_en": "partly with intention partly by accident.",
-          "example_ko": "반은 고의로 반은 우연히.",
-          "exampleTarget": "partly with intention partly by accident.",
-          "exampleMeaning": "반은 고의로 반은 우연히."
+          "example_en": "I have no intention of moving abroad.",
+          "example_ko": "나는 해외로 이사할 의도가 없다.",
+          "exampleTarget": "I have no intention of moving abroad.",
+          "exampleMeaning": "나는 해외로 이사할 의도가 없다."
         },
         {
           "id": "en_14812",
@@ -89769,9 +89769,9 @@
           "pron": "[즈르이어느]",
           "phonetic": "[즈르이어느]",
           "example_en": "Julian will send the updated report tomorrow.",
-          "example_ko": "줄리안이 내일 업데이트된 보고서를 보낼 것입니다.",
+          "example_ko": "줄리언이 내일 업데이트된 보고서를 보낼 것입니다.",
           "exampleTarget": "Julian will send the updated report tomorrow.",
-          "exampleMeaning": "줄리안이 내일 업데이트된 보고서를 보낼 것입니다."
+          "exampleMeaning": "줄리언이 내일 업데이트된 보고서를 보낼 것입니다."
         },
         {
           "id": "en_14813",
@@ -89781,14 +89781,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n2",
-          "meaning": "민활하다",
+          "meaning": "활동적인",
           "pronunciation": "[애크트이브]",
           "pron": "[애크트이브]",
           "phonetic": "[애크트이브]",
-          "example_en": "an active man.",
-          "example_ko": "활동적인 사람.",
-          "exampleTarget": "an active man.",
-          "exampleMeaning": "활동적인 사람."
+          "example_en": "My grandmother stays active every day.",
+          "example_ko": "우리 할머니는 매일 활동적으로 지내신다.",
+          "exampleTarget": "My grandmother stays active every day.",
+          "exampleMeaning": "우리 할머니는 매일 활동적으로 지내신다."
         },
         {
           "id": "en_14814",
@@ -89798,7 +89798,7 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n2",
-          "meaning": "운전된",
+          "meaning": "이끌리는 / 몰아가는 (drive의 과거분사)",
           "pronunciation": "[드르브어느]",
           "pron": "[드르브어느]",
           "phonetic": "[드르브어느]",
@@ -89836,10 +89836,10 @@
           "pronunciation": "[headache]",
           "pron": "[headache]",
           "phonetic": "[headache]",
-          "example_en": "have a splitting headache.",
-          "example_ko": "머리가 빠개질 듯이 아프다.",
-          "exampleTarget": "have a splitting headache.",
-          "exampleMeaning": "머리가 빠개질 듯이 아프다."
+          "example_en": "I have a terrible headache today.",
+          "example_ko": "나는 오늘 심한 두통이 있다.",
+          "exampleTarget": "I have a terrible headache today.",
+          "exampleMeaning": "나는 오늘 심한 두통이 있다."
         },
         {
           "id": "en_14817",
@@ -89849,14 +89849,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n2",
-          "meaning": "도망할우려가",
+          "meaning": "안전하게",
           "pronunciation": "[스이프르이]",
           "pron": "[스이프르이]",
           "phonetic": "[스이프르이]",
-          "example_en": "drive safely.",
-          "example_ko": "안전하게 운전하다.",
-          "exampleTarget": "drive safely.",
-          "exampleMeaning": "안전하게 운전하다."
+          "example_en": "Drive safely and call me later.",
+          "example_ko": "안전하게 운전하고 나중에 전화해.",
+          "exampleTarget": "Drive safely and call me later.",
+          "exampleMeaning": "안전하게 운전하고 나중에 전화해."
         },
         {
           "id": "en_14818",
@@ -89900,14 +89900,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n2",
-          "meaning": "회화",
+          "meaning": "대화들",
           "pronunciation": "[크아느브어르스이쉬어느]",
           "pron": "[크아느브어르스이쉬어느]",
           "phonetic": "[크아느브어르스이쉬어느]",
-          "example_en": "a brisk conversation.",
-          "example_ko": "활발한 대화.",
-          "exampleTarget": "a brisk conversation.",
-          "exampleMeaning": "활발한 대화."
+          "example_en": "We had many interesting conversations.",
+          "example_ko": "우리는 많은 흥미로운 대화를 나눴다.",
+          "exampleTarget": "We had many interesting conversations.",
+          "exampleMeaning": "우리는 많은 흥미로운 대화를 나눴다."
         },
         {
           "id": "en_14821",
@@ -89917,13 +89917,13 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n5",
-          "meaning": "잠깐",
+          "meaning": "보는 (looking의 구어체)",
           "pronunciation": "[르크느]",
           "pron": "[르크느]",
           "phonetic": "[르크느]",
-          "example_en": "What are you lookin at right now?",
+          "example_en": "What are you lookin' at right now?",
           "example_ko": "지금 무엇을 쳐다보고 있는 거예요?",
-          "exampleTarget": "What are you lookin at right now?",
+          "exampleTarget": "What are you lookin' at right now?",
           "exampleMeaning": "지금 무엇을 쳐다보고 있는 거예요?"
         },
         {
@@ -89934,14 +89934,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n5",
-          "meaning": "눈에",
+          "meaning": "보이지 않는",
           "pronunciation": "[이느브즈어브르]",
           "pron": "[이느브즈어브르]",
           "phonetic": "[이느브즈어브르]",
-          "example_en": "remain invisible.",
-          "example_ko": "남 앞에 나서지 않다.",
-          "exampleTarget": "remain invisible.",
-          "exampleMeaning": "남 앞에 나서지 않다."
+          "example_en": "The ink is invisible on white paper.",
+          "example_ko": "그 잉크는 흰 종이에서는 보이지 않는다.",
+          "exampleTarget": "The ink is invisible on white paper.",
+          "exampleMeaning": "그 잉크는 흰 종이에서는 보이지 않는다."
         },
         {
           "id": "en_14823",
@@ -89951,14 +89951,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n5",
-          "meaning": "고복격양",
+          "meaning": "평화로운",
           "pronunciation": "[프스프어르]",
           "pron": "[프스프어르]",
           "phonetic": "[프스프어르]",
-          "example_en": "peaceful times.",
-          "example_ko": "태평 세월.",
-          "exampleTarget": "peaceful times.",
-          "exampleMeaning": "태평 세월."
+          "example_en": "The village is quiet and peaceful.",
+          "example_ko": "그 마을은 조용하고 평화롭다.",
+          "exampleTarget": "The village is quiet and peaceful.",
+          "exampleMeaning": "그 마을은 조용하고 평화롭다."
         },
         {
           "id": "en_14824",
@@ -90002,14 +90002,14 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n5",
-          "meaning": "연재물",
+          "meaning": "연재물 / 연속의",
           "pronunciation": "[스어르이어르]",
           "pron": "[스어르이어르]",
           "phonetic": "[스어르이어르]",
-          "example_en": "a six-part serial6.",
-          "example_ko": "부작.",
-          "exampleTarget": "a six-part serial6.",
-          "exampleMeaning": "부작."
+          "example_en": "The magazine published the story as a serial.",
+          "example_ko": "그 잡지는 그 이야기를 연재물로 실었다.",
+          "exampleTarget": "The magazine published the story as a serial.",
+          "exampleMeaning": "그 잡지는 그 이야기를 연재물로 실었다."
         },
         {
           "id": "en_14827",
@@ -90040,10 +90040,10 @@
           "pronunciation": "[에스]",
           "pron": "[에스]",
           "phonetic": "[에스]",
-          "example_en": "Guess how many kids there are in my family.",
-          "example_ko": "우리집 애들이 몇이나 되는지 알아맞혀 보렴.",
-          "exampleTarget": "Guess how many kids there are in my family.",
-          "exampleMeaning": "우리집 애들이 몇이나 되는지 알아맞혀 보렴."
+          "example_en": "We are only guessing about the result.",
+          "example_ko": "우리는 결과에 대해 추측만 하고 있다.",
+          "exampleTarget": "We are only guessing about the result.",
+          "exampleMeaning": "우리는 결과에 대해 추측만 하고 있다."
         },
         {
           "id": "en_14829",
@@ -90053,7 +90053,7 @@
           "level": "C1",
           "unitId": "unit_148",
           "nodeId": "en_u148_n5",
-          "meaning": "난점",
+          "meaning": "반대 / 이의",
           "pronunciation": "[어브즈크쉬어느]",
           "pron": "[어브즈크쉬어느]",
           "phonetic": "[어브즈크쉬어느]",
@@ -90074,10 +90074,10 @@
           "pronunciation": "[흐우스크이]",
           "pron": "[흐우스크이]",
           "phonetic": "[흐우스크이]",
-          "example_en": "a bottle of whiskey.",
-          "example_ko": "위스키 한 병.",
-          "exampleTarget": "a bottle of whiskey.",
-          "exampleMeaning": "위스키 한 병."
+          "example_en": "He poured himself a glass of whiskey.",
+          "example_ko": "그는 자기에게 위스키 한 잔을 따라 주었다.",
+          "exampleTarget": "He poured himself a glass of whiskey.",
+          "exampleMeaning": "그는 자기에게 위스키 한 잔을 따라 주었다."
         }
       ],
       "nodes": [
@@ -90203,14 +90203,14 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n1",
-          "meaning": "레지스탕스",
+          "meaning": "저항",
           "pronunciation": "[르이즈스트어느스]",
           "pron": "[르이즈스트어느스]",
           "phonetic": "[르이즈스트어느스]",
-          "example_en": "resistance to cold.",
-          "example_ko": "추위에 대한 저항력.",
-          "exampleTarget": "resistance to cold.",
-          "exampleMeaning": "추위에 대한 저항력."
+          "example_en": "Exercise increases resistance to illness.",
+          "example_ko": "운동은 질병에 대한 저항력을 높인다.",
+          "exampleTarget": "Exercise increases resistance to illness.",
+          "exampleMeaning": "운동은 질병에 대한 저항력을 높인다."
         },
         {
           "id": "en_14903",
@@ -90305,14 +90305,14 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n1",
-          "meaning": "굉장한",
+          "meaning": "멋진 / 굉장한",
           "pronunciation": "[프애브유르어스]",
           "pron": "[프애브유르어스]",
           "phonetic": "[프애브유르어스]",
-          "example_en": "a fabulous sum of money.",
-          "example_ko": "엄청난 돈.",
-          "exampleTarget": "a fabulous sum of money.",
-          "exampleMeaning": "엄청난 돈."
+          "example_en": "We had a fabulous holiday in Greece.",
+          "example_ko": "우리는 그리스에서 멋진 휴가를 보냈다.",
+          "exampleTarget": "We had a fabulous holiday in Greece.",
+          "exampleMeaning": "우리는 그리스에서 멋진 휴가를 보냈다."
         },
         {
           "id": "en_14909",
@@ -90377,10 +90377,10 @@
           "pronunciation": "[스트애브]",
           "pron": "[스트애브]",
           "phonetic": "[스트애브]",
-          "example_en": "stab a person to death.",
-          "example_ko": "남을 찔러 죽이다.",
-          "exampleTarget": "stab a person to death.",
-          "exampleMeaning": "남을 찔러 죽이다."
+          "example_en": "He was stabbed in the arm during the fight.",
+          "example_ko": "그는 싸움 중에 팔을 찔렸다.",
+          "exampleTarget": "He was stabbed in the arm during the fight.",
+          "exampleMeaning": "그는 싸움 중에 팔을 찔렸다."
         },
         {
           "id": "en_14913",
@@ -90428,10 +90428,10 @@
           "pronunciation": "[드이브르어프므어느트]",
           "pron": "[드이브르어프므어느트]",
           "phonetic": "[드이브르어프므어느트]",
-          "example_en": "the development of ones talents.",
-          "example_ko": "재능을 발달시키기.",
-          "exampleTarget": "the development of ones talents.",
-          "exampleMeaning": "재능을 발달시키기."
+          "example_en": "The development of this app took a year.",
+          "example_ko": "이 앱의 개발에는 1년이 걸렸다.",
+          "exampleTarget": "The development of this app took a year.",
+          "exampleMeaning": "이 앱의 개발에는 1년이 걸렸다."
         },
         {
           "id": "en_14916",
@@ -90441,14 +90441,14 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n2",
-          "meaning": "구멍을",
+          "meaning": "찌르기 / 따끔함",
           "pronunciation": "[프르이크]",
           "pron": "[프르이크]",
           "phonetic": "[프르이크]",
-          "example_en": "feel the pricks of conscience.",
-          "example_ko": "양심의 가책을 받다.",
-          "exampleTarget": "feel the pricks of conscience.",
-          "exampleMeaning": "양심의 가책을 받다."
+          "example_en": "She felt a prick in her finger.",
+          "example_ko": "그녀는 손가락이 따끔한 것을 느꼈다.",
+          "exampleTarget": "She felt a prick in her finger.",
+          "exampleMeaning": "그녀는 손가락이 따끔한 것을 느꼈다."
         },
         {
           "id": "en_14917",
@@ -90462,10 +90462,10 @@
           "pronunciation": "[르우브어르]",
           "pron": "[르우브어르]",
           "phonetic": "[르우브어르]",
-          "example_en": "the global market.",
-          "example_ko": "세계 시장.",
-          "exampleTarget": "the global market.",
-          "exampleMeaning": "세계 시장."
+          "example_en": "Climate change is a global problem.",
+          "example_ko": "기후 변화는 전 세계적인 문제다.",
+          "exampleTarget": "Climate change is a global problem.",
+          "exampleMeaning": "기후 변화는 전 세계적인 문제다."
         },
         {
           "id": "en_14918",
@@ -90479,10 +90479,10 @@
           "pronunciation": "[쉬에어르이으]",
           "pron": "[쉬에어르이으]",
           "phonetic": "[쉬에어르이으]",
-          "example_en": "cost sharing.",
-          "example_ko": "비용의 공동 부담.",
-          "exampleTarget": "cost sharing.",
-          "exampleMeaning": "비용의 공동 부담."
+          "example_en": "Thank you for sharing your story.",
+          "example_ko": "네 이야기를 나눠줘서 고마워.",
+          "exampleTarget": "Thank you for sharing your story.",
+          "exampleMeaning": "네 이야기를 나눠줘서 고마워."
         },
         {
           "id": "en_14919",
@@ -90497,9 +90497,9 @@
           "pron": "[크르에이]",
           "phonetic": "[크르에이]",
           "example_en": "Craig always arrives at the office early.",
-          "example_ko": "크레이그은 항상 사무실에 일찍 도착합니다.",
+          "example_ko": "크레이그는 항상 사무실에 일찍 도착합니다.",
           "exampleTarget": "Craig always arrives at the office early.",
-          "exampleMeaning": "크레이그은 항상 사무실에 일찍 도착합니다."
+          "exampleMeaning": "크레이그는 항상 사무실에 일찍 도착합니다."
         },
         {
           "id": "en_14920",
@@ -90543,7 +90543,7 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n5",
-          "meaning": "노상",
+          "meaning": "끊임없이",
           "pronunciation": "[크아느스트어느트르이]",
           "pron": "[크아느스트어느트르이]",
           "phonetic": "[크아느스트어느트르이]",
@@ -90560,7 +90560,7 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n5",
-          "meaning": "노파",
+          "meaning": "할머니",
           "pronunciation": "[르애느이]",
           "pron": "[르애느이]",
           "phonetic": "[르애느이]",
@@ -90577,7 +90577,7 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n5",
-          "meaning": "꼼꼼하게",
+          "meaning": "잘 / 훌륭하게",
           "pronunciation": "[느이스르이]",
           "pron": "[느이스르이]",
           "phonetic": "[느이스르이]",
@@ -90615,10 +90615,10 @@
           "pronunciation": "[르어트이브]",
           "pron": "[르어트이브]",
           "phonetic": "[르어트이브]",
-          "example_en": "a near relative.",
-          "example_ko": "근친자.",
-          "exampleTarget": "a near relative.",
-          "exampleMeaning": "근친자."
+          "example_en": "Many relatives came to the wedding.",
+          "example_ko": "많은 친척이 결혼식에 왔다.",
+          "exampleTarget": "Many relatives came to the wedding.",
+          "exampleMeaning": "많은 친척이 결혼식에 왔다."
         },
         {
           "id": "en_14927",
@@ -90632,10 +90632,10 @@
           "pronunciation": "[스어르브이브어르]",
           "pron": "[스어르브이브어르]",
           "phonetic": "[스어르브이브어르]",
-          "example_en": "the survival of the fittest.",
-          "example_ko": "적자생존.",
-          "exampleTarget": "the survival of the fittest.",
-          "exampleMeaning": "적자생존."
+          "example_en": "The survival of the team depends on this match.",
+          "example_ko": "그 팀의 생존은 이 경기에 달려 있다.",
+          "exampleTarget": "The survival of the team depends on this match.",
+          "exampleMeaning": "그 팀의 생존은 이 경기에 달려 있다."
         },
         {
           "id": "en_14928",
@@ -90679,14 +90679,14 @@
           "level": "C1",
           "unitId": "unit_149",
           "nodeId": "en_u149_n5",
-          "meaning": "검열하다",
+          "meaning": "검토 / 서평",
           "pronunciation": "[르이브이]",
           "pron": "[르이브이]",
           "phonetic": "[르이브이]",
-          "example_en": "a book review.",
-          "example_ko": "서평.",
-          "exampleTarget": "a book review.",
-          "exampleMeaning": "서평."
+          "example_en": "I read a good review of that book.",
+          "example_ko": "나는 그 책에 대한 좋은 서평을 읽었다.",
+          "exampleTarget": "I read a good review of that book.",
+          "exampleMeaning": "나는 그 책에 대한 좋은 서평을 읽었다."
         }
       ],
       "nodes": [
@@ -90795,14 +90795,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n1",
-          "meaning": "손위의",
+          "meaning": "손위의 / 연장자",
           "pronunciation": "[르드어르]",
           "pron": "[르드어르]",
           "phonetic": "[르드어르]",
-          "example_en": "I have an elder brother.",
-          "example_ko": "형이 있다.",
-          "exampleTarget": "I have an elder brother.",
-          "exampleMeaning": "형이 있다."
+          "example_en": "She respects her elder sister.",
+          "example_ko": "그녀는 언니를 존경한다.",
+          "exampleTarget": "She respects her elder sister.",
+          "exampleMeaning": "그녀는 언니를 존경한다."
         },
         {
           "id": "en_15002",
@@ -90863,14 +90863,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n1",
-          "meaning": "암캐",
+          "meaning": "암캐들 (bitch의 복수)",
           "pronunciation": "[브이츠]",
           "pron": "[브이츠]",
           "phonetic": "[브이츠]",
-          "example_en": "a bitch wolf.",
-          "example_ko": "암늑대.",
-          "exampleTarget": "a bitch wolf.",
-          "exampleMeaning": "암늑대."
+          "example_en": "Two bitches guarded the yard.",
+          "example_ko": "두 마리의 암캐가 마당을 지키고 있었다.",
+          "exampleTarget": "Two bitches guarded the yard.",
+          "exampleMeaning": "두 마리의 암캐가 마당을 지키고 있었다."
         },
         {
           "id": "en_15006",
@@ -90880,14 +90880,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n1",
-          "meaning": "소유",
+          "meaning": "소유 / 소유물",
           "pronunciation": "[프어즈쉬어느]",
           "pron": "[프어즈쉬어느]",
           "phonetic": "[프어즈쉬어느]",
-          "example_en": "be in possession of ones senses.",
-          "example_ko": "느낌이 확실하다.",
-          "exampleTarget": "be in possession of ones senses.",
-          "exampleMeaning": "느낌이 확실하다."
+          "example_en": "This house is in my possession.",
+          "example_ko": "이 집은 내 소유다.",
+          "exampleTarget": "This house is in my possession.",
+          "exampleMeaning": "이 집은 내 소유다."
         },
         {
           "id": "en_15007",
@@ -90948,14 +90948,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n1",
-          "meaning": "언제",
+          "meaning": "인질",
           "pronunciation": "[흐아스트이즈]",
           "pron": "[흐아스트이즈]",
           "phonetic": "[흐아스트이즈]",
-          "example_en": "release hostage.",
-          "example_ko": "인질을 석방하다.",
-          "exampleTarget": "release hostage.",
-          "exampleMeaning": "인질을 석방하다."
+          "example_en": "The police rescued the hostage safely.",
+          "example_ko": "경찰은 인질을 안전하게 구출했다.",
+          "exampleTarget": "The police rescued the hostage safely.",
+          "exampleMeaning": "경찰은 인질을 안전하게 구출했다."
         },
         {
           "id": "en_15011",
@@ -90969,10 +90969,10 @@
           "pronunciation": "[프오르느]",
           "pron": "[프오르느]",
           "phonetic": "[프오르느]",
-          "example_en": "a porn shop.",
-          "example_ko": "포르노 숍.",
-          "exampleTarget": "a porn shop.",
-          "exampleMeaning": "포르노 숍."
+          "example_en": "That website contains porn.",
+          "example_ko": "그 웹사이트에는 포르노가 있다.",
+          "exampleTarget": "That website contains porn.",
+          "exampleMeaning": "그 웹사이트에는 포르노가 있다."
         },
         {
           "id": "en_15012",
@@ -90982,7 +90982,7 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n2",
-          "meaning": "미국",
+          "meaning": "마이애미",
           "pronunciation": "[므아이애므이]",
           "pron": "[므아이애므이]",
           "phonetic": "[므아이애므이]",
@@ -91016,14 +91016,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n2",
-          "meaning": "방문자",
+          "meaning": "방문객들",
           "pronunciation": "[브즈이트어르]",
           "pron": "[브즈이트어르]",
           "phonetic": "[브즈이트어르]",
-          "example_en": "visitors at a hotel.",
-          "example_ko": "호텔의 숙박객.",
-          "exampleTarget": "visitors at a hotel.",
-          "exampleMeaning": "호텔의 숙박객."
+          "example_en": "The museum had many visitors today.",
+          "example_ko": "그 박물관에는 오늘 방문객이 많았다.",
+          "exampleTarget": "The museum had many visitors today.",
+          "exampleMeaning": "그 박물관에는 오늘 방문객이 많았다."
         },
         {
           "id": "en_15015",
@@ -91071,10 +91071,10 @@
           "pronunciation": "[스트이]",
           "pron": "[스트이]",
           "phonetic": "[스트이]",
-          "example_en": "the capital city.",
-          "example_ko": "수도.",
-          "exampleTarget": "the capital city.",
-          "exampleMeaning": "수도."
+          "example_en": "This is one of the largest cities in Spain.",
+          "example_ko": "이곳은 스페인에서 가장 큰 도시 중 하나다.",
+          "exampleTarget": "This is one of the largest cities in Spain.",
+          "exampleMeaning": "이곳은 스페인에서 가장 큰 도시 중 하나다."
         },
         {
           "id": "en_15018",
@@ -91084,14 +91084,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n2",
-          "meaning": "원인이",
+          "meaning": "일으키는 / 원인이 되는",
           "pronunciation": "[크오즈]",
           "pron": "[크오즈]",
           "phonetic": "[크오즈]",
-          "example_en": "cause and effect.",
-          "example_ko": "원인과 결과 인과.",
-          "exampleTarget": "cause and effect.",
-          "exampleMeaning": "원인과 결과 인과."
+          "example_en": "The heavy rain is causing traffic problems.",
+          "example_ko": "폭우가 교통 문제를 일으키고 있다.",
+          "exampleTarget": "The heavy rain is causing traffic problems.",
+          "exampleMeaning": "폭우가 교통 문제를 일으키고 있다."
         },
         {
           "id": "en_15019",
@@ -91101,7 +91101,7 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n2",
-          "meaning": "좋은",
+          "meaning": "쿵쿵 두드리는",
           "pronunciation": "[브애으이으]",
           "pron": "[브애으이으]",
           "phonetic": "[브애으이으]",
@@ -91122,10 +91122,10 @@
           "pronunciation": "[honeymoon]",
           "pron": "[honeymoon]",
           "phonetic": "[honeymoon]",
-          "example_en": "a popular honeymoon resort.",
-          "example_ko": "인기 있는 신혼 여행지.",
-          "exampleTarget": "a popular honeymoon resort.",
-          "exampleMeaning": "인기 있는 신혼 여행지."
+          "example_en": "They spent their honeymoon in Italy.",
+          "example_ko": "그들은 이탈리아에서 신혼여행을 보냈다.",
+          "exampleTarget": "They spent their honeymoon in Italy.",
+          "exampleMeaning": "그들은 이탈리아에서 신혼여행을 보냈다."
         },
         {
           "id": "en_15021",
@@ -91156,10 +91156,10 @@
           "pronunciation": "[크르트이크어르]",
           "pron": "[크르트이크어르]",
           "phonetic": "[크르트이크어르]",
-          "example_en": "a critical opinion.",
-          "example_ko": "비판적 의견.",
-          "exampleTarget": "a critical opinion.",
-          "exampleMeaning": "비판적 의견."
+          "example_en": "This is a critical moment for the company.",
+          "example_ko": "지금은 회사에 결정적인 순간이다.",
+          "exampleTarget": "This is a critical moment for the company.",
+          "exampleMeaning": "지금은 회사에 결정적인 순간이다."
         },
         {
           "id": "en_15023",
@@ -91169,14 +91169,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n5",
-          "meaning": "창조하다",
+          "meaning": "창조하는 / 만드는",
           "pronunciation": "[크르이이트]",
           "pron": "[크르이이트]",
           "phonetic": "[크르이이트]",
-          "example_en": "God created man.",
-          "example_ko": "신은 인간을 창조했다.",
-          "exampleTarget": "God created man.",
-          "exampleMeaning": "신은 인간을 창조했다."
+          "example_en": "She is creating a new website.",
+          "example_ko": "그녀는 새 웹사이트를 만들고 있다.",
+          "exampleTarget": "She is creating a new website.",
+          "exampleMeaning": "그녀는 새 웹사이트를 만들고 있다."
         },
         {
           "id": "en_15024",
@@ -91220,14 +91220,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n5",
-          "meaning": "신앙",
+          "meaning": "증언",
           "pronunciation": "[트스트어므우느이]",
           "pron": "[트스트어므우느이]",
           "phonetic": "[트스트어므우느이]",
-          "example_en": "call a person in testimony.",
-          "example_ko": "남을 증인으로 내세우다.",
-          "exampleTarget": "call a person in testimony.",
-          "exampleMeaning": "남을 증인으로 내세우다."
+          "example_en": "Her testimony helped the police.",
+          "example_ko": "그녀의 증언은 경찰에 도움이 되었다.",
+          "exampleTarget": "Her testimony helped the police.",
+          "exampleMeaning": "그녀의 증언은 경찰에 도움이 되었다."
         },
         {
           "id": "en_15027",
@@ -91237,14 +91237,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n5",
-          "meaning": "인도인",
+          "meaning": "인도인들 / 인디언",
           "pronunciation": "[느드이어느]",
           "pron": "[느드이어느]",
           "phonetic": "[느드이어느]",
-          "example_en": "Indian philosophy.",
-          "example_ko": "인도 철학.",
-          "exampleTarget": "Indian philosophy.",
-          "exampleMeaning": "인도 철학."
+          "example_en": "Many Indians work in the technology sector.",
+          "example_ko": "많은 인도인들이 기술 분야에서 일한다.",
+          "exampleTarget": "Many Indians work in the technology sector.",
+          "exampleMeaning": "많은 인도인들이 기술 분야에서 일한다."
         },
         {
           "id": "en_15028",
@@ -91254,14 +91254,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n5",
-          "meaning": "거간",
+          "meaning": "위임 / 수수료",
           "pronunciation": "[크어므쉬어느]",
           "pron": "[크어므쉬어느]",
           "phonetic": "[크어므쉬어느]",
-          "example_en": "give the commission of authority to a person.",
-          "example_ko": "남에게 권한을 위임하다.",
-          "exampleTarget": "give the commission of authority to a person.",
-          "exampleMeaning": "남에게 권한을 위임하다."
+          "example_en": "The artist received a commission for a painting.",
+          "example_ko": "그 화가는 그림 주문을 받았다.",
+          "exampleTarget": "The artist received a commission for a painting.",
+          "exampleMeaning": "그 화가는 그림 주문을 받았다."
         },
         {
           "id": "en_15029",
@@ -91288,14 +91288,14 @@
           "level": "C1",
           "unitId": "unit_150",
           "nodeId": "en_u150_n5",
-          "meaning": "협잡",
+          "meaning": "사기",
           "pronunciation": "[프르오드]",
           "pron": "[프르오드]",
           "phonetic": "[프르오드]",
-          "example_en": "a pious fraud.",
-          "example_ko": "선의의 속임수 방편상의 거짓말.",
-          "exampleTarget": "a pious fraud.",
-          "exampleMeaning": "선의의 속임수 방편상의 거짓말."
+          "example_en": "He was arrested for bank fraud.",
+          "example_ko": "그는 은행 사기로 체포되었다.",
+          "exampleTarget": "He was arrested for bank fraud.",
+          "exampleMeaning": "그는 은행 사기로 체포되었다."
         }
       ],
       "nodes": [
@@ -91404,14 +91404,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "흔쾌히",
+          "meaning": "행복하게",
           "pronunciation": "[흐애프이르이]",
           "pron": "[흐애프이르이]",
           "phonetic": "[흐애프이르이]",
-          "example_en": "play happily.",
-          "example_ko": "즐겁게 놀다.",
-          "exampleTarget": "play happily.",
-          "exampleMeaning": "즐겁게 놀다."
+          "example_en": "The children are playing happily in the garden.",
+          "example_ko": "아이들이 정원에서 행복하게 놀고 있다.",
+          "exampleTarget": "The children are playing happily in the garden.",
+          "exampleMeaning": "아이들이 정원에서 행복하게 놀고 있다."
         },
         {
           "id": "en_15102",
@@ -91421,14 +91421,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "한바탕",
+          "meaning": "한바탕 / 시합",
           "pronunciation": "[브아우트]",
           "pron": "[브아우트]",
           "phonetic": "[브아우트]",
-          "example_en": "a boxing bout.",
-          "example_ko": "권투 시합.",
-          "exampleTarget": "a boxing bout.",
-          "exampleMeaning": "권투 시합."
+          "example_en": "He had a long bout of illness.",
+          "example_ko": "그는 오랜 병을 앓았다.",
+          "exampleTarget": "He had a long bout of illness.",
+          "exampleMeaning": "그는 오랜 병을 앓았다."
         },
         {
           "id": "en_15103",
@@ -91438,14 +91438,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "덮는",
+          "meaning": "덮는 / 덮개",
           "pronunciation": "[크어브어르이으]",
           "pron": "[크어브어르이으]",
           "phonetic": "[크어브어르이으]",
-          "example_en": "a covering for a chair.",
-          "example_ko": "의자 덮개.",
-          "exampleTarget": "a covering for a chair.",
-          "exampleMeaning": "의자 덮개."
+          "example_en": "Snow is covering the whole field.",
+          "example_ko": "눈이 들판 전체를 덮고 있다.",
+          "exampleTarget": "Snow is covering the whole field.",
+          "exampleMeaning": "눈이 들판 전체를 덮고 있다."
         },
         {
           "id": "en_15104",
@@ -91472,14 +91472,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "대인",
+          "meaning": "관계들",
           "pronunciation": "[relationships]",
           "pron": "[relationships]",
           "phonetic": "[relationships]",
-          "example_en": "the relationship between management and workers.",
-          "example_ko": "노사관계.",
-          "exampleTarget": "the relationship between management and workers.",
-          "exampleMeaning": "노사관계."
+          "example_en": "Good relationships make life easier.",
+          "example_ko": "좋은 관계는 삶을 더 쉽게 만든다.",
+          "exampleTarget": "Good relationships make life easier.",
+          "exampleMeaning": "좋은 관계는 삶을 더 쉽게 만든다."
         },
         {
           "id": "en_15106",
@@ -91489,14 +91489,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "경영자측",
+          "meaning": "경영 / 관리",
           "pronunciation": "[므애느이즈므어느트]",
           "pron": "[므애느이즈므어느트]",
           "phonetic": "[므애느이즈므어느트]",
-          "example_en": "the efficient management of a boat.",
-          "example_ko": "보트의 솜씨 있는 조작.",
-          "exampleTarget": "the efficient management of a boat.",
-          "exampleMeaning": "보트의 솜씨 있는 조작."
+          "example_en": "She studied business management at university.",
+          "example_ko": "그녀는 대학에서 경영학을 공부했다.",
+          "exampleTarget": "She studied business management at university.",
+          "exampleMeaning": "그녀는 대학에서 경영학을 공부했다."
         },
         {
           "id": "en_15107",
@@ -91506,14 +91506,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "배정",
+          "meaning": "과제 / 임무",
           "pronunciation": "[어스이느므어느트]",
           "pron": "[어스이느므어느트]",
           "phonetic": "[어스이느므어느트]",
-          "example_en": "do a history assignment.",
-          "example_ko": "역사 숙제를 하다.",
-          "exampleTarget": "do a history assignment.",
-          "exampleMeaning": "역사 숙제를 하다."
+          "example_en": "I finished my homework assignment early.",
+          "example_ko": "나는 숙제를 일찍 끝냈다.",
+          "exampleTarget": "I finished my homework assignment early.",
+          "exampleMeaning": "나는 숙제를 일찍 끝냈다."
         },
         {
           "id": "en_15108",
@@ -91527,10 +91527,10 @@
           "pronunciation": "[크애츠이으]",
           "pron": "[크애츠이으]",
           "phonetic": "[크애츠이으]",
-          "example_en": "Yawning is catching.",
-          "example_ko": "하품은 전염성이 있다.",
-          "exampleTarget": "Yawning is catching.",
-          "exampleMeaning": "하품은 전염성이 있다."
+          "example_en": "He is catching the ball with one hand.",
+          "example_ko": "그는 한 손으로 공을 잡고 있다.",
+          "exampleTarget": "He is catching the ball with one hand.",
+          "exampleMeaning": "그는 한 손으로 공을 잡고 있다."
         },
         {
           "id": "en_15109",
@@ -91557,13 +91557,13 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n1",
-          "meaning": "not의",
+          "meaning": "~하지 마라 (do not의 축약)",
           "pronunciation": "[드오느트]",
           "pron": "[드오느트]",
           "phonetic": "[드오느트]",
-          "example_en": "Please dont forget to lock the door.",
+          "example_en": "Please don't forget to lock the door.",
           "example_ko": "문 잠그는 것을 절대 잊지 마세요.",
-          "exampleTarget": "Please dont forget to lock the door.",
+          "exampleTarget": "Please don't forget to lock the door.",
           "exampleMeaning": "문 잠그는 것을 절대 잊지 마세요."
         },
         {
@@ -91646,10 +91646,10 @@
           "pronunciation": "[브르드이으]",
           "pron": "[브르드이으]",
           "phonetic": "[브르드이으]",
-          "example_en": "a wooden building.",
-          "example_ko": "목조 건물.",
-          "exampleTarget": "a wooden building.",
-          "exampleMeaning": "목조 건물."
+          "example_en": "The old buildings in the center are beautiful.",
+          "example_ko": "중심가의 오래된 건물들이 아름답다.",
+          "exampleTarget": "The old buildings in the center are beautiful.",
+          "exampleMeaning": "중심가의 오래된 건물들이 아름답다."
         },
         {
           "id": "en_15116",
@@ -91676,14 +91676,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n2",
-          "meaning": "두드러진",
+          "meaning": "놀라운 / 주목할 만한",
           "pronunciation": "[르이므아르크어브르]",
           "pron": "[르이므아르크어브르]",
           "phonetic": "[르이므아르크어브르]",
-          "example_en": "a remarkable memory.",
-          "example_ko": "굉장한 기억력.",
-          "exampleTarget": "a remarkable memory.",
-          "exampleMeaning": "굉장한 기억력."
+          "example_en": "She has a remarkable talent for music.",
+          "example_ko": "그녀는 음악에 놀라운 재능이 있다.",
+          "exampleTarget": "She has a remarkable talent for music.",
+          "exampleMeaning": "그녀는 음악에 놀라운 재능이 있다."
         },
         {
           "id": "en_15118",
@@ -91697,10 +91697,10 @@
           "pronunciation": "[트르애느스프어르]",
           "pron": "[트르애느스프어르]",
           "phonetic": "[트르애느스프어르]",
-          "example_en": "be transferred to a new post.",
-          "example_ko": "새 지위로 전임되다.",
-          "exampleTarget": "be transferred to a new post.",
-          "exampleMeaning": "새 지위로 전임되다."
+          "example_en": "He was transferred to another department.",
+          "example_ko": "그는 다른 부서로 옮겨졌다.",
+          "exampleTarget": "He was transferred to another department.",
+          "exampleMeaning": "그는 다른 부서로 옮겨졌다."
         },
         {
           "id": "en_15119",
@@ -91710,14 +91710,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n2",
-          "meaning": "빼낸",
+          "meaning": "그려진 / 끌린 (draw의 과거분사)",
           "pronunciation": "[드르오느]",
           "pron": "[드르오느]",
           "phonetic": "[드르오느]",
-          "example_en": "a face drawn with pain.",
-          "example_ko": "통증으로 일그러진 얼굴.",
-          "exampleTarget": "a face drawn with pain.",
-          "exampleMeaning": "통증으로 일그러진 얼굴."
+          "example_en": "The curtains were drawn all afternoon.",
+          "example_ko": "커튼은 오후 내내 쳐져 있었다.",
+          "exampleTarget": "The curtains were drawn all afternoon.",
+          "exampleMeaning": "커튼은 오후 내내 쳐져 있었다."
         },
         {
           "id": "en_15120",
@@ -91727,7 +91727,7 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n2",
-          "meaning": "훌륭한",
+          "meaning": "박새들 / 가슴 (속어)",
           "pronunciation": "[트이트스]",
           "pron": "[트이트스]",
           "phonetic": "[트이트스]",
@@ -91748,10 +91748,10 @@
           "pronunciation": "[크르이크]",
           "pron": "[크르이크]",
           "phonetic": "[크르이크]",
-          "example_en": "I fired till the revolver went click.",
-          "example_ko": "권총이 찰깍할 때까지 쏘아댔다.",
-          "exampleTarget": "I fired till the revolver went click.",
-          "exampleMeaning": "권총이 찰깍할 때까지 쏘아댔다."
+          "example_en": "He kept clicking the pen during the meeting.",
+          "example_ko": "그는 회의 중에 계속 펜을 딸깍거렸다.",
+          "exampleTarget": "He kept clicking the pen during the meeting.",
+          "exampleMeaning": "그는 회의 중에 계속 펜을 딸깍거렸다."
         },
         {
           "id": "en_15122",
@@ -91765,10 +91765,10 @@
           "pronunciation": "[이므프르오이이]",
           "pron": "[이므프르오이이]",
           "phonetic": "[이므프르오이이]",
-          "example_en": "hire an employee.",
-          "example_ko": "종업원을 고용하다.",
-          "exampleTarget": "hire an employee.",
-          "exampleMeaning": "종업원을 고용하다."
+          "example_en": "The company has fifty employees.",
+          "example_ko": "그 회사에는 직원이 50명 있다.",
+          "exampleTarget": "The company has fifty employees.",
+          "exampleMeaning": "그 회사에는 직원이 50명 있다."
         },
         {
           "id": "en_15123",
@@ -91795,14 +91795,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n5",
-          "meaning": "소다",
+          "meaning": "탄산음료 / 소다",
           "pronunciation": "[스우드어]",
           "pron": "[스우드어]",
           "phonetic": "[스우드어]",
-          "example_en": "baking soda.",
-          "example_ko": "중조.",
-          "exampleTarget": "baking soda.",
-          "exampleMeaning": "중조."
+          "example_en": "I would like a cold soda, please.",
+          "example_ko": "시원한 탄산음료 한 잔 주세요.",
+          "exampleTarget": "I would like a cold soda, please.",
+          "exampleMeaning": "시원한 탄산음료 한 잔 주세요."
         },
         {
           "id": "en_15125",
@@ -91812,7 +91812,7 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n5",
-          "meaning": "갈보",
+          "meaning": "문란한 여자 (비속어)",
           "pronunciation": "[스르어트]",
           "pron": "[스르어트]",
           "phonetic": "[스르어트]",
@@ -91829,14 +91829,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n5",
-          "meaning": "어찌나",
+          "meaning": "몹시 / 지독히",
           "pronunciation": "[오프어르이]",
           "pron": "[오프어르이]",
           "phonetic": "[오프어르이]",
-          "example_en": "Shes an awfully nice person.",
-          "example_ko": "그녀는 아주 멋있다.",
-          "exampleTarget": "Shes an awfully nice person.",
-          "exampleMeaning": "그녀는 아주 멋있다."
+          "example_en": "She's an awfully nice person.",
+          "example_ko": "그녀는 아주 좋은 사람이다.",
+          "exampleTarget": "She's an awfully nice person.",
+          "exampleMeaning": "그녀는 아주 좋은 사람이다."
         },
         {
           "id": "en_15127",
@@ -91863,14 +91863,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n5",
-          "meaning": "같지",
+          "meaning": "다르게",
           "pronunciation": "[드프어르어느트르이]",
           "pron": "[드프어르어느트르이]",
           "phonetic": "[드프어르어느트르이]",
-          "example_en": "differently abled.",
-          "example_ko": "다른 능력을 가진.",
-          "exampleTarget": "differently abled.",
-          "exampleMeaning": "다른 능력을 가진."
+          "example_en": "The two brothers think very differently.",
+          "example_ko": "그 두 형제는 아주 다르게 생각한다.",
+          "exampleTarget": "The two brothers think very differently.",
+          "exampleMeaning": "그 두 형제는 아주 다르게 생각한다."
         },
         {
           "id": "en_15129",
@@ -91880,14 +91880,14 @@
           "level": "C1",
           "unitId": "unit_151",
           "nodeId": "en_u151_n5",
-          "meaning": "지도부",
+          "meaning": "지도자들",
           "pronunciation": "[르드어르]",
           "pron": "[르드어르]",
           "phonetic": "[르드어르]",
-          "example_en": "the leader of a party.",
-          "example_ko": "정당의 당수.",
-          "exampleTarget": "the leader of a party.",
-          "exampleMeaning": "정당의 당수."
+          "example_en": "World leaders met in Paris.",
+          "example_ko": "세계 지도자들이 파리에서 만났다.",
+          "exampleTarget": "World leaders met in Paris.",
+          "exampleMeaning": "세계 지도자들이 파리에서 만났다."
         },
         {
           "id": "en_15130",
@@ -92013,14 +92013,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n1",
-          "meaning": "표출",
+          "meaning": "표현",
           "pronunciation": "[이크스프르쉬어느]",
           "pron": "[이크스프르쉬어느]",
           "phonetic": "[이크스프르쉬어느]",
-          "example_en": "freedom of expression.",
-          "example_ko": "표현의 자유.",
-          "exampleTarget": "freedom of expression.",
-          "exampleMeaning": "표현의 자유."
+          "example_en": "His face had a strange expression.",
+          "example_ko": "그의 얼굴에는 이상한 표정이 있었다.",
+          "exampleTarget": "His face had a strange expression.",
+          "exampleMeaning": "그의 얼굴에는 이상한 표정이 있었다."
         },
         {
           "id": "en_15202",
@@ -92030,7 +92030,7 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n1",
-          "meaning": "경상",
+          "meaning": "현재",
           "pronunciation": "[크어르어느트르이]",
           "pron": "[크어르어느트르이]",
           "phonetic": "[크어르어느트르이]",
@@ -92047,14 +92047,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n1",
-          "meaning": "옥좌",
+          "meaning": "왕좌",
           "pronunciation": "[스르오느]",
           "pron": "[스르오느]",
           "phonetic": "[스르오느]",
-          "example_en": "orders from the throne.",
-          "example_ko": "왕명 칙명.",
-          "exampleTarget": "orders from the throne.",
-          "exampleMeaning": "왕명 칙명."
+          "example_en": "The king sat on the throne.",
+          "example_ko": "왕이 왕좌에 앉았다.",
+          "exampleTarget": "The king sat on the throne.",
+          "exampleMeaning": "왕이 왕좌에 앉았다."
         },
         {
           "id": "en_15204",
@@ -92064,14 +92064,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n1",
-          "meaning": "용서",
+          "meaning": "치명적인",
           "pronunciation": "[드드르이]",
           "pron": "[드드르이]",
           "phonetic": "[드드르이]",
-          "example_en": "a deadly wound.",
-          "example_ko": "치명상.",
-          "exampleTarget": "a deadly wound.",
-          "exampleMeaning": "치명상."
+          "example_en": "The snake's bite can be deadly.",
+          "example_ko": "그 뱀의 물림은 치명적일 수 있다.",
+          "exampleTarget": "The snake's bite can be deadly.",
+          "exampleMeaning": "그 뱀의 물림은 치명적일 수 있다."
         },
         {
           "id": "en_15205",
@@ -92085,10 +92085,10 @@
           "pronunciation": "[스느츠어르이]",
           "pron": "[스느츠어르이]",
           "phonetic": "[스느츠어르이]",
-          "example_en": "a quarter of a century4.",
-          "example_ko": "반세기.",
-          "exampleTarget": "a quarter of a century4.",
-          "exampleMeaning": "반세기."
+          "example_en": "The castle has stood for centuries.",
+          "example_ko": "그 성은 수세기 동안 서 있었다.",
+          "exampleTarget": "The castle has stood for centuries.",
+          "exampleMeaning": "그 성은 수세기 동안 서 있었다."
         },
         {
           "id": "en_15206",
@@ -92119,10 +92119,10 @@
           "pronunciation": "[프우이트르이]",
           "pron": "[프우이트르이]",
           "phonetic": "[프우이트르이]",
-          "example_en": "Wordsworths poetry.",
-          "example_ko": "워즈워스의 시.",
-          "exampleTarget": "Wordsworths poetry.",
-          "exampleMeaning": "워즈워스의 시."
+          "example_en": "She writes poetry in her free time.",
+          "example_ko": "그녀는 여가 시간에 시를 쓴다.",
+          "exampleTarget": "She writes poetry in her free time.",
+          "exampleMeaning": "그녀는 여가 시간에 시를 쓴다."
         },
         {
           "id": "en_15208",
@@ -92132,14 +92132,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n1",
-          "meaning": "무뚝뚝하게",
+          "meaning": "곧 / 잠시 후",
           "pronunciation": "[쉬오르트르이]",
           "pron": "[쉬오르트르이]",
           "phonetic": "[쉬오르트르이]",
-          "example_en": "shortly after his arrival in Paris.",
-          "example_ko": "그가 파리에 도착하자 바로.",
-          "exampleTarget": "shortly after his arrival in Paris.",
-          "exampleMeaning": "그가 파리에 도착하자 바로."
+          "example_en": "She will arrive shortly.",
+          "example_ko": "그녀는 곧 도착할 것이다.",
+          "exampleTarget": "She will arrive shortly.",
+          "exampleMeaning": "그녀는 곧 도착할 것이다."
         },
         {
           "id": "en_15209",
@@ -92153,10 +92153,10 @@
           "pronunciation": "[fingerprints]",
           "pron": "[fingerprints]",
           "phonetic": "[fingerprints]",
-          "example_en": "leave fingerprints.",
-          "example_ko": "지문을 남기다.",
-          "exampleTarget": "leave fingerprints.",
-          "exampleMeaning": "지문을 남기다."
+          "example_en": "The police found fingerprints on the glass.",
+          "example_ko": "경찰은 유리잔에서 지문을 발견했다.",
+          "exampleTarget": "The police found fingerprints on the glass.",
+          "exampleMeaning": "경찰은 유리잔에서 지문을 발견했다."
         },
         {
           "id": "en_15210",
@@ -92183,14 +92183,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "구월",
+          "meaning": "9월",
           "pronunciation": "[스에프트므브어르]",
           "pron": "[스에프트므브어르]",
           "phonetic": "[스에프트므브어르]",
           "example_en": "Our school semester begins in early September.",
-          "example_ko": "우리 학교 새 학기는 구월 초에 시작합니다.",
+          "example_ko": "우리 학교 새 학기는 9월 초에 시작한다.",
           "exampleTarget": "Our school semester begins in early September.",
-          "exampleMeaning": "우리 학교 새 학기는 구월 초에 시작합니다."
+          "exampleMeaning": "우리 학교 새 학기는 9월 초에 시작한다."
         },
         {
           "id": "en_15212",
@@ -92200,14 +92200,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "곡두",
+          "meaning": "외모 / 등장",
           "pronunciation": "[어프어르어느스]",
           "pron": "[어프어르어느스]",
           "phonetic": "[어프어르어느스]",
-          "example_en": "make several television appearances.",
-          "example_ko": "텔레비전에 출연하다.",
-          "exampleTarget": "make several television appearances.",
-          "exampleMeaning": "텔레비전에 출연하다."
+          "example_en": "She made a brief appearance on stage.",
+          "example_ko": "그녀는 무대에 잠깐 등장했다.",
+          "exampleTarget": "She made a brief appearance on stage.",
+          "exampleMeaning": "그녀는 무대에 잠깐 등장했다."
         },
         {
           "id": "en_15213",
@@ -92221,10 +92221,10 @@
           "pronunciation": "[므이즈이크어르]",
           "pron": "[므이즈이크어르]",
           "phonetic": "[므이즈이크어르]",
-          "example_en": "a musical composer.",
-          "example_ko": "작곡가.",
-          "exampleTarget": "a musical composer.",
-          "exampleMeaning": "작곡가."
+          "example_en": "We watched a wonderful musical last night.",
+          "example_ko": "우리는 어젯밤 멋진 뮤지컬을 봤다.",
+          "exampleTarget": "We watched a wonderful musical last night.",
+          "exampleMeaning": "우리는 어젯밤 멋진 뮤지컬을 봤다."
         },
         {
           "id": "en_15214",
@@ -92268,14 +92268,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "교신",
+          "meaning": "의사소통 / 통신",
           "pronunciation": "[크어므이느어크이쉬어느]",
           "pron": "[크어므이느어크이쉬어느]",
           "phonetic": "[크어므이느어크이쉬어느]",
-          "example_en": "mass communications media.",
-          "example_ko": "매스커뮤니케이션 매스컴.",
-          "exampleTarget": "mass communications media.",
-          "exampleMeaning": "매스커뮤니케이션 매스컴."
+          "example_en": "Good communication is important in a team.",
+          "example_ko": "좋은 의사소통은 팀에서 중요하다.",
+          "exampleTarget": "Good communication is important in a team.",
+          "exampleMeaning": "좋은 의사소통은 팀에서 중요하다."
         },
         {
           "id": "en_15217",
@@ -92285,14 +92285,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "급부",
+          "meaning": "지불 / 결제",
           "pronunciation": "[프이므어느트]",
           "pron": "[프이므어느트]",
           "phonetic": "[프이므어느트]",
-          "example_en": "payment on acceptance.",
-          "example_ko": "인수 지급.",
-          "exampleTarget": "payment on acceptance.",
-          "exampleMeaning": "인수 지급."
+          "example_en": "We received your payment this morning.",
+          "example_ko": "오늘 아침 당신의 결제를 받았습니다.",
+          "exampleTarget": "We received your payment this morning.",
+          "exampleMeaning": "오늘 아침 당신의 결제를 받았습니다."
         },
         {
           "id": "en_15218",
@@ -92302,7 +92302,7 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "기록·서류의",
+          "meaning": "서류 작업",
           "pronunciation": "[프이프어르우어르크]",
           "pron": "[프이프어르우어르크]",
           "phonetic": "[프이프어르우어르크]",
@@ -92319,14 +92319,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "러시아의",
+          "meaning": "러시아인들",
           "pronunciation": "[르어쉬어느]",
           "pron": "[르어쉬어느]",
           "phonetic": "[르어쉬어느]",
-          "example_en": "Russian dancing.",
-          "example_ko": "러시아 무용.",
-          "exampleTarget": "Russian dancing.",
-          "exampleMeaning": "러시아 무용."
+          "example_en": "Many Russians visit Spain in summer.",
+          "example_ko": "많은 러시아인들이 여름에 스페인을 방문한다.",
+          "exampleTarget": "Many Russians visit Spain in summer.",
+          "exampleMeaning": "많은 러시아인들이 여름에 스페인을 방문한다."
         },
         {
           "id": "en_15220",
@@ -92336,14 +92336,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n2",
-          "meaning": "배우",
+          "meaning": "배우들",
           "pronunciation": "[애크트어르]",
           "pron": "[애크트어르]",
           "phonetic": "[애크트어르]",
-          "example_en": "a film actor.",
-          "example_ko": "영화 배우.",
-          "exampleTarget": "a film actor.",
-          "exampleMeaning": "영화 배우."
+          "example_en": "The actors are rehearsing for the play.",
+          "example_ko": "배우들이 연극을 연습하고 있다.",
+          "exampleTarget": "The actors are rehearsing for the play.",
+          "exampleMeaning": "배우들이 연극을 연습하고 있다."
         },
         {
           "id": "en_15221",
@@ -92357,10 +92357,10 @@
           "pronunciation": "[므애즈이크어르]",
           "pron": "[므애즈이크어르]",
           "phonetic": "[므애즈이크어르]",
-          "example_en": "that magical evening.",
-          "example_ko": "저 꿈처럼 멋진 밤.",
-          "exampleTarget": "that magical evening.",
-          "exampleMeaning": "저 꿈처럼 멋진 밤."
+          "example_en": "The forest looked magical in the snow.",
+          "example_ko": "눈이 덮인 숲은 마법처럼 보였다.",
+          "exampleTarget": "The forest looked magical in the snow.",
+          "exampleMeaning": "눈이 덮인 숲은 마법처럼 보였다."
         },
         {
           "id": "en_15222",
@@ -92374,10 +92374,10 @@
           "pronunciation": "[므애드느이스]",
           "pron": "[므애드느이스]",
           "phonetic": "[므애드느이스]",
-          "example_en": "feign madness.",
-          "example_ko": "미친 척하다.",
-          "exampleTarget": "feign madness.",
-          "exampleMeaning": "미친 척하다."
+          "example_en": "It was madness to drive in that storm.",
+          "example_ko": "그 폭풍 속에서 운전하는 것은 미친 짓이었다.",
+          "exampleTarget": "It was madness to drive in that storm.",
+          "exampleMeaning": "그 폭풍 속에서 운전하는 것은 미친 짓이었다."
         },
         {
           "id": "en_15223",
@@ -92387,14 +92387,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n5",
-          "meaning": "명예훼손",
+          "meaning": "부상 / 상해",
           "pronunciation": "[느즈어르이]",
           "pron": "[느즈어르이]",
           "phonetic": "[느즈어르이]",
-          "example_en": "internal injuries.",
-          "example_ko": "내상.",
-          "exampleTarget": "internal injuries.",
-          "exampleMeaning": "내상."
+          "example_en": "He suffered a knee injury during the match.",
+          "example_ko": "그는 경기 중에 무릎 부상을 입었다.",
+          "exampleTarget": "He suffered a knee injury during the match.",
+          "exampleMeaning": "그는 경기 중에 무릎 부상을 입었다."
         },
         {
           "id": "en_15224",
@@ -92408,10 +92408,10 @@
           "pronunciation": "[르이스이으]",
           "pron": "[르이스이으]",
           "phonetic": "[르이스이으]",
-          "example_en": "motor racing.",
-          "example_ko": "자동차 경주.",
-          "exampleTarget": "motor racing.",
-          "exampleMeaning": "자동차 경주."
+          "example_en": "He enjoys watching motor racing.",
+          "example_ko": "그는 자동차 경주 보는 것을 즐긴다.",
+          "exampleTarget": "He enjoys watching motor racing.",
+          "exampleMeaning": "그는 자동차 경주 보는 것을 즐긴다."
         },
         {
           "id": "en_15225",
@@ -92425,10 +92425,10 @@
           "pronunciation": "[프르즈이으]",
           "pron": "[프르즈이으]",
           "phonetic": "[프르즈이으]",
-          "example_en": "freezing rain.",
-          "example_ko": "착빙성 비.",
-          "exampleTarget": "freezing rain.",
-          "exampleMeaning": "착빙성 비."
+          "example_en": "It is freezing outside today.",
+          "example_ko": "오늘 밖은 몹시 춥다.",
+          "exampleTarget": "It is freezing outside today.",
+          "exampleMeaning": "오늘 밖은 몹시 춥다."
         },
         {
           "id": "en_15226",
@@ -92472,14 +92472,14 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n5",
-          "meaning": "파운드",
+          "meaning": "파운드 / 때리다",
           "pronunciation": "[프아우느드]",
           "pron": "[프아우느드]",
           "phonetic": "[프아우느드]",
-          "example_en": "pound an opponent with ridicule.",
-          "example_ko": "적에게 조소를 퍼붓다.",
-          "exampleTarget": "pound an opponent with ridicule.",
-          "exampleMeaning": "적에게 조소를 퍼붓다."
+          "example_en": "He bought a pound of coffee beans.",
+          "example_ko": "그는 커피 원두 1파운드를 샀다.",
+          "exampleTarget": "He bought a pound of coffee beans.",
+          "exampleMeaning": "그는 커피 원두 1파운드를 샀다."
         },
         {
           "id": "en_15229",
@@ -92489,7 +92489,7 @@
           "level": "C1",
           "unitId": "unit_152",
           "nodeId": "en_u152_n5",
-          "meaning": "자동차",
+          "meaning": "모텔",
           "pronunciation": "[므오트르]",
           "pron": "[므오트르]",
           "phonetic": "[므오트르]",
@@ -92622,14 +92622,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n1",
-          "meaning": "반쯤",
+          "meaning": "중간쯤에",
           "pronunciation": "[halfway]",
           "pron": "[halfway]",
           "phonetic": "[halfway]",
-          "example_en": "a city halfway between Seoul and Busan.",
-          "example_ko": "서울과 부산 중간의 도시.",
-          "exampleTarget": "a city halfway between Seoul and Busan.",
-          "exampleMeaning": "서울과 부산 중간의 도시."
+          "example_en": "The hotel is halfway between the airport and the city.",
+          "example_ko": "그 호텔은 공항과 도시 중간에 있다.",
+          "exampleTarget": "The hotel is halfway between the airport and the city.",
+          "exampleMeaning": "그 호텔은 공항과 도시 중간에 있다."
         },
         {
           "id": "en_15302",
@@ -92639,14 +92639,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n1",
-          "meaning": "강선",
+          "meaning": "소총",
           "pronunciation": "[르이프르]",
           "pron": "[르이프르]",
           "phonetic": "[르이프르]",
-          "example_en": "rifle a single to center field.",
-          "example_ko": "센터 필드에 통렬한 싱글 히트를 날리다.",
-          "exampleTarget": "rifle a single to center field.",
-          "exampleMeaning": "센터 필드에 통렬한 싱글 히트를 날리다."
+          "example_en": "The soldier cleaned his rifle.",
+          "example_ko": "그 군인은 소총을 닦았다.",
+          "exampleTarget": "The soldier cleaned his rifle.",
+          "exampleMeaning": "그 군인은 소총을 닦았다."
         },
         {
           "id": "en_15303",
@@ -92656,14 +92656,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n1",
-          "meaning": "감득",
+          "meaning": "접수 / 리셉션 / 환영",
           "pronunciation": "[르이스프쉬어느]",
           "pron": "[르이스프쉬어느]",
           "phonetic": "[르이스프쉬어느]",
-          "example_en": "the reception of ones friend into a club.",
-          "example_ko": "어떤 클럽에 친구를 가입시키기.",
-          "exampleTarget": "the reception of ones friend into a club.",
-          "exampleMeaning": "어떤 클럽에 친구를 가입시키기."
+          "example_en": "Please leave your key at the reception.",
+          "example_ko": "리셉션에 열쇠를 맡겨 주세요.",
+          "exampleTarget": "Please leave your key at the reception.",
+          "exampleMeaning": "리셉션에 열쇠를 맡겨 주세요."
         },
         {
           "id": "en_15304",
@@ -92711,9 +92711,9 @@
           "pronunciation": "[느르스어느]",
           "pron": "[느르스어느]",
           "phonetic": "[느르스어느]",
-          "example_en": "Mr. Nelson teaches history at our highschool.",
+          "example_en": "Mr. Nelson teaches history at our high school.",
           "example_ko": "넬슨 선생님은 우리 고등학교에서 역사를 가르치십니다.",
-          "exampleTarget": "Mr. Nelson teaches history at our highschool.",
+          "exampleTarget": "Mr. Nelson teaches history at our high school.",
           "exampleMeaning": "넬슨 선생님은 우리 고등학교에서 역사를 가르치십니다."
         },
         {
@@ -92724,7 +92724,7 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n1",
-          "meaning": "우리나라",
+          "meaning": "한국",
           "pronunciation": "[크어르어]",
           "pron": "[크어르어]",
           "phonetic": "[크어르어]",
@@ -92762,10 +92762,10 @@
           "pronunciation": "[므오르]",
           "pron": "[므오르]",
           "phonetic": "[므오르]",
-          "example_en": "a pedestrian mall.",
-          "example_ko": "산책용 보행자 거리.",
-          "exampleTarget": "a pedestrian mall.",
-          "exampleMeaning": "산책용 보행자 거리."
+          "example_en": "We met at the shopping mall.",
+          "example_ko": "우리는 쇼핑몰에서 만났다.",
+          "exampleTarget": "We met at the shopping mall.",
+          "exampleMeaning": "우리는 쇼핑몰에서 만났다."
         },
         {
           "id": "en_15310",
@@ -92775,14 +92775,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n1",
-          "meaning": "고소",
+          "meaning": "불평 / 항의",
           "pronunciation": "[크어므프르이느트]",
           "pron": "[크어므프르이느트]",
           "phonetic": "[크어므프르이느트]",
-          "example_en": "a complaint about rising taxes.",
-          "example_ko": "세금이 오른 것에 대한 불평.",
-          "exampleTarget": "a complaint about rising taxes.",
-          "exampleMeaning": "세금이 오른 것에 대한 불평."
+          "example_en": "She filed a complaint about the noise.",
+          "example_ko": "그녀는 소음에 대해 불만을 제기했다.",
+          "exampleTarget": "She filed a complaint about the noise.",
+          "exampleMeaning": "그녀는 소음에 대해 불만을 제기했다."
         },
         {
           "id": "en_15311",
@@ -92796,10 +92796,10 @@
           "pronunciation": "[브이크어르]",
           "pron": "[브이크어르]",
           "phonetic": "[브이크어르]",
-          "example_en": "These potatoes are good bakers.",
-          "example_ko": "이 감자는 구우면 맛이 있다.",
-          "exampleTarget": "These potatoes are good bakers.",
-          "exampleMeaning": "이 감자는 구우면 맛이 있다."
+          "example_en": "The baker makes fresh bread every morning.",
+          "example_ko": "그 제빵사는 매일 아침 신선한 빵을 만든다.",
+          "exampleTarget": "The baker makes fresh bread every morning.",
+          "exampleMeaning": "그 제빵사는 매일 아침 신선한 빵을 만든다."
         },
         {
           "id": "en_15312",
@@ -92809,14 +92809,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "물통",
+          "meaning": "양동이",
           "pronunciation": "[브어크이트]",
           "pron": "[브어크이트]",
           "phonetic": "[브어크이트]",
-          "example_en": "buckets of rain.",
-          "example_ko": "대량의 비.",
-          "exampleTarget": "buckets of rain.",
-          "exampleMeaning": "대량의 비."
+          "example_en": "He filled the bucket with water.",
+          "example_ko": "그는 양동이에 물을 가득 채웠다.",
+          "exampleTarget": "He filled the bucket with water.",
+          "exampleMeaning": "그는 양동이에 물을 가득 채웠다."
         },
         {
           "id": "en_15313",
@@ -92826,14 +92826,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "기술",
+          "meaning": "묘사 / 설명",
           "pronunciation": "[드이스크르프쉬어느]",
           "pron": "[드이스크르프쉬어느]",
           "phonetic": "[드이스크르프쉬어느]",
-          "example_en": "a beautiful sight beyond description.",
-          "example_ko": "이루 형언할 수 없는 아름다운 광경.",
-          "exampleTarget": "a beautiful sight beyond description.",
-          "exampleMeaning": "이루 형언할 수 없는 아름다운 광경."
+          "example_en": "The police need a description of the man.",
+          "example_ko": "경찰은 그 남자의 인상착의가 필요하다.",
+          "exampleTarget": "The police need a description of the man.",
+          "exampleMeaning": "경찰은 그 남자의 인상착의가 필요하다."
         },
         {
           "id": "en_15314",
@@ -92843,14 +92843,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "계급장",
+          "meaning": "배지 / 휘장",
           "pronunciation": "[브애즈]",
           "pron": "[브애즈]",
           "phonetic": "[브애즈]",
-          "example_en": "a police badge.",
-          "example_ko": "경찰의 휘장.",
-          "exampleTarget": "a police badge.",
-          "exampleMeaning": "경찰의 휘장."
+          "example_en": "Every officer wears a badge.",
+          "example_ko": "모든 경찰관은 배지를 착용한다.",
+          "exampleTarget": "Every officer wears a badge.",
+          "exampleMeaning": "모든 경찰관은 배지를 착용한다."
         },
         {
           "id": "en_15315",
@@ -92860,14 +92860,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "장미의",
+          "meaning": "엉덩이 / 고관절",
           "pronunciation": "[흐이프]",
           "pron": "[흐이프]",
           "phonetic": "[흐이프]",
-          "example_en": "hip pain.",
-          "example_ko": "허리의 통증.",
-          "exampleTarget": "hip pain.",
-          "exampleMeaning": "허리의 통증."
+          "example_en": "He has pain in his right hip.",
+          "example_ko": "그는 오른쪽 고관절이 아프다.",
+          "exampleTarget": "He has pain in his right hip.",
+          "exampleMeaning": "그는 오른쪽 고관절이 아프다."
         },
         {
           "id": "en_15316",
@@ -92877,7 +92877,7 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "분명하게",
+          "meaning": "불분명하게",
           "pronunciation": "[느드이스트으크트르이]",
           "pron": "[느드이스트으크트르이]",
           "phonetic": "[느드이스트으크트르이]",
@@ -92911,14 +92911,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "근간",
+          "meaning": "기초 / 재단",
           "pronunciation": "[프아우느드이쉬어느]",
           "pron": "[프아우느드이쉬어느]",
           "phonetic": "[프아우느드이쉬어느]",
-          "example_en": "lay the foundation of ones fortune.",
-          "example_ko": "재산의 기초를 쌓다.",
-          "exampleTarget": "lay the foundation of ones fortune.",
-          "exampleMeaning": "재산의 기초를 쌓다."
+          "example_en": "The foundation supports young artists.",
+          "example_ko": "그 재단은 젊은 예술가들을 지원한다.",
+          "exampleTarget": "The foundation supports young artists.",
+          "exampleMeaning": "그 재단은 젊은 예술가들을 지원한다."
         },
         {
           "id": "en_15319",
@@ -92945,14 +92945,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n2",
-          "meaning": "요리",
+          "meaning": "웨이터",
           "pronunciation": "[우이트어르]",
           "pron": "[우이트어르]",
           "phonetic": "[우이트어르]",
-          "example_en": "Waiter! Check please.",
-          "example_ko": "웨이터 계산서 주세요!",
-          "exampleTarget": "Waiter! Check please.",
-          "exampleMeaning": "웨이터 계산서 주세요!"
+          "example_en": "The waiter brought us the menu.",
+          "example_ko": "웨이터가 우리에게 메뉴를 가져왔다.",
+          "exampleTarget": "The waiter brought us the menu.",
+          "exampleMeaning": "웨이터가 우리에게 메뉴를 가져왔다."
         },
         {
           "id": "en_15321",
@@ -92962,7 +92962,7 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "집이",
+          "meaning": "집 없는 / 노숙자의",
           "pronunciation": "[흐우므르이스]",
           "pron": "[흐우므르이스]",
           "phonetic": "[흐우므르이스]",
@@ -92979,14 +92979,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "불행하다",
+          "meaning": "불행한 / 안타까운",
           "pronunciation": "[unfortunate]",
           "pron": "[unfortunate]",
           "phonetic": "[unfortunate]",
-          "example_en": "an unfortunate marriage.",
-          "example_ko": "불행한 결혼.",
-          "exampleTarget": "an unfortunate marriage.",
-          "exampleMeaning": "불행한 결혼."
+          "example_en": "It was an unfortunate mistake.",
+          "example_ko": "그것은 안타까운 실수였다.",
+          "exampleTarget": "It was an unfortunate mistake.",
+          "exampleMeaning": "그것은 안타까운 실수였다."
         },
         {
           "id": "en_15323",
@@ -92996,14 +92996,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "집합",
+          "meaning": "회의들",
           "pronunciation": "[므트이으]",
           "pron": "[므트이으]",
           "phonetic": "[므트이으]",
-          "example_en": "meeting of minds.",
-          "example_ko": "합의.",
-          "exampleTarget": "meeting of minds.",
-          "exampleMeaning": "합의."
+          "example_en": "Our weekly meetings are usually short.",
+          "example_ko": "우리의 주간 회의는 대개 짧다.",
+          "exampleTarget": "Our weekly meetings are usually short.",
+          "exampleMeaning": "우리의 주간 회의는 대개 짧다."
         },
         {
           "id": "en_15324",
@@ -93013,14 +93013,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "낄낄",
+          "meaning": "낄낄 웃음 / 낄낄 웃다",
           "pronunciation": "[르]",
           "pron": "[르]",
           "phonetic": "[르]",
-          "example_en": "start giggling at a persons joke.",
-          "example_ko": "남의 농담에 낄낄 웃기 시작하다.",
-          "exampleTarget": "start giggling at a persons joke.",
-          "exampleMeaning": "남의 농담에 낄낄 웃기 시작하다."
+          "example_en": "Her giggles filled the quiet room.",
+          "example_ko": "그녀의 낄낄거리는 웃음이 조용한 방을 채웠다.",
+          "exampleTarget": "Her giggles filled the quiet room.",
+          "exampleMeaning": "그녀의 낄낄거리는 웃음이 조용한 방을 채웠다."
         },
         {
           "id": "en_15325",
@@ -93064,7 +93064,7 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "여자용",
+          "meaning": "저지 / 유니폼",
           "pronunciation": "[즈어르즈이]",
           "pron": "[즈어르즈이]",
           "phonetic": "[즈어르즈이]",
@@ -93081,14 +93081,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "수리표",
+          "meaning": "독수리",
           "pronunciation": "[르]",
           "pron": "[르]",
           "phonetic": "[르]",
-          "example_en": "bold as an eagle.",
-          "example_ko": "아주 대담한.",
-          "exampleTarget": "bold as an eagle.",
-          "exampleMeaning": "아주 대담한."
+          "example_en": "An eagle circled above the mountain.",
+          "example_ko": "독수리가 산 위를 맴돌았다.",
+          "exampleTarget": "An eagle circled above the mountain.",
+          "exampleMeaning": "독수리가 산 위를 맴돌았다."
         },
         {
           "id": "en_15329",
@@ -93098,14 +93098,14 @@
           "level": "C1",
           "unitId": "unit_153",
           "nodeId": "en_u153_n5",
-          "meaning": "분회",
+          "meaning": "장 (章) / 지부",
           "pronunciation": "[츠애프트어르]",
           "pron": "[츠애프트어르]",
           "phonetic": "[츠애프트어르]",
-          "example_en": "open a new chapter in ones life.",
-          "example_ko": "인생의 새 장을 열다.",
-          "exampleTarget": "open a new chapter in ones life.",
-          "exampleMeaning": "인생의 새 장을 열다."
+          "example_en": "I read the first chapter last night.",
+          "example_ko": "나는 어젯밤 첫 장을 읽었다.",
+          "exampleTarget": "I read the first chapter last night.",
+          "exampleMeaning": "나는 어젯밤 첫 장을 읽었다."
         },
         {
           "id": "en_15330",
@@ -93119,10 +93119,10 @@
           "pronunciation": "[트르이트]",
           "pron": "[트르이트]",
           "phonetic": "[트르이트]",
-          "example_en": "treat animals badly.",
-          "example_ko": "동물을 학대하다.",
-          "exampleTarget": "treat animals badly.",
-          "exampleMeaning": "동물을 학대하다."
+          "example_en": "He is treating his guests very well.",
+          "example_ko": "그는 손님들을 아주 잘 대접하고 있다.",
+          "exampleTarget": "He is treating his guests very well.",
+          "exampleMeaning": "그는 손님들을 아주 잘 대접하고 있다."
         }
       ],
       "nodes": [
@@ -93231,14 +93231,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n1",
-          "meaning": "분별",
+          "meaning": "지혜",
           "pronunciation": "[우즈드어므]",
           "pron": "[우즈드어므]",
           "phonetic": "[우즈드어므]",
-          "example_en": "worldly wisdom.",
-          "example_ko": "처세술.",
-          "exampleTarget": "worldly wisdom.",
-          "exampleMeaning": "처세술."
+          "example_en": "She is a woman of great wisdom.",
+          "example_ko": "그녀는 큰 지혜를 지닌 사람이다.",
+          "exampleTarget": "She is a woman of great wisdom.",
+          "exampleMeaning": "그녀는 큰 지혜를 지닌 사람이다."
         },
         {
           "id": "en_15402",
@@ -93252,10 +93252,10 @@
           "pronunciation": "[느트어르]",
           "pron": "[느트어르]",
           "phonetic": "[느트어르]",
-          "example_en": "enter at the door.",
-          "example_ko": "문으로 들어가다.",
-          "exampleTarget": "enter at the door.",
-          "exampleMeaning": "문으로 들어가다."
+          "example_en": "He is entering the room quietly.",
+          "example_ko": "그는 조용히 방에 들어가고 있다.",
+          "exampleTarget": "He is entering the room quietly.",
+          "exampleMeaning": "그는 조용히 방에 들어가고 있다."
         },
         {
           "id": "en_15403",
@@ -93269,10 +93269,10 @@
           "pronunciation": "[브아르느]",
           "pron": "[브아르느]",
           "phonetic": "[브아르느]",
-          "example_en": "Most nuclei have a cross section of less than 1 barn.",
-          "example_ko": "대부분의 핵인은 단면의 크기가 1반이 못 된다.",
-          "exampleTarget": "Most nuclei have a cross section of less than 1 barn.",
-          "exampleMeaning": "대부분의 핵인은 단면의 크기가 1반이 못 된다."
+          "example_en": "The horses are sleeping in the barn.",
+          "example_ko": "말들이 헛간에서 자고 있다.",
+          "exampleTarget": "The horses are sleeping in the barn.",
+          "exampleMeaning": "말들이 헛간에서 자고 있다."
         },
         {
           "id": "en_15404",
@@ -93286,10 +93286,10 @@
           "pronunciation": "[프아르므어르]",
           "pron": "[프아르므어르]",
           "phonetic": "[프아르므어르]",
-          "example_en": "a landed farmer.",
-          "example_ko": "자작농.",
-          "exampleTarget": "a landed farmer.",
-          "exampleMeaning": "자작농."
+          "example_en": "The farmer grows tomatoes and corn.",
+          "example_ko": "그 농부는 토마토와 옥수수를 기른다.",
+          "exampleTarget": "The farmer grows tomatoes and corn.",
+          "exampleMeaning": "그 농부는 토마토와 옥수수를 기른다."
         },
         {
           "id": "en_15405",
@@ -93299,7 +93299,7 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n1",
-          "meaning": "당파",
+          "meaning": "씨족 / 일가",
           "pronunciation": "[크르애느]",
           "pron": "[크르애느]",
           "phonetic": "[크르애느]",
@@ -93316,14 +93316,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n1",
-          "meaning": "유효하다",
+          "meaning": "효과적인",
           "pronunciation": "[이프크트이브]",
           "pron": "[이프크트이브]",
           "phonetic": "[이프크트이브]",
-          "example_en": "an effective medical treatment.",
-          "example_ko": "효과적인 치료법.",
-          "exampleTarget": "an effective medical treatment.",
-          "exampleMeaning": "효과적인 치료법."
+          "example_en": "This medicine is very effective.",
+          "example_ko": "이 약은 아주 효과가 좋다.",
+          "exampleTarget": "This medicine is very effective.",
+          "exampleMeaning": "이 약은 아주 효과가 좋다."
         },
         {
           "id": "en_15407",
@@ -93333,7 +93333,7 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n1",
-          "meaning": "아가",
+          "meaning": "아가 / 얘야 (호칭)",
           "pronunciation": "[스어느이]",
           "pron": "[스어느이]",
           "phonetic": "[스어느이]",
@@ -93401,14 +93401,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n2",
-          "meaning": "건의",
+          "meaning": "제안 / 청혼",
           "pronunciation": "[프르어프우즈어르]",
           "pron": "[프르어프우즈어르]",
           "phonetic": "[프르어프우즈어르]",
-          "example_en": "make a proposal that we adjourn for the day.",
-          "example_ko": "그 날을 휴회로 하자는 제안을 하다.",
-          "exampleTarget": "make a proposal that we adjourn for the day.",
-          "exampleMeaning": "그 날을 휴회로 하자는 제안을 하다."
+          "example_en": "She accepted his marriage proposal.",
+          "example_ko": "그녀는 그의 청혼을 받아들였다.",
+          "exampleTarget": "She accepted his marriage proposal.",
+          "exampleMeaning": "그녀는 그의 청혼을 받아들였다."
         },
         {
           "id": "en_15412",
@@ -93418,14 +93418,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n2",
-          "meaning": "가호",
+          "meaning": "축복 / 좋은 일",
           "pronunciation": "[브르스이으]",
           "pron": "[브르스이으]",
           "phonetic": "[브르스이으]",
-          "example_en": "a mixed blessing.",
-          "example_ko": "좋기도 하고 나쁘기도 한 것.",
-          "exampleTarget": "a mixed blessing.",
-          "exampleMeaning": "좋기도 하고 나쁘기도 한 것."
+          "example_en": "The rain was a blessing for the farmers.",
+          "example_ko": "그 비는 농부들에게 축복이었다.",
+          "exampleTarget": "The rain was a blessing for the farmers.",
+          "exampleMeaning": "그 비는 농부들에게 축복이었다."
         },
         {
           "id": "en_15413",
@@ -93435,7 +93435,7 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n2",
-          "meaning": "오스트레일리아",
+          "meaning": "시드니 (호주 도시)",
           "pronunciation": "[스드느이]",
           "pron": "[스드느이]",
           "phonetic": "[스드느이]",
@@ -93473,10 +93473,10 @@
           "pronunciation": "[크애스어르이크]",
           "pron": "[크애스어르이크]",
           "phonetic": "[크애스어르이크]",
-          "example_en": "be catholic in ones studies.",
-          "example_ko": "연구가 편파적이 아니다.",
-          "exampleTarget": "be catholic in ones studies.",
-          "exampleMeaning": "연구가 편파적이 아니다."
+          "example_en": "She was raised in a Catholic family.",
+          "example_ko": "그녀는 가톨릭 가정에서 자랐다.",
+          "exampleTarget": "She was raised in a Catholic family.",
+          "exampleMeaning": "그녀는 가톨릭 가정에서 자랐다."
         },
         {
           "id": "en_15416",
@@ -93490,10 +93490,10 @@
           "pronunciation": "[스아이]",
           "pron": "[스아이]",
           "phonetic": "[스아이]",
-          "example_en": "sigh with regret.",
-          "example_ko": "후회하여 한숨 짓다.",
-          "exampleTarget": "sigh with regret.",
-          "exampleMeaning": "후회하여 한숨 짓다."
+          "example_en": "He was sighing over his lost chances.",
+          "example_ko": "그는 놓친 기회에 한숨을 쉬고 있었다.",
+          "exampleTarget": "He was sighing over his lost chances.",
+          "exampleMeaning": "그는 놓친 기회에 한숨을 쉬고 있었다."
         },
         {
           "id": "en_15417",
@@ -93503,14 +93503,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n2",
-          "meaning": "과녁의",
+          "meaning": "안쪽의 / 내면의",
           "pronunciation": "[느어르]",
           "pron": "[느어르]",
           "phonetic": "[느어르]",
-          "example_en": "an inner pocket.",
-          "example_ko": "안주머니.",
-          "exampleTarget": "an inner pocket.",
-          "exampleMeaning": "안주머니."
+          "example_en": "She found the letter in an inner pocket.",
+          "example_ko": "그녀는 안주머니에서 그 편지를 발견했다.",
+          "exampleTarget": "She found the letter in an inner pocket.",
+          "exampleMeaning": "그녀는 안주머니에서 그 편지를 발견했다."
         },
         {
           "id": "en_15418",
@@ -93524,10 +93524,10 @@
           "pronunciation": "[스에느트]",
           "pron": "[스에느트]",
           "phonetic": "[스에느트]",
-          "example_en": "cent per cent100.",
-          "example_ko": "퍼센트.",
-          "exampleTarget": "cent per cent100.",
-          "exampleMeaning": "퍼센트."
+          "example_en": "The pen costs fifty cents.",
+          "example_ko": "그 펜은 50센트다.",
+          "exampleTarget": "The pen costs fifty cents.",
+          "exampleMeaning": "그 펜은 50센트다."
         },
         {
           "id": "en_15419",
@@ -93541,9 +93541,9 @@
           "pronunciation": "[프어르브드느]",
           "pron": "[프어르브드느]",
           "phonetic": "[프어르브드느]",
-          "example_en": "Photography is strictly forbidden inside hall.",
+          "example_en": "Photography is strictly forbidden in the hall.",
           "example_ko": "홀 안에서는 사진 촬영이 엄격히 금지됩니다.",
-          "exampleTarget": "Photography is strictly forbidden inside hall.",
+          "exampleTarget": "Photography is strictly forbidden in the hall.",
           "exampleMeaning": "홀 안에서는 사진 촬영이 엄격히 금지됩니다."
         },
         {
@@ -93554,13 +93554,13 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n2",
-          "meaning": "기필코",
+          "meaning": "반드시",
           "pronunciation": "[느스어스르어르이]",
           "pron": "[느스어스르어르이]",
           "phonetic": "[느스어스르어르이]",
-          "example_en": "I dont necessarily need another car.",
+          "example_en": "I don't necessarily need another car.",
           "example_ko": "나는 반드시 차를 또 하나 필요로 하는 것은 아니다.",
-          "exampleTarget": "I dont necessarily need another car.",
+          "exampleTarget": "I don't necessarily need another car.",
           "exampleMeaning": "나는 반드시 차를 또 하나 필요로 하는 것은 아니다."
         },
         {
@@ -93605,7 +93605,7 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n5",
-          "meaning": "²의",
+          "meaning": "찢어진 (tear의 과거분사)",
           "pronunciation": "[트오르느]",
           "pron": "[트오르느]",
           "phonetic": "[트오르느]",
@@ -93622,14 +93622,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n5",
-          "meaning": "근들근들하는",
+          "meaning": "바위가 많은 / 흔들리는",
           "pronunciation": "[르아크이]",
           "pron": "[르아크이]",
           "phonetic": "[르아크이]",
-          "example_en": "a rocky path.",
-          "example_ko": "돌길.",
-          "exampleTarget": "a rocky path.",
-          "exampleMeaning": "돌길."
+          "example_en": "We walked along a rocky path.",
+          "example_ko": "우리는 돌이 많은 길을 걸었다.",
+          "exampleTarget": "We walked along a rocky path.",
+          "exampleMeaning": "우리는 돌이 많은 길을 걸었다."
         },
         {
           "id": "en_15425",
@@ -93643,10 +93643,10 @@
           "pronunciation": "[크르이이트이브]",
           "pron": "[크르이이트이브]",
           "phonetic": "[크르이이트이브]",
-          "example_en": "creative art.",
-          "example_ko": "창조 예술.",
-          "exampleTarget": "creative art.",
-          "exampleMeaning": "창조 예술."
+          "example_en": "Children need creative activities.",
+          "example_ko": "아이들에게는 창의적인 활동이 필요하다.",
+          "exampleTarget": "Children need creative activities.",
+          "exampleMeaning": "아이들에게는 창의적인 활동이 필요하다."
         },
         {
           "id": "en_15426",
@@ -93656,14 +93656,14 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n5",
-          "meaning": "소비에트",
+          "meaning": "소비에트의",
           "pronunciation": "[스우브이트]",
           "pron": "[스우브이트]",
           "phonetic": "[스우브이트]",
-          "example_en": "the Union of Soviet Socialist Republics.",
-          "example_ko": "소비에트 사회주의 공화국 연방.",
-          "exampleTarget": "the Union of Soviet Socialist Republics.",
-          "exampleMeaning": "소비에트 사회주의 공화국 연방."
+          "example_en": "The Soviet Union dissolved in 1991.",
+          "example_ko": "소비에트 연방은 1991년에 해체되었다.",
+          "exampleTarget": "The Soviet Union dissolved in 1991.",
+          "exampleMeaning": "소비에트 연방은 1991년에 해체되었다."
         },
         {
           "id": "en_15427",
@@ -93690,7 +93690,7 @@
           "level": "C1",
           "unitId": "unit_154",
           "nodeId": "en_u154_n5",
-          "meaning": "갱단의",
+          "meaning": "카우보이",
           "pronunciation": "[크우브오이]",
           "pron": "[크우브오이]",
           "phonetic": "[크우브오이]",
@@ -93844,10 +93844,10 @@
           "pronunciation": "[르이드아르]",
           "pron": "[르이드아르]",
           "phonetic": "[르이드아르]",
-          "example_en": "radar signals.",
-          "example_ko": "레이더의 신호.",
-          "exampleTarget": "radar signals.",
-          "exampleMeaning": "레이더의 신호."
+          "example_en": "The plane appeared on the radar.",
+          "example_ko": "그 비행기가 레이더에 나타났다.",
+          "exampleTarget": "The plane appeared on the radar.",
+          "exampleMeaning": "그 비행기가 레이더에 나타났다."
         },
         {
           "id": "en_15502",
@@ -93878,10 +93878,10 @@
           "pronunciation": "[애므브어르]",
           "pron": "[애므브어르]",
           "phonetic": "[애므브어르]",
-          "example_en": "cross an amber light.",
-          "example_ko": "황색 신호를 보고 건너다.",
-          "exampleTarget": "cross an amber light.",
-          "exampleMeaning": "황색 신호를 보고 건너다."
+          "example_en": "The traffic light turned amber.",
+          "example_ko": "신호등이 황색으로 바뀌었다.",
+          "exampleTarget": "The traffic light turned amber.",
+          "exampleMeaning": "신호등이 황색으로 바뀌었다."
         },
         {
           "id": "en_15504",
@@ -93908,14 +93908,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n1",
-          "meaning": "최상",
+          "meaning": "가장 훌륭한",
           "pronunciation": "[프이느이스트]",
           "pron": "[프이느이스트]",
           "phonetic": "[프이느이스트]",
-          "example_en": "the citys finest.",
-          "example_ko": "시의 경찰.",
-          "exampleTarget": "the citys finest.",
-          "exampleMeaning": "시의 경찰."
+          "example_en": "He is one of the finest players in the league.",
+          "example_ko": "그는 리그에서 가장 훌륭한 선수 중 한 명이다.",
+          "exampleTarget": "He is one of the finest players in the league.",
+          "exampleMeaning": "그는 리그에서 가장 훌륭한 선수 중 한 명이다."
         },
         {
           "id": "en_15506",
@@ -93942,14 +93942,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n1",
-          "meaning": "선물",
+          "meaning": "발렌타인 / 연인",
           "pronunciation": "[브애르어느트이느]",
           "pron": "[브애르어느트이느]",
           "phonetic": "[브애르어느트이느]",
-          "example_en": "He bought flowers for Valentine Day early.",
-          "example_ko": "그는 밸런타인데이를 위해 일찍 꽃을 샀습니다.",
-          "exampleTarget": "He bought flowers for Valentine Day early.",
-          "exampleMeaning": "그는 밸런타인데이를 위해 일찍 꽃을 샀습니다."
+          "example_en": "He bought flowers for Valentine's Day.",
+          "example_ko": "그는 밸런타인데이를 위해 꽃을 샀다.",
+          "exampleTarget": "He bought flowers for Valentine's Day.",
+          "exampleMeaning": "그는 밸런타인데이를 위해 꽃을 샀다."
         },
         {
           "id": "en_15508",
@@ -93959,7 +93959,7 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n1",
-          "meaning": "계산계",
+          "meaning": "계산대 / 카운터",
           "pronunciation": "[크우느트어르]",
           "pron": "[크우느트어르]",
           "phonetic": "[크우느트어르]",
@@ -93997,10 +93997,10 @@
           "pronunciation": "[르느이스]",
           "pron": "[르느이스]",
           "phonetic": "[르느이스]",
-          "example_en": "a serious illness.",
-          "example_ko": "중병.",
-          "exampleTarget": "a serious illness.",
-          "exampleMeaning": "중병."
+          "example_en": "He missed school because of a serious illness.",
+          "example_ko": "그는 중병 때문에 학교를 빠졌다.",
+          "exampleTarget": "He missed school because of a serious illness.",
+          "exampleMeaning": "그는 중병 때문에 학교를 빠졌다."
         },
         {
           "id": "en_15511",
@@ -94010,14 +94010,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n2",
-          "meaning": "값매기다",
+          "meaning": "입찰 / 제안하다",
           "pronunciation": "[브이드]",
           "pron": "[브이드]",
           "phonetic": "[브이드]",
-          "example_en": "What am I bid for this old book?",
-          "example_ko": "이 고서에다 얼마를 매기면 될까요?",
-          "exampleTarget": "What am I bid for this old book?",
-          "exampleMeaning": "이 고서에다 얼마를 매기면 될까요?"
+          "example_en": "He made a bid of fifty euros.",
+          "example_ko": "그는 50유로를 입찰했다.",
+          "exampleTarget": "He made a bid of fifty euros.",
+          "exampleMeaning": "그는 50유로를 입찰했다."
         },
         {
           "id": "en_15512",
@@ -94044,14 +94044,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n2",
-          "meaning": "최대",
+          "meaning": "가장 큰",
           "pronunciation": "[르아르즈]",
           "pron": "[르아르즈]",
           "phonetic": "[르아르즈]",
-          "example_en": "a large room.",
-          "example_ko": "널찍한 방.",
-          "exampleTarget": "a large room.",
-          "exampleMeaning": "널찍한 방."
+          "example_en": "This is the largest city in Spain.",
+          "example_ko": "이곳은 스페인에서 가장 큰 도시다.",
+          "exampleTarget": "This is the largest city in Spain.",
+          "exampleMeaning": "이곳은 스페인에서 가장 큰 도시다."
         },
         {
           "id": "en_15514",
@@ -94065,10 +94065,10 @@
           "pronunciation": "[우아쉬이으]",
           "pron": "[우아쉬이으]",
           "phonetic": "[우아쉬이으]",
-          "example_en": "I gave myself a good washing.",
-          "example_ko": "몸을 충분히 씻었다.",
-          "exampleTarget": "I gave myself a good washing.",
-          "exampleMeaning": "몸을 충분히 씻었다."
+          "example_en": "She is washing the dishes.",
+          "example_ko": "그녀는 설거지를 하고 있다.",
+          "exampleTarget": "She is washing the dishes.",
+          "exampleMeaning": "그녀는 설거지를 하고 있다."
         },
         {
           "id": "en_15515",
@@ -94078,7 +94078,7 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n2",
-          "meaning": "순간",
+          "meaning": "잠깐 (moment의 구어체)",
           "pronunciation": "[므우]",
           "pron": "[므우]",
           "phonetic": "[므우]",
@@ -94099,10 +94099,10 @@
           "pronunciation": "[드오프]",
           "pron": "[드오프]",
           "phonetic": "[드오프]",
-          "example_en": "on dope.",
-          "example_ko": "마약을 하는 것.",
-          "exampleTarget": "on dope.",
-          "exampleMeaning": "마약을 하는 것."
+          "example_en": "He was arrested for selling dope.",
+          "example_ko": "그는 마약을 판매한 혐의로 체포되었다.",
+          "exampleTarget": "He was arrested for selling dope.",
+          "exampleMeaning": "그는 마약을 판매한 혐의로 체포되었다."
         },
         {
           "id": "en_15517",
@@ -94116,9 +94116,9 @@
           "pronunciation": "[르우어느]",
           "pron": "[르우어느]",
           "phonetic": "[르우어느]",
-          "example_en": "Logan carried the heavy groceries inside home.",
+          "example_en": "Logan carried the heavy groceries into the house.",
           "example_ko": "로건은 무거운 식료품을 집 안으로 옮겼습니다.",
-          "exampleTarget": "Logan carried the heavy groceries inside home.",
+          "exampleTarget": "Logan carried the heavy groceries into the house.",
           "exampleMeaning": "로건은 무거운 식료품을 집 안으로 옮겼습니다."
         },
         {
@@ -94129,14 +94129,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n2",
-          "meaning": "피이",
+          "meaning": "야유 소리 / 부 (감탄)",
           "pronunciation": "[브우]",
           "pron": "[브우]",
           "phonetic": "[브우]",
-          "example_en": "before you can say boo.",
-          "example_ko": "순식간에.",
-          "exampleTarget": "before you can say boo.",
-          "exampleMeaning": "순식간에."
+          "example_en": "The audience shouted boo at the singer.",
+          "example_ko": "관객들이 가수에게 야유를 보냈다.",
+          "exampleTarget": "The audience shouted boo at the singer.",
+          "exampleMeaning": "관객들이 가수에게 야유를 보냈다."
         },
         {
           "id": "en_15519",
@@ -94150,10 +94150,10 @@
           "pronunciation": "[므드어크이쉬어느]",
           "pron": "[므드어크이쉬어느]",
           "phonetic": "[므드어크이쉬어느]",
-          "example_en": "be on medication.",
-          "example_ko": "약물 치료 중이다.",
-          "exampleTarget": "be on medication.",
-          "exampleMeaning": "약물 치료 중이다."
+          "example_en": "The doctor gave me some medication.",
+          "example_ko": "의사가 나에게 약을 주었다.",
+          "exampleTarget": "The doctor gave me some medication.",
+          "exampleMeaning": "의사가 나에게 약을 주었다."
         },
         {
           "id": "en_15520",
@@ -94163,14 +94163,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n2",
-          "meaning": "만유인력",
+          "meaning": "중력",
           "pronunciation": "[르애브어트이]",
           "pron": "[르애브어트이]",
           "phonetic": "[르애브어트이]",
-          "example_en": "the center of gravity.",
-          "example_ko": "무게 중심.",
-          "exampleTarget": "the center of gravity.",
-          "exampleMeaning": "무게 중심."
+          "example_en": "Gravity pulls objects toward the earth.",
+          "example_ko": "중력은 물체를 지구 쪽으로 끌어당긴다.",
+          "exampleTarget": "Gravity pulls objects toward the earth.",
+          "exampleMeaning": "중력은 물체를 지구 쪽으로 끌어당긴다."
         },
         {
           "id": "en_15521",
@@ -94184,10 +94184,10 @@
           "pronunciation": "[브우즈]",
           "pron": "[브우즈]",
           "phonetic": "[브우즈]",
-          "example_en": "on the booze.",
-          "example_ko": "술을 늘 마시다.",
-          "exampleTarget": "on the booze.",
-          "exampleMeaning": "술을 늘 마시다."
+          "example_en": "He bought some booze for the party.",
+          "example_ko": "그는 파티를 위해 술을 좀 샀다.",
+          "exampleTarget": "He bought some booze for the party.",
+          "exampleMeaning": "그는 파티를 위해 술을 좀 샀다."
         },
         {
           "id": "en_15522",
@@ -94201,9 +94201,9 @@
           "pronunciation": "[느우어]",
           "pron": "[느우어]",
           "phonetic": "[느우어]",
-          "example_en": "Noah borrowed an interesting book from library.",
+          "example_en": "Noah borrowed an interesting book from the library.",
           "example_ko": "노아는 도서관에서 흥미로운 책을 빌렸습니다.",
-          "exampleTarget": "Noah borrowed an interesting book from library.",
+          "exampleTarget": "Noah borrowed an interesting book from the library.",
           "exampleMeaning": "노아는 도서관에서 흥미로운 책을 빌렸습니다."
         },
         {
@@ -94218,9 +94218,9 @@
           "pronunciation": "[브어느]",
           "pron": "[브어느]",
           "phonetic": "[브어느]",
-          "example_en": "Evan enjoys running in the park mornings.",
+          "example_en": "Evan enjoys running in the park every morning.",
           "example_ko": "에반은 아침마다 공원에서 달리기하는 것을 즐깁니다.",
-          "exampleTarget": "Evan enjoys running in the park mornings.",
+          "exampleTarget": "Evan enjoys running in the park every morning.",
           "exampleMeaning": "에반은 아침마다 공원에서 달리기하는 것을 즐깁니다."
         },
         {
@@ -94248,14 +94248,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n5",
-          "meaning": "떠오르는 것 / 상승하고 있는",
+          "meaning": "떠오르는 / 상승하는",
           "pronunciation": "[르이즈이으]",
           "pron": "[르이즈이으]",
           "phonetic": "[르이즈이으]",
-          "example_en": "rising smoke.",
-          "example_ko": "피어오르는 연기.",
-          "exampleTarget": "rising smoke.",
-          "exampleMeaning": "피어오르는 연기."
+          "example_en": "Prices are rising every month.",
+          "example_ko": "물가가 매달 오르고 있다.",
+          "exampleTarget": "Prices are rising every month.",
+          "exampleMeaning": "물가가 매달 오르고 있다."
         },
         {
           "id": "en_15526",
@@ -94269,10 +94269,10 @@
           "pronunciation": "[이므프르오이이]",
           "pron": "[이므프르오이이]",
           "phonetic": "[이므프르오이이]",
-          "example_en": "hire an employee.",
-          "example_ko": "종업원을 고용하다.",
-          "exampleTarget": "hire an employee.",
-          "exampleMeaning": "종업원을 고용하다."
+          "example_en": "Every employee gets a free lunch.",
+          "example_ko": "모든 직원이 무료 점심을 받는다.",
+          "exampleTarget": "Every employee gets a free lunch.",
+          "exampleMeaning": "모든 직원이 무료 점심을 받는다."
         },
         {
           "id": "en_15527",
@@ -94299,14 +94299,14 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n5",
-          "meaning": "태양에서",
+          "meaning": "태양의",
           "pronunciation": "[스우르어르]",
           "pron": "[스우르어르]",
           "phonetic": "[스우르어르]",
-          "example_en": "solar spots.",
-          "example_ko": "태양 흑점.",
-          "exampleTarget": "solar spots.",
-          "exampleMeaning": "태양 흑점."
+          "example_en": "They installed solar panels on the roof.",
+          "example_ko": "그들은 지붕에 태양광 패널을 설치했다.",
+          "exampleTarget": "They installed solar panels on the roof.",
+          "exampleMeaning": "그들은 지붕에 태양광 패널을 설치했다."
         },
         {
           "id": "en_15529",
@@ -94316,7 +94316,7 @@
           "level": "C1",
           "unitId": "unit_155",
           "nodeId": "en_u155_n5",
-          "meaning": "마당",
+          "meaning": "야드 (단위)",
           "pronunciation": "[이아르드]",
           "pron": "[이아르드]",
           "phonetic": "[이아르드]",
@@ -94453,10 +94453,10 @@
           "pronunciation": "[suitcase]",
           "pron": "[suitcase]",
           "phonetic": "[suitcase]",
-          "example_en": "pack a suitcase.",
-          "example_ko": "슈트케이스에 짐을 꾸리다.",
-          "exampleTarget": "pack a suitcase.",
-          "exampleMeaning": "슈트케이스에 짐을 꾸리다."
+          "example_en": "My suitcase is too heavy to carry.",
+          "example_ko": "내 여행 가방은 들고 다니기에 너무 무겁다.",
+          "exampleTarget": "My suitcase is too heavy to carry.",
+          "exampleMeaning": "내 여행 가방은 들고 다니기에 너무 무겁다."
         },
         {
           "id": "en_15602",
@@ -94470,10 +94470,10 @@
           "pronunciation": "[프르이프에어르]",
           "pron": "[프르이프에어르]",
           "phonetic": "[프르이프에어르]",
-          "example_en": "prepare ones lessons.",
-          "example_ko": "학과를 예습하다.",
-          "exampleTarget": "prepare ones lessons.",
-          "exampleMeaning": "학과를 예습하다."
+          "example_en": "She is preparing dinner for the family.",
+          "example_ko": "그녀는 가족을 위해 저녁을 준비하고 있다.",
+          "exampleTarget": "She is preparing dinner for the family.",
+          "exampleMeaning": "그녀는 가족을 위해 저녁을 준비하고 있다."
         },
         {
           "id": "en_15603",
@@ -94500,14 +94500,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n1",
-          "meaning": "거미줄",
+          "meaning": "거미줄 / 웹",
           "pronunciation": "[우에브]",
           "pron": "[우에브]",
           "phonetic": "[우에브]",
-          "example_en": "a web of material on a loom.",
-          "example_ko": "베틀 위에 놓인 직물.",
-          "exampleTarget": "a web of material on a loom.",
-          "exampleMeaning": "베틀 위에 놓인 직물."
+          "example_en": "A spider was building a web in the corner.",
+          "example_ko": "거미가 구석에 거미줄을 치고 있었다.",
+          "exampleTarget": "A spider was building a web in the corner.",
+          "exampleMeaning": "거미가 구석에 거미줄을 치고 있었다."
         },
         {
           "id": "en_15605",
@@ -94538,10 +94538,10 @@
           "pronunciation": "[스어즈스트]",
           "pron": "[스어즈스트]",
           "phonetic": "[스어즈스트]",
-          "example_en": "She suggested having a rest.",
-          "example_ko": "그녀는 잠깐 쉬자고 말했다.",
-          "exampleTarget": "She suggested having a rest.",
-          "exampleMeaning": "그녀는 잠깐 쉬자고 말했다."
+          "example_en": "Are you suggesting that I am wrong?",
+          "example_ko": "당신은 내가 틀렸다는 건가요?",
+          "exampleTarget": "Are you suggesting that I am wrong?",
+          "exampleMeaning": "당신은 내가 틀렸다는 건가요?"
         },
         {
           "id": "en_15607",
@@ -94551,14 +94551,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n1",
-          "meaning": "기단",
+          "meaning": "함대 / 차량단",
           "pronunciation": "[프르이트]",
           "pron": "[프르이트]",
           "phonetic": "[프르이트]",
-          "example_en": "combined fleet.",
-          "example_ko": "연합 함대.",
-          "exampleTarget": "combined fleet.",
-          "exampleMeaning": "연합 함대."
+          "example_en": "The company has a fleet of thirty trucks.",
+          "example_ko": "그 회사는 트럭 30대의 차량단을 가지고 있다.",
+          "exampleTarget": "The company has a fleet of thirty trucks.",
+          "exampleMeaning": "그 회사는 트럭 30대의 차량단을 가지고 있다."
         },
         {
           "id": "en_15608",
@@ -94568,14 +94568,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n1",
-          "meaning": "절름발이로",
+          "meaning": "절름발이의 / 시시한",
           "pronunciation": "[르에이므]",
           "pron": "[르에이므]",
           "phonetic": "[르에이므]",
-          "example_en": "be lame in the left leg.",
-          "example_ko": "왼쪽 다리를 절다.",
-          "exampleTarget": "be lame in the left leg.",
-          "exampleMeaning": "왼쪽 다리를 절다."
+          "example_en": "The horse is lame in one leg.",
+          "example_ko": "그 말은 한쪽 다리를 절뚝인다.",
+          "exampleTarget": "The horse is lame in one leg.",
+          "exampleMeaning": "그 말은 한쪽 다리를 절뚝인다."
         },
         {
           "id": "en_15609",
@@ -94585,14 +94585,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n1",
-          "meaning": "아일랜드",
+          "meaning": "아일랜드의 / 아일랜드인",
           "pronunciation": "[이어르이쉬]",
           "pron": "[이어르이쉬]",
           "phonetic": "[이어르이쉬]",
-          "example_en": "get ones Irish up.",
-          "example_ko": "분통을 터뜨리다.",
-          "exampleTarget": "get ones Irish up.",
-          "exampleMeaning": "분통을 터뜨리다."
+          "example_en": "She is Irish and lives in Dublin.",
+          "example_ko": "그녀는 아일랜드인이고 더블린에 산다.",
+          "exampleTarget": "She is Irish and lives in Dublin.",
+          "exampleMeaning": "그녀는 아일랜드인이고 더블린에 산다."
         },
         {
           "id": "en_15610",
@@ -94602,14 +94602,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n1",
-          "meaning": "집필자",
+          "meaning": "편집자",
           "pronunciation": "[드어트어르]",
           "pron": "[드어트어르]",
           "phonetic": "[드어트어르]",
-          "example_en": "a managing editor.",
-          "example_ko": "편집국장.",
-          "exampleTarget": "a managing editor.",
-          "exampleMeaning": "편집국장."
+          "example_en": "The editor corrected several mistakes.",
+          "example_ko": "편집자가 몇 가지 실수를 고쳤다.",
+          "exampleTarget": "The editor corrected several mistakes.",
+          "exampleMeaning": "편집자가 몇 가지 실수를 고쳤다."
         },
         {
           "id": "en_15611",
@@ -94619,7 +94619,7 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n2",
-          "meaning": "시월",
+          "meaning": "10월",
           "pronunciation": "[아크트우브어르]",
           "pron": "[아크트우브어르]",
           "phonetic": "[아크트우브어르]",
@@ -94653,7 +94653,7 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n2",
-          "meaning": "문어적임",
+          "meaning": "~가운데 (among의 문어체)",
           "pronunciation": "[어므어으크스트]",
           "pron": "[어므어으크스트]",
           "phonetic": "[어므어으크스트]",
@@ -94670,14 +94670,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n2",
-          "meaning": "알맞은",
+          "meaning": "성질 / 기질",
           "pronunciation": "[트므프어르]",
           "pron": "[트므프어르]",
           "phonetic": "[트므프어르]",
-          "example_en": "an equal temper.",
-          "example_ko": "좋아서 한결같은 성질.",
-          "exampleTarget": "an equal temper.",
-          "exampleMeaning": "좋아서 한결같은 성질."
+          "example_en": "He lost his temper and shouted.",
+          "example_ko": "그는 화를 참지 못하고 소리를 질렀다.",
+          "exampleTarget": "He lost his temper and shouted.",
+          "exampleMeaning": "그는 화를 참지 못하고 소리를 질렀다."
         },
         {
           "id": "en_15615",
@@ -94691,10 +94691,10 @@
           "pronunciation": "[드이스크어쉬어느]",
           "pron": "[드이스크어쉬어느]",
           "phonetic": "[드이스크어쉬어느]",
-          "example_en": "a lively discussion.",
-          "example_ko": "활발한 토론.",
-          "exampleTarget": "a lively discussion.",
-          "exampleMeaning": "활발한 토론."
+          "example_en": "We had a lively discussion about the plan.",
+          "example_ko": "우리는 그 계획에 대해 활발한 토론을 했다.",
+          "exampleTarget": "We had a lively discussion about the plan.",
+          "exampleMeaning": "우리는 그 계획에 대해 활발한 토론을 했다."
         },
         {
           "id": "en_15616",
@@ -94721,14 +94721,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n2",
-          "meaning": "비밀의",
+          "meaning": "비밀의 / 잠복의",
           "pronunciation": "[undercover]",
           "pron": "[undercover]",
           "phonetic": "[undercover]",
-          "example_en": "an undercover scheme.",
-          "example_ko": "음모 비밀 계획.",
-          "exampleTarget": "an undercover scheme.",
-          "exampleMeaning": "음모 비밀 계획."
+          "example_en": "He worked undercover for the police.",
+          "example_ko": "그는 경찰을 위해 잠복 근무를 했다.",
+          "exampleTarget": "He worked undercover for the police.",
+          "exampleMeaning": "그는 경찰을 위해 잠복 근무를 했다."
         },
         {
           "id": "en_15618",
@@ -94772,14 +94772,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n2",
-          "meaning": "한국의",
+          "meaning": "한국의 / 한국어",
           "pronunciation": "[크어르어느]",
           "pron": "[크어르어느]",
           "phonetic": "[크어르어느]",
-          "example_en": "the Korean Peninsula.",
-          "example_ko": "한반도.",
-          "exampleTarget": "the Korean Peninsula.",
-          "exampleMeaning": "한반도."
+          "example_en": "She is learning Korean for her job.",
+          "example_ko": "그녀는 직장 때문에 한국어를 배우고 있다.",
+          "exampleTarget": "She is learning Korean for her job.",
+          "exampleMeaning": "그녀는 직장 때문에 한국어를 배우고 있다."
         },
         {
           "id": "en_15621",
@@ -94789,7 +94789,7 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n5",
-          "meaning": "헌맥",
+          "meaning": "그레이엄 (성씨)",
           "pronunciation": "[르이어므]",
           "pron": "[르이어므]",
           "phonetic": "[르이어므]",
@@ -94806,7 +94806,7 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n5",
-          "meaning": "마일",
+          "meaning": "미 (음계)",
           "pronunciation": "[므이]",
           "pron": "[므이]",
           "phonetic": "[므이]",
@@ -94823,7 +94823,7 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n5",
-          "meaning": "마리화나",
+          "meaning": "쿵푸 (fu)",
           "pronunciation": "[프우]",
           "pron": "[프우]",
           "phonetic": "[프우]",
@@ -94862,9 +94862,9 @@
           "pron": "[liam]",
           "phonetic": "[liam]",
           "example_en": "Liam scored the winning goal in the final game.",
-          "example_ko": "리암이 결승전에서 결승골을 터뜨렸다.",
+          "example_ko": "리엄이 결승전에서 결승골을 터뜨렸다.",
           "exampleTarget": "Liam scored the winning goal in the final game.",
-          "exampleMeaning": "리암이 결승전에서 결승골을 터뜨렸다."
+          "exampleMeaning": "리엄이 결승전에서 결승골을 터뜨렸다."
         },
         {
           "id": "en_15626",
@@ -94891,14 +94891,14 @@
           "level": "C1",
           "unitId": "unit_156",
           "nodeId": "en_u156_n5",
-          "meaning": "마음에",
+          "meaning": "오락 / 즐거움",
           "pronunciation": "[느트어르트이느므어느트]",
           "pron": "[느트어르트이느므어느트]",
           "phonetic": "[느트어르트이느므어느트]",
-          "example_en": "good entertainment.",
-          "example_ko": "융숭한 대접.",
-          "exampleTarget": "good entertainment.",
-          "exampleMeaning": "융숭한 대접."
+          "example_en": "The show was great entertainment.",
+          "example_ko": "그 쇼는 훌륭한 오락이었다.",
+          "exampleTarget": "The show was great entertainment.",
+          "exampleMeaning": "그 쇼는 훌륭한 오락이었다."
         },
         {
           "id": "en_15628",
@@ -94946,10 +94946,10 @@
           "pronunciation": "[크르오스이으]",
           "pron": "[크르오스이으]",
           "phonetic": "[크르오스이으]",
-          "example_en": "have a good crossing.",
-          "example_ko": "잔잔한 바다를 건너다.",
-          "exampleTarget": "have a good crossing.",
-          "exampleMeaning": "잔잔한 바다를 건너다."
+          "example_en": "Be careful when crossing the street.",
+          "example_ko": "길을 건널 때 조심해라.",
+          "exampleTarget": "Be careful when crossing the street.",
+          "exampleMeaning": "길을 건널 때 조심해라."
         }
       ],
       "nodes": [
@@ -95079,10 +95079,10 @@
           "pronunciation": "[프이느트이으]",
           "pron": "[프이느트이으]",
           "phonetic": "[프이느트이으]",
-          "example_en": "a painting of Marys.",
-          "example_ko": "메리가 그린 그림.",
-          "exampleTarget": "a painting of Marys.",
-          "exampleMeaning": "메리가 그린 그림."
+          "example_en": "She sells her paintings online.",
+          "example_ko": "그녀는 자신의 그림을 온라인에서 판다.",
+          "exampleTarget": "She sells her paintings online.",
+          "exampleMeaning": "그녀는 자신의 그림을 온라인에서 판다."
         },
         {
           "id": "en_15703",
@@ -95092,14 +95092,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n1",
-          "meaning": "분별",
+          "meaning": "술 취하지 않은 / 침착한",
           "pronunciation": "[스우브어르]",
           "pron": "[스우브어르]",
           "phonetic": "[스우브어르]",
-          "example_en": "as sober as a judge.",
-          "example_ko": "매우 진지한.",
-          "exampleTarget": "as sober as a judge.",
-          "exampleMeaning": "매우 진지한."
+          "example_en": "He was still sober after two beers.",
+          "example_ko": "그는 맥주 두 잔을 마셔도 아직 취하지 않았다.",
+          "exampleTarget": "He was still sober after two beers.",
+          "exampleMeaning": "그는 맥주 두 잔을 마셔도 아직 취하지 않았다."
         },
         {
           "id": "en_15704",
@@ -95147,10 +95147,10 @@
           "pronunciation": "[느이스]",
           "pron": "[느이스]",
           "phonetic": "[느이스]",
-          "example_en": "Mary niece to Mr. James.",
-          "example_ko": "제임스씨의 조카딸인 메리.",
-          "exampleTarget": "Mary niece to Mr. James.",
-          "exampleMeaning": "제임스씨의 조카딸인 메리."
+          "example_en": "My niece is five years old.",
+          "example_ko": "내 조카딸은 다섯 살이다.",
+          "exampleTarget": "My niece is five years old.",
+          "exampleMeaning": "내 조카딸은 다섯 살이다."
         },
         {
           "id": "en_15707",
@@ -95160,14 +95160,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n1",
-          "meaning": "병아리",
+          "meaning": "병아리들",
           "pronunciation": "[츠이크]",
           "pron": "[츠이크]",
           "phonetic": "[츠이크]",
-          "example_en": "a poor fatherless chick.",
-          "example_ko": "아버지가 없는 불쌍한 아이.",
-          "exampleTarget": "a poor fatherless chick.",
-          "exampleMeaning": "아버지가 없는 불쌍한 아이."
+          "example_en": "The chicks followed their mother.",
+          "example_ko": "병아리들이 어미를 따라갔다.",
+          "exampleTarget": "The chicks followed their mother.",
+          "exampleMeaning": "병아리들이 어미를 따라갔다."
         },
         {
           "id": "en_15708",
@@ -95177,14 +95177,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n1",
-          "meaning": "재래",
+          "meaning": "전통적인",
           "pronunciation": "[트르어드쉬어느르]",
           "pron": "[트르어드쉬어느르]",
           "phonetic": "[트르어드쉬어느르]",
-          "example_en": "a traditional Spanish festival.",
-          "example_ko": "전통을 본받은 스페인의 제전.",
-          "exampleTarget": "a traditional Spanish festival.",
-          "exampleMeaning": "전통을 본받은 스페인의 제전."
+          "example_en": "This is a traditional Spanish festival.",
+          "example_ko": "이것은 전통적인 스페인 축제다.",
+          "exampleTarget": "This is a traditional Spanish festival.",
+          "exampleMeaning": "이것은 전통적인 스페인 축제다."
         },
         {
           "id": "en_15709",
@@ -95194,14 +95194,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n1",
-          "meaning": "남에게",
+          "meaning": "독립적인",
           "pronunciation": "[느드이프느드어느트]",
           "pron": "[느드이프느드어느트]",
           "phonetic": "[느드이프느드어느트]",
-          "example_en": "an independent country.",
-          "example_ko": "독립국.",
-          "exampleTarget": "an independent country.",
-          "exampleMeaning": "독립국."
+          "example_en": "She is an independent young woman.",
+          "example_ko": "그녀는 독립적인 젊은 여성이다.",
+          "exampleTarget": "She is an independent young woman.",
+          "exampleMeaning": "그녀는 독립적인 젊은 여성이다."
         },
         {
           "id": "en_15710",
@@ -95233,9 +95233,9 @@
           "pron": "[lauren]",
           "phonetic": "[lauren]",
           "example_en": "Lauren plays the violin in the youth orchestra.",
-          "example_ko": "로렌은 청소년 오케스트라에서 바이올린을 연주한다.",
+          "example_ko": "로런은 청소년 오케스트라에서 바이올린을 연주한다.",
           "exampleTarget": "Lauren plays the violin in the youth orchestra.",
-          "exampleMeaning": "로렌은 청소년 오케스트라에서 바이올린을 연주한다."
+          "exampleMeaning": "로런은 청소년 오케스트라에서 바이올린을 연주한다."
         },
         {
           "id": "en_15712",
@@ -95267,9 +95267,9 @@
           "pron": "[brandon]",
           "phonetic": "[brandon]",
           "example_en": "Brandon adopted a cute puppy from the shelter.",
-          "example_ko": "브랜든은 보호소에서 귀여운 강아지를 입양했다.",
+          "example_ko": "브랜던은 보호소에서 귀여운 강아지를 입양했다.",
           "exampleTarget": "Brandon adopted a cute puppy from the shelter.",
-          "exampleMeaning": "브랜든은 보호소에서 귀여운 강아지를 입양했다."
+          "exampleMeaning": "브랜던은 보호소에서 귀여운 강아지를 입양했다."
         },
         {
           "id": "en_15714",
@@ -95296,7 +95296,7 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n2",
-          "meaning": "홈스명탐정",
+          "meaning": "홈스 (인명)",
           "pronunciation": "[흐오므즈]",
           "pron": "[흐오므즈]",
           "phonetic": "[흐오므즈]",
@@ -95317,10 +95317,10 @@
           "pronunciation": "[르이아르드이으]",
           "pron": "[르이아르드이으]",
           "phonetic": "[르이아르드이으]",
-          "example_en": "a footnote regarding sources.",
-          "example_ko": "출전에 대한 각주.",
-          "exampleTarget": "a footnote regarding sources.",
-          "exampleMeaning": "출전에 대한 각주."
+          "example_en": "I have a question regarding your plan.",
+          "example_ko": "당신의 계획에 관해 질문이 있습니다.",
+          "exampleTarget": "I have a question regarding your plan.",
+          "exampleMeaning": "당신의 계획에 관해 질문이 있습니다."
         },
         {
           "id": "en_15717",
@@ -95330,14 +95330,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n2",
-          "meaning": "가냘픔",
+          "meaning": "약점 / 약함",
           "pronunciation": "[우크느이스]",
           "pron": "[우크느이스]",
           "phonetic": "[우크느이스]",
-          "example_en": "weakness of mind.",
-          "example_ko": "심약함.",
-          "exampleTarget": "weakness of mind.",
-          "exampleMeaning": "심약함."
+          "example_en": "Everyone has a weakness.",
+          "example_ko": "누구에게나 약점이 있다.",
+          "exampleTarget": "Everyone has a weakness.",
+          "exampleMeaning": "누구에게나 약점이 있다."
         },
         {
           "id": "en_15718",
@@ -95347,14 +95347,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n2",
-          "meaning": "총성들 / 총격들",
+          "meaning": "총성들",
           "pronunciation": "[gunshots]",
           "pron": "[gunshots]",
           "phonetic": "[gunshots]",
-          "example_en": "within gunshot.",
-          "example_ko": "사정거리 안의 총성들.",
-          "exampleTarget": "within gunshot.",
-          "exampleMeaning": "사정거리 안의 총성들."
+          "example_en": "We heard gunshots near the station.",
+          "example_ko": "우리는 역 근처에서 총성을 들었다.",
+          "exampleTarget": "We heard gunshots near the station.",
+          "exampleMeaning": "우리는 역 근처에서 총성을 들었다."
         },
         {
           "id": "en_15719",
@@ -95364,7 +95364,7 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n2",
-          "meaning": "유럽",
+          "meaning": "유럽의",
           "pronunciation": "[이어르어프어느]",
           "pron": "[이어르어프어느]",
           "phonetic": "[이어르어프어느]",
@@ -95381,14 +95381,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n2",
-          "meaning": "데이지",
+          "meaning": "데이지 (꽃)",
           "pronunciation": "[드이즈이]",
           "pron": "[드이즈이]",
           "phonetic": "[드이즈이]",
-          "example_en": "She is a daisy.",
-          "example_ko": "그녀는 굉장한 미인이다.",
-          "exampleTarget": "She is a daisy.",
-          "exampleMeaning": "그녀는 굉장한 미인이다."
+          "example_en": "Daisies are growing in the field.",
+          "example_ko": "들판에 데이지꽃이 피어 있다.",
+          "exampleTarget": "Daisies are growing in the field.",
+          "exampleMeaning": "들판에 데이지꽃이 피어 있다."
         },
         {
           "id": "en_15721",
@@ -95415,14 +95415,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n5",
-          "meaning": "북부",
+          "meaning": "북부의",
           "pronunciation": "[느오르드어르느]",
           "pron": "[느오르드어르느]",
           "phonetic": "[느오르드어르느]",
-          "example_en": "Northern Europe.",
-          "example_ko": "북유럽.",
-          "exampleTarget": "Northern Europe.",
-          "exampleMeaning": "북유럽."
+          "example_en": "They live in the northern part of Spain.",
+          "example_ko": "그들은 스페인 북부에 산다.",
+          "exampleTarget": "They live in the northern part of Spain.",
+          "exampleMeaning": "그들은 스페인 북부에 산다."
         },
         {
           "id": "en_15723",
@@ -95466,14 +95466,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n5",
-          "meaning": "사기",
+          "meaning": "사기 / 속임수",
           "pronunciation": "[크어느]",
           "pron": "[크어느]",
           "phonetic": "[크어느]",
-          "example_en": "It turned out to be a clever con.",
-          "example_ko": "그것은 교묘한 속임수로 드러났다.",
-          "exampleTarget": "It turned out to be a clever con.",
-          "exampleMeaning": "그것은 교묘한 속임수로 드러났다."
+          "example_en": "That website is a con to steal money.",
+          "example_ko": "그 웹사이트는 돈을 빼내려는 사기다.",
+          "exampleTarget": "That website is a con to steal money.",
+          "exampleMeaning": "그 웹사이트는 돈을 빼내려는 사기다."
         },
         {
           "id": "en_15726",
@@ -95500,14 +95500,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n5",
-          "meaning": "휴대",
+          "meaning": "휴대폰",
           "pronunciation": "[cellphone]",
           "pron": "[cellphone]",
           "phonetic": "[cellphone]",
-          "example_en": "Call me on my cellphone around six please.6.",
-          "example_ko": "시쯤에 내 휴대 전화로 전화해 주세요.",
-          "exampleTarget": "Call me on my cellphone around six please.6.",
-          "exampleMeaning": "시쯤에 내 휴대 전화로 전화해 주세요."
+          "example_en": "Call me on my cellphone around six, please.",
+          "example_ko": "여섯 시쯤 내 휴대폰으로 전화해 주세요.",
+          "exampleTarget": "Call me on my cellphone around six, please.",
+          "exampleMeaning": "여섯 시쯤 내 휴대폰으로 전화해 주세요."
         },
         {
           "id": "en_15728",
@@ -95517,14 +95517,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n5",
-          "meaning": "거붓하다",
+          "meaning": "부드럽게 / 살며시",
           "pronunciation": "[즈느트르이]",
           "pron": "[즈느트르이]",
           "phonetic": "[즈느트르이]",
-          "example_en": "talk gently to kids.",
-          "example_ko": "아이들에게 부드럽게 말하다.",
-          "exampleTarget": "talk gently to kids.",
-          "exampleMeaning": "아이들에게 부드럽게 말하다."
+          "example_en": "She spoke gently to the child.",
+          "example_ko": "그녀는 아이에게 부드럽게 말했다.",
+          "exampleTarget": "She spoke gently to the child.",
+          "exampleMeaning": "그녀는 아이에게 부드럽게 말했다."
         },
         {
           "id": "en_15729",
@@ -95534,14 +95534,14 @@
           "level": "C1",
           "unitId": "unit_157",
           "nodeId": "en_u157_n5",
-          "meaning": "작용",
+          "meaning": "작전 / 운영 / 수술",
           "pronunciation": "[아프어르이쉬어느]",
           "pron": "[아프어르이쉬어느]",
           "phonetic": "[아프어르이쉬어느]",
-          "example_en": "mental operations.",
-          "example_ko": "두뇌 작용.",
-          "exampleTarget": "mental operations.",
-          "exampleMeaning": "두뇌 작용."
+          "example_en": "The rescue operations continued all night.",
+          "example_ko": "구조 작업이 밤새 계속되었다.",
+          "exampleTarget": "The rescue operations continued all night.",
+          "exampleMeaning": "구조 작업이 밤새 계속되었다."
         },
         {
           "id": "en_15730",
@@ -95688,10 +95688,10 @@
           "pronunciation": "[쉬이느이으]",
           "pron": "[쉬이느이으]",
           "phonetic": "[쉬이느이으]",
-          "example_en": "a shining example.",
-          "example_ko": "훌륭한 모범.",
-          "exampleTarget": "a shining example.",
-          "exampleMeaning": "훌륭한 모범."
+          "example_en": "The sun was shining all afternoon.",
+          "example_ko": "오후 내내 해가 빛나고 있었다.",
+          "exampleTarget": "The sun was shining all afternoon.",
+          "exampleMeaning": "오후 내내 해가 빛나고 있었다."
         },
         {
           "id": "en_15803",
@@ -95701,7 +95701,7 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n1",
-          "meaning": "거꾸로의",
+          "meaning": "뒤로 / 거꾸로",
           "pronunciation": "[브애크우어르드즈]",
           "pron": "[브애크우어르드즈]",
           "phonetic": "[브애크우어르드즈]",
@@ -95722,10 +95722,10 @@
           "pronunciation": "[브애르어느]",
           "pron": "[브애르어느]",
           "phonetic": "[브애르어느]",
-          "example_en": "a baron of beef.",
-          "example_ko": "소의 등심.",
-          "exampleTarget": "a baron of beef.",
-          "exampleMeaning": "소의 등심."
+          "example_en": "The baron owned a large castle.",
+          "example_ko": "그 남작은 큰 성을 소유하고 있었다.",
+          "exampleTarget": "The baron owned a large castle.",
+          "exampleMeaning": "그 남작은 큰 성을 소유하고 있었다."
         },
         {
           "id": "en_15805",
@@ -95752,7 +95752,7 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n1",
-          "meaning": "좋아하다",
+          "meaning": "~처럼 / ~하고 싶다 (like의 변형)",
           "pronunciation": "[iike]",
           "pron": "[iike]",
           "phonetic": "[iike]",
@@ -95769,14 +95769,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n1",
-          "meaning": "안내하다",
+          "meaning": "원수 / 안내하다",
           "pronunciation": "[므아르쉬어르]",
           "pron": "[므아르쉬어르]",
           "phonetic": "[므아르쉬어르]",
-          "example_en": "the marshal of France.",
-          "example_ko": "프랑스 육군 원수.",
-          "exampleTarget": "the marshal of France.",
-          "exampleMeaning": "프랑스 육군 원수."
+          "example_en": "The marshal led the parade.",
+          "example_ko": "그 원수가 퍼레이드를 이끌었다.",
+          "exampleTarget": "The marshal led the parade.",
+          "exampleMeaning": "그 원수가 퍼레이드를 이끌었다."
         },
         {
           "id": "en_15808",
@@ -95786,14 +95786,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n1",
-          "meaning": "미미",
+          "meaning": "사소한",
           "pronunciation": "[프트이]",
           "pron": "[프트이]",
           "phonetic": "[프트이]",
-          "example_en": "petty complaints.",
-          "example_ko": "사소한 불만.",
-          "exampleTarget": "petty complaints.",
-          "exampleMeaning": "사소한 불만."
+          "example_en": "Don't argue over petty details.",
+          "example_ko": "사소한 일로 다투지 마라.",
+          "exampleTarget": "Don't argue over petty details.",
+          "exampleMeaning": "사소한 일로 다투지 마라."
         },
         {
           "id": "en_15809",
@@ -95807,10 +95807,10 @@
           "pronunciation": "[므어스아지]",
           "pron": "[므어스아지]",
           "phonetic": "[므어스아지]",
-          "example_en": "give a massage.",
-          "example_ko": "마사지를 해 주다.",
-          "exampleTarget": "give a massage.",
-          "exampleMeaning": "마사지를 해 주다."
+          "example_en": "She gave me a relaxing massage.",
+          "example_ko": "그녀는 나에게 편안한 마사지를 해 주었다.",
+          "exampleTarget": "She gave me a relaxing massage.",
+          "exampleMeaning": "그녀는 나에게 편안한 마사지를 해 주었다."
         },
         {
           "id": "en_15810",
@@ -95871,7 +95871,7 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n2",
-          "meaning": "들음",
+          "meaning": "오디션",
           "pronunciation": "[오드쉬어느]",
           "pron": "[오드쉬어느]",
           "phonetic": "[오드쉬어느]",
@@ -95922,7 +95922,7 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n2",
-          "meaning": "소별장",
+          "meaning": "카지노",
           "pronunciation": "[크어스느오]",
           "pron": "[크어스느오]",
           "phonetic": "[크어스느오]",
@@ -95956,7 +95956,7 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n2",
-          "meaning": "마누라",
+          "meaning": "네덜란드의 / 각자 부담",
           "pronunciation": "[드어츠]",
           "pron": "[드어츠]",
           "phonetic": "[드어츠]",
@@ -95973,14 +95973,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n2",
-          "meaning": "진흥",
+          "meaning": "승진 / 홍보",
           "pronunciation": "[프르어므우쉬어느]",
           "pron": "[프르어므우쉬어느]",
           "phonetic": "[프르어므우쉬어느]",
-          "example_en": "obtain promotion.",
-          "example_ko": "승진하다.",
-          "exampleTarget": "obtain promotion.",
-          "exampleMeaning": "승진하다."
+          "example_en": "She got a promotion at work.",
+          "example_ko": "그녀는 직장에서 승진했다.",
+          "exampleTarget": "She got a promotion at work.",
+          "exampleMeaning": "그녀는 직장에서 승진했다."
         },
         {
           "id": "en_15820",
@@ -95990,14 +95990,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n2",
-          "meaning": "관대",
+          "meaning": "용서",
           "pronunciation": "[프어르브느이스]",
           "pron": "[프어르브느이스]",
           "phonetic": "[프어르브느이스]",
-          "example_en": "ask for forgiveness for ones sins.",
-          "example_ko": "자신의 죄에 대하여 용서를 청하다.",
-          "exampleTarget": "ask for forgiveness for ones sins.",
-          "exampleMeaning": "자신의 죄에 대하여 용서를 청하다."
+          "example_en": "He asked for forgiveness for his mistake.",
+          "example_ko": "그는 자신의 실수에 대해 용서를 구했다.",
+          "exampleTarget": "He asked for forgiveness for his mistake.",
+          "exampleMeaning": "그는 자신의 실수에 대해 용서를 구했다."
         },
         {
           "id": "en_15821",
@@ -96011,10 +96011,10 @@
           "pronunciation": "[츠애느트]",
           "pron": "[츠애느트]",
           "phonetic": "[츠애느트]",
-          "example_en": "The demonstrators chanted slogans as they marched.",
-          "example_ko": "데모대는 구호를 되풀이하면서 행진했다.",
-          "exampleTarget": "The demonstrators chanted slogans as they marched.",
-          "exampleMeaning": "데모대는 구호를 되풀이하면서 행진했다."
+          "example_en": "The fans were chanting the team's name.",
+          "example_ko": "팬들이 팀 이름을 외치고 있었다.",
+          "exampleTarget": "The fans were chanting the team's name.",
+          "exampleMeaning": "팬들이 팀 이름을 외치고 있었다."
         },
         {
           "id": "en_15822",
@@ -96028,10 +96028,10 @@
           "pronunciation": "[드애므이트]",
           "pron": "[드애므이트]",
           "phonetic": "[드애므이트]",
-          "example_en": "Dammit I dropped my house keys on grass.",
-          "example_ko": "제기랄 내가 잔디밭에 집 열쇠를 떨어뜨렸네.",
-          "exampleTarget": "Dammit I dropped my house keys on grass.",
-          "exampleMeaning": "제기랄 내가 잔디밭에 집 열쇠를 떨어뜨렸네."
+          "example_en": "Dammit, I dropped my keys in the grass.",
+          "example_ko": "제기랄, 잔디밭에 집 열쇠를 떨어뜨렸네.",
+          "exampleTarget": "Dammit, I dropped my keys in the grass.",
+          "exampleMeaning": "제기랄, 잔디밭에 집 열쇠를 떨어뜨렸네."
         },
         {
           "id": "en_15823",
@@ -96041,13 +96041,13 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n5",
-          "meaning": "몸에",
+          "meaning": "스펜서 (인명)",
           "pronunciation": "[스프느스어르]",
           "pron": "[스프느스어르]",
           "phonetic": "[스프느스어르]",
-          "example_en": "Spencer works at the local bank downtown everyday.",
+          "example_en": "Spencer works at the local bank downtown every day.",
           "example_ko": "스펜서는 매일 시내에 있는 현지 은행에서 일합니다.",
-          "exampleTarget": "Spencer works at the local bank downtown everyday.",
+          "exampleTarget": "Spencer works at the local bank downtown every day.",
           "exampleMeaning": "스펜서는 매일 시내에 있는 현지 은행에서 일합니다."
         },
         {
@@ -96062,10 +96062,10 @@
           "pronunciation": "[스어느이]",
           "pron": "[스어느이]",
           "phonetic": "[스어느이]",
-          "example_en": "a sunny day.",
-          "example_ko": "햇빛이 찬란한 날.",
-          "exampleTarget": "a sunny day.",
-          "exampleMeaning": "햇빛이 찬란한 날."
+          "example_en": "It was a sunny day at the beach.",
+          "example_ko": "해변은 화창한 날이었다.",
+          "exampleTarget": "It was a sunny day at the beach.",
+          "exampleMeaning": "해변은 화창한 날이었다."
         },
         {
           "id": "en_15825",
@@ -96079,10 +96079,10 @@
           "pronunciation": "[프애크이으]",
           "pron": "[프애크이으]",
           "phonetic": "[프애크이으]",
-          "example_en": "do ones packing.",
-          "example_ko": "포장하다.",
-          "exampleTarget": "do ones packing.",
-          "exampleMeaning": "포장하다."
+          "example_en": "She is packing her bags for the trip.",
+          "example_ko": "그녀는 여행을 위해 짐을 싸고 있다.",
+          "exampleTarget": "She is packing her bags for the trip.",
+          "exampleMeaning": "그녀는 여행을 위해 짐을 싸고 있다."
         },
         {
           "id": "en_15826",
@@ -96113,10 +96113,10 @@
           "pronunciation": "[크우스츠어느이으]",
           "pron": "[크우스츠어느이으]",
           "phonetic": "[크우스츠어느이으]",
-          "example_en": "give a person a questioning look.",
-          "example_ko": "의아스러운 표정으로 남을 보다.",
-          "exampleTarget": "give a person a questioning look.",
-          "exampleMeaning": "의아스러운 표정으로 남을 보다."
+          "example_en": "The teacher gave me a questioning look.",
+          "example_ko": "선생님이 나에게 의아한 표정을 지으셨다.",
+          "exampleTarget": "The teacher gave me a questioning look.",
+          "exampleMeaning": "선생님이 나에게 의아한 표정을 지으셨다."
         },
         {
           "id": "en_15828",
@@ -96126,14 +96126,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n5",
-          "meaning": "공평한",
+          "meaning": "불공평한",
           "pronunciation": "[unfair]",
           "pron": "[unfair]",
           "phonetic": "[unfair]",
-          "example_en": "receive unfair treatment.",
-          "example_ko": "불공평한 대우를 받다.",
-          "exampleTarget": "receive unfair treatment.",
-          "exampleMeaning": "불공평한 대우를 받다."
+          "example_en": "That decision was unfair to everyone.",
+          "example_ko": "그 결정은 모두에게 불공평했다.",
+          "exampleTarget": "That decision was unfair to everyone.",
+          "exampleMeaning": "그 결정은 모두에게 불공평했다."
         },
         {
           "id": "en_15829",
@@ -96143,14 +96143,14 @@
           "level": "C1",
           "unitId": "unit_158",
           "nodeId": "en_u158_n5",
-          "meaning": "인정된 / 공인된",
+          "meaning": "인정했다 / 인정된",
           "pronunciation": "[애드므트이드]",
           "pron": "[애드므트이드]",
           "phonetic": "[애드므트이드]",
-          "example_en": "an admitted fact.",
-          "example_ko": "공공연한 사실.",
-          "exampleTarget": "an admitted fact.",
-          "exampleMeaning": "공공연한 사실."
+          "example_en": "He admitted his mistake.",
+          "example_ko": "그는 자신의 실수를 인정했다.",
+          "exampleTarget": "He admitted his mistake.",
+          "exampleMeaning": "그는 자신의 실수를 인정했다."
         },
         {
           "id": "en_15830",
@@ -96164,10 +96164,10 @@
           "pronunciation": "[애느스에스트어르]",
           "pron": "[애느스에스트어르]",
           "phonetic": "[애느스에스트어르]",
-          "example_en": "ancestor worship.",
-          "example_ko": "조상 숭배.",
-          "exampleTarget": "ancestor worship.",
-          "exampleMeaning": "조상 숭배."
+          "example_en": "My ancestors came from the north.",
+          "example_ko": "나의 조상들은 북쪽에서 왔다.",
+          "exampleTarget": "My ancestors came from the north.",
+          "exampleMeaning": "나의 조상들은 북쪽에서 왔다."
         }
       ],
       "nodes": [
@@ -96276,14 +96276,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n1",
-          "meaning": "빌기",
+          "meaning": "기도들",
           "pronunciation": "[프르어르]",
           "pron": "[프르어르]",
           "phonetic": "[프르어르]",
-          "example_en": "silent prayer.",
-          "example_ko": "묵도.",
-          "exampleTarget": "silent prayer.",
-          "exampleMeaning": "묵도."
+          "example_en": "She said her prayers before bed.",
+          "example_ko": "그녀는 잠들기 전에 기도를 했다.",
+          "exampleTarget": "She said her prayers before bed.",
+          "exampleMeaning": "그녀는 잠들기 전에 기도를 했다."
         },
         {
           "id": "en_15902",
@@ -96297,10 +96297,10 @@
           "pronunciation": "[프르아이드]",
           "pron": "[프르아이드]",
           "phonetic": "[프르아이드]",
-          "example_en": "fried chicken.",
-          "example_ko": "프라이드 치킨, 기름에 튀긴 닭 요리.",
-          "exampleTarget": "fried chicken.",
-          "exampleMeaning": "프라이드 치킨, 기름에 튀긴 닭 요리."
+          "example_en": "We had fried fish for dinner.",
+          "example_ko": "우리는 저녁으로 생선튀김을 먹었다.",
+          "exampleTarget": "We had fried fish for dinner.",
+          "exampleMeaning": "우리는 저녁으로 생선튀김을 먹었다."
         },
         {
           "id": "en_15903",
@@ -96310,14 +96310,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n1",
-          "meaning": "큰거리",
+          "meaning": "대로 / 큰길",
           "pronunciation": "[애브어느이]",
           "pron": "[애브어느이]",
           "phonetic": "[애브어느이]",
-          "example_en": "Fifth Avenue5.",
-          "example_ko": "번가 .",
-          "exampleTarget": "Fifth Avenue5.",
-          "exampleMeaning": "번가 ."
+          "example_en": "The shop is on a busy avenue.",
+          "example_ko": "그 가게는 번화한 대로에 있다.",
+          "exampleTarget": "The shop is on a busy avenue.",
+          "exampleMeaning": "그 가게는 번화한 대로에 있다."
         },
         {
           "id": "en_15904",
@@ -96327,7 +96327,7 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n1",
-          "meaning": "걸어서",
+          "meaning": "여울 / 포드 (인명)",
           "pronunciation": "[프오르드]",
           "pron": "[프오르드]",
           "phonetic": "[프오르드]",
@@ -96361,14 +96361,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n1",
-          "meaning": "서임",
+          "meaning": "투자",
           "pronunciation": "[이느브스트므어느트]",
           "pron": "[이느브스트므어느트]",
           "phonetic": "[이느브스트므어느트]",
-          "example_en": "stock investment.",
-          "example_ko": "주식 투자.",
-          "exampleTarget": "stock investment.",
-          "exampleMeaning": "주식 투자."
+          "example_en": "This was a good investment.",
+          "example_ko": "이것은 좋은 투자였다.",
+          "exampleTarget": "This was a good investment.",
+          "exampleMeaning": "이것은 좋은 투자였다."
         },
         {
           "id": "en_15907",
@@ -96382,10 +96382,10 @@
           "pronunciation": "[르브이]",
           "pron": "[르브이]",
           "phonetic": "[르브이]",
-          "example_en": "above rubies.",
-          "example_ko": "아주 귀중한.",
-          "exampleTarget": "above rubies.",
-          "exampleMeaning": "아주 귀중한."
+          "example_en": "She wore a ruby ring.",
+          "example_ko": "그녀는 루비 반지를 끼고 있었다.",
+          "exampleTarget": "She wore a ruby ring.",
+          "exampleMeaning": "그녀는 루비 반지를 끼고 있었다."
         },
         {
           "id": "en_15908",
@@ -96399,10 +96399,10 @@
           "pronunciation": "[스르어브르이트]",
           "pron": "[스르어브르이트]",
           "phonetic": "[스르어브르이트]",
-          "example_en": "celebrate ones birthday.",
-          "example_ko": "생일을 축하하다.",
-          "exampleTarget": "celebrate ones birthday.",
-          "exampleMeaning": "생일을 축하하다."
+          "example_en": "We are celebrating her birthday tonight.",
+          "example_ko": "우리는 오늘 밤 그녀의 생일을 축하하고 있다.",
+          "exampleTarget": "We are celebrating her birthday tonight.",
+          "exampleMeaning": "우리는 오늘 밤 그녀의 생일을 축하하고 있다."
         },
         {
           "id": "en_15909",
@@ -96412,14 +96412,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n1",
-          "meaning": "격돌하다",
+          "meaning": "들이받다 / 숫양",
           "pronunciation": "[르애므]",
           "pron": "[르애므]",
           "phonetic": "[르애므]",
-          "example_en": "ram ones head against a post.",
-          "example_ko": "기둥에 머리를 들이받다.",
-          "exampleTarget": "ram ones head against a post.",
-          "exampleMeaning": "기둥에 머리를 들이받다."
+          "example_en": "A ram stood on the rocky hill.",
+          "example_ko": "숫양 한 마리가 바위 언덕에 서 있었다.",
+          "exampleTarget": "A ram stood on the rocky hill.",
+          "exampleMeaning": "숫양 한 마리가 바위 언덕에 서 있었다."
         },
         {
           "id": "en_15910",
@@ -96497,14 +96497,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n2",
-          "meaning": "대목장",
+          "meaning": "목장",
           "pronunciation": "[르애느츠]",
           "pron": "[르애느츠]",
           "phonetic": "[르애느츠]",
-          "example_en": "a chicken ranch.",
-          "example_ko": "양계장.",
-          "exampleTarget": "a chicken ranch.",
-          "exampleMeaning": "양계장."
+          "example_en": "They live on a cattle ranch.",
+          "example_ko": "그들은 소 목장에서 산다.",
+          "exampleTarget": "They live on a cattle ranch.",
+          "exampleMeaning": "그들은 소 목장에서 산다."
         },
         {
           "id": "en_15915",
@@ -96514,14 +96514,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n2",
-          "meaning": "안전한",
+          "meaning": "더 안전한",
           "pronunciation": "[스에이프]",
           "pron": "[스에이프]",
           "phonetic": "[스에이프]",
-          "example_en": "a safe place to swim.",
-          "example_ko": "안심하고 수영할 수 있는 곳.",
-          "exampleTarget": "a safe place to swim.",
-          "exampleMeaning": "안심하고 수영할 수 있는 곳."
+          "example_en": "This road is safer at night.",
+          "example_ko": "이 길은 밤에 더 안전하다.",
+          "exampleTarget": "This road is safer at night.",
+          "exampleMeaning": "이 길은 밤에 더 안전하다."
         },
         {
           "id": "en_15916",
@@ -96531,14 +96531,14 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n2",
-          "meaning": "닳아빠지다",
+          "meaning": "닳은 / 지친 (wear의 과거분사)",
           "pronunciation": "[우오르느]",
           "pron": "[우오르느]",
           "phonetic": "[우오르느]",
-          "example_en": "a worn coat.",
-          "example_ko": "닳아서 해진 외투.",
-          "exampleTarget": "a worn coat.",
-          "exampleMeaning": "닳아서 해진 외투."
+          "example_en": "These shoes are worn out.",
+          "example_ko": "이 신발은 닳아서 낡았다.",
+          "exampleTarget": "These shoes are worn out.",
+          "exampleMeaning": "이 신발은 닳아서 낡았다."
         },
         {
           "id": "en_15917",
@@ -96603,10 +96603,10 @@
           "pronunciation": "[어스므이으]",
           "pron": "[어스므이으]",
           "phonetic": "[어스므이으]",
-          "example_en": "assuming there is not going to be a nuclear war.",
-          "example_ko": "핵전쟁은 일어나지 않는다고 일단 가정하여.",
-          "exampleTarget": "assuming there is not going to be a nuclear war.",
-          "exampleMeaning": "핵전쟁은 일어나지 않는다고 일단 가정하여."
+          "example_en": "Assuming the weather is good, we will leave at six.",
+          "example_ko": "날씨가 좋다고 가정하면 우리는 여섯 시에 출발한다.",
+          "exampleTarget": "Assuming the weather is good, we will leave at six.",
+          "exampleMeaning": "날씨가 좋다고 가정하면 우리는 여섯 시에 출발한다."
         },
         {
           "id": "en_15921",
@@ -96654,10 +96654,10 @@
           "pronunciation": "[스애으크스브이으]",
           "pron": "[스애으크스브이으]",
           "phonetic": "[스애으크스브이으]",
-          "example_en": "harvest thanksgiving.",
-          "example_ko": "추수 감사제.",
-          "exampleTarget": "harvest thanksgiving.",
-          "exampleMeaning": "추수 감사제."
+          "example_en": "Our family gathers for Thanksgiving every year.",
+          "example_ko": "우리 가족은 매년 추수감사절에 모인다.",
+          "exampleTarget": "Our family gathers for Thanksgiving every year.",
+          "exampleMeaning": "우리 가족은 매년 추수감사절에 모인다."
         },
         {
           "id": "en_15924",
@@ -96739,10 +96739,10 @@
           "pronunciation": "[misunderstanding]",
           "pron": "[misunderstanding]",
           "phonetic": "[misunderstanding]",
-          "example_en": "misunderstandings between friends.",
-          "example_ko": "친구 사이의 불화.",
-          "exampleTarget": "misunderstandings between friends.",
-          "exampleMeaning": "친구 사이의 불화."
+          "example_en": "There was a small misunderstanding between us.",
+          "example_ko": "우리 사이에 작은 오해가 있었다.",
+          "exampleTarget": "There was a small misunderstanding between us.",
+          "exampleMeaning": "우리 사이에 작은 오해가 있었다."
         },
         {
           "id": "en_15929",
@@ -96756,10 +96756,10 @@
           "pronunciation": "[이므이느어트이]",
           "pron": "[이므이느어트이]",
           "phonetic": "[이므이느어트이]",
-          "example_en": "give a person immunity to a disease.",
-          "example_ko": "남에게 병에 대한 면역성을 주다.",
-          "exampleTarget": "give a person immunity to a disease.",
-          "exampleMeaning": "남에게 병에 대한 면역성을 주다."
+          "example_en": "The vaccine gives immunity to the virus.",
+          "example_ko": "그 백신은 바이러스에 대한 면역을 준다.",
+          "exampleTarget": "The vaccine gives immunity to the virus.",
+          "exampleMeaning": "그 백신은 바이러스에 대한 면역을 준다."
         },
         {
           "id": "en_15930",
@@ -96769,7 +96769,7 @@
           "level": "C1",
           "unitId": "unit_159",
           "nodeId": "en_u159_n5",
-          "meaning": "강씨",
+          "meaning": "강 (성씨)",
           "pronunciation": "[kang]",
           "pron": "[kang]",
           "phonetic": "[kang]",
@@ -96924,9 +96924,9 @@
           "pron": "[이드르이어느]",
           "phonetic": "[이드르이어느]",
           "example_en": "Adrian scored two goals during the championship match.",
-          "example_ko": "에이드리언은 결승전 경기 동안 두 골을 넣었습니다.",
+          "example_ko": "아드리안은 결승전에서 두 골을 넣었습니다.",
           "exampleTarget": "Adrian scored two goals during the championship match.",
-          "exampleMeaning": "에이드리언은 결승전 경기 동안 두 골을 넣었습니다."
+          "exampleMeaning": "아드리안은 결승전에서 두 골을 넣었습니다."
         },
         {
           "id": "en_16004",
@@ -96936,14 +96936,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n1",
-          "meaning": "교통순위우선",
+          "meaning": "우선순위",
           "pronunciation": "[프르아이오르어트이]",
           "pron": "[프르아이오르어트이]",
           "phonetic": "[프르아이오르어트이]",
-          "example_en": "priority of birth.",
-          "example_ko": "먼저 태어남.",
-          "exampleTarget": "priority of birth.",
-          "exampleMeaning": "먼저 태어남."
+          "example_en": "Safety is our top priority.",
+          "example_ko": "안전이 우리의 최우선 순위다.",
+          "exampleTarget": "Safety is our top priority.",
+          "exampleMeaning": "안전이 우리의 최우선 순위다."
         },
         {
           "id": "en_16005",
@@ -96970,14 +96970,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n1",
-          "meaning": "기쁜",
+          "meaning": "더 행복한",
           "pronunciation": "[흐애프이]",
           "pron": "[흐애프이]",
           "phonetic": "[흐애프이]",
-          "example_en": "Im happy to hear your voice.",
-          "example_ko": "당신 목소리를 들으니 기쁘군요.",
-          "exampleTarget": "Im happy to hear your voice.",
-          "exampleMeaning": "당신 목소리를 들으니 기쁘군요."
+          "example_en": "She looks happier than before.",
+          "example_ko": "그녀는 전보다 더 행복해 보인다.",
+          "exampleTarget": "She looks happier than before.",
+          "exampleMeaning": "그녀는 전보다 더 행복해 보인다."
         },
         {
           "id": "en_16007",
@@ -96987,7 +96987,7 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n1",
-          "meaning": "대상의",
+          "meaning": "칸 (지배자 호칭)",
           "pronunciation": "[크아느]",
           "pron": "[크아느]",
           "phonetic": "[크아느]",
@@ -97008,10 +97008,10 @@
           "pronunciation": "[스트르어르이으]",
           "pron": "[스트르어르이으]",
           "phonetic": "[스트르어르이으]",
-          "example_en": "a struggling painter.",
-          "example_ko": "분투하는 화가.",
-          "exampleTarget": "a struggling painter.",
-          "exampleMeaning": "분투하는 화가."
+          "example_en": "He is struggling to finish the report.",
+          "example_ko": "그는 보고서를 끝내려고 애쓰고 있다.",
+          "exampleTarget": "He is struggling to finish the report.",
+          "exampleMeaning": "그는 보고서를 끝내려고 애쓰고 있다."
         },
         {
           "id": "en_16009",
@@ -97021,14 +97021,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n1",
-          "meaning": "더큰",
+          "meaning": "더 큰",
           "pronunciation": "[르아르즈]",
           "pron": "[르아르즈]",
           "phonetic": "[르아르즈]",
-          "example_en": "a large room.",
-          "example_ko": "널찍한 방.",
-          "exampleTarget": "a large room.",
-          "exampleMeaning": "널찍한 방."
+          "example_en": "This apartment is larger than ours.",
+          "example_ko": "이 아파트는 우리 것보다 크다.",
+          "exampleTarget": "This apartment is larger than ours.",
+          "exampleMeaning": "이 아파트는 우리 것보다 크다."
         },
         {
           "id": "en_16010",
@@ -97038,14 +97038,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n1",
-          "meaning": "십일월",
+          "meaning": "11월",
           "pronunciation": "[느오브므브어르]",
           "pron": "[느오브므브어르]",
           "phonetic": "[느오브므브어르]",
           "example_en": "Our annual family reunion happens in late November.",
-          "example_ko": "우리의 연례 가족 모임은 십일월 말에 열립니다.",
+          "example_ko": "우리의 연례 가족 모임은 11월 말에 열립니다.",
           "exampleTarget": "Our annual family reunion happens in late November.",
-          "exampleMeaning": "우리의 연례 가족 모임은 십일월 말에 열립니다."
+          "exampleMeaning": "우리의 연례 가족 모임은 11월 말에 열립니다."
         },
         {
           "id": "en_16011",
@@ -97072,14 +97072,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "버찌",
+          "meaning": "체리 / 버찌",
           "pronunciation": "[츠르이]",
           "pron": "[츠르이]",
           "phonetic": "[츠르이]",
-          "example_en": "Life is no bag of cherries.",
-          "example_ko": "인생에는 즐거움만 있는 것은 아니다.",
-          "exampleTarget": "Life is no bag of cherries.",
-          "exampleMeaning": "인생에는 즐거움만 있는 것은 아니다."
+          "example_en": "The cake is topped with fresh cherries.",
+          "example_ko": "그 케이크 위에는 신선한 체리가 올려져 있다.",
+          "exampleTarget": "The cake is topped with fresh cherries.",
+          "exampleMeaning": "그 케이크 위에는 신선한 체리가 올려져 있다."
         },
         {
           "id": "en_16013",
@@ -97106,14 +97106,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "찬양",
+          "meaning": "축하 / 기념",
           "pronunciation": "[스르어브르이쉬어느]",
           "pron": "[스르어브르이쉬어느]",
           "phonetic": "[스르어브르이쉬어느]",
-          "example_en": "hold a celebration.",
-          "example_ko": "축하연을 열다.",
-          "exampleTarget": "hold a celebration.",
-          "exampleMeaning": "축하연을 열다."
+          "example_en": "The wedding celebration lasted all night.",
+          "example_ko": "결혼 축하연은 밤새 이어졌다.",
+          "exampleTarget": "The wedding celebration lasted all night.",
+          "exampleMeaning": "결혼 축하연은 밤새 이어졌다."
         },
         {
           "id": "en_16015",
@@ -97123,14 +97123,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "모르는",
+          "meaning": "의식이 없는 / 무의식적인",
           "pronunciation": "[어느크아느쉬어스]",
           "pron": "[어느크아느쉬어스]",
           "phonetic": "[어느크아느쉬어스]",
-          "example_en": "be unconscious of a change.",
-          "example_ko": "변화를 깨닫지 못하고 있다.",
-          "exampleTarget": "be unconscious of a change.",
-          "exampleMeaning": "변화를 깨닫지 못하고 있다."
+          "example_en": "The patient was unconscious for two hours.",
+          "example_ko": "그 환자는 두 시간 동안 의식이 없었다.",
+          "exampleTarget": "The patient was unconscious for two hours.",
+          "exampleMeaning": "그 환자는 두 시간 동안 의식이 없었다."
         },
         {
           "id": "en_16016",
@@ -97140,14 +97140,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "공정히",
+          "meaning": "꽤 / 공정하게",
           "pronunciation": "[프에어르이]",
           "pron": "[프에어르이]",
           "phonetic": "[프에어르이]",
-          "example_en": "act fairly by all men.",
-          "example_ko": "모든 사람에게 공정하게 행동하다.",
-          "exampleTarget": "act fairly by all men.",
-          "exampleMeaning": "모든 사람에게 공정하게 행동하다."
+          "example_en": "The test was fairly easy.",
+          "example_ko": "그 시험은 꽤 쉬웠다.",
+          "exampleTarget": "The test was fairly easy.",
+          "exampleMeaning": "그 시험은 꽤 쉬웠다."
         },
         {
           "id": "en_16017",
@@ -97157,14 +97157,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "인정하다",
+          "meaning": "알아보다 / 인정하다",
           "pronunciation": "[르크어느이즈]",
           "pron": "[르크어느이즈]",
           "phonetic": "[르크어느이즈]",
-          "example_en": "recognize defeat.",
-          "example_ko": "패배를 인정하다.",
-          "exampleTarget": "recognize defeat.",
-          "exampleMeaning": "패배를 인정하다."
+          "example_en": "I didn't recognise you with glasses.",
+          "example_ko": "안경을 쓴 너를 알아보지 못했어.",
+          "exampleTarget": "I didn't recognise you with glasses.",
+          "exampleMeaning": "안경을 쓴 너를 알아보지 못했어."
         },
         {
           "id": "en_16018",
@@ -97191,14 +97191,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n2",
-          "meaning": "발광",
+          "meaning": "방사선 / 복사",
           "pronunciation": "[르이드이이쉬어느]",
           "pron": "[르이드이이쉬어느]",
           "phonetic": "[르이드이이쉬어느]",
-          "example_en": "radiation of heat.",
-          "example_ko": "열의 방사.",
-          "exampleTarget": "radiation of heat.",
-          "exampleMeaning": "열의 방사."
+          "example_en": "The sun's radiation can harm your skin.",
+          "example_ko": "햇빛의 복사는 피부에 해로울 수 있다.",
+          "exampleTarget": "The sun's radiation can harm your skin.",
+          "exampleMeaning": "햇빛의 복사는 피부에 해로울 수 있다."
         },
         {
           "id": "en_16020",
@@ -97212,10 +97212,10 @@
           "pronunciation": "[르에이느]",
           "pron": "[르에이느]",
           "phonetic": "[르에이느]",
-          "example_en": "heavy rain.",
-          "example_ko": "폭우.",
-          "exampleTarget": "heavy rain.",
-          "exampleMeaning": "폭우."
+          "example_en": "It is raining heavily outside.",
+          "example_ko": "밖에 비가 세차게 내리고 있다.",
+          "exampleTarget": "It is raining heavily outside.",
+          "exampleMeaning": "밖에 비가 세차게 내리고 있다."
         },
         {
           "id": "en_16021",
@@ -97242,14 +97242,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n5",
-          "meaning": "허파",
+          "meaning": "폐",
           "pronunciation": "[르어으]",
           "pron": "[르어으]",
           "phonetic": "[르어으]",
-          "example_en": "a lung disease.",
-          "example_ko": "폐질환 폐병.",
-          "exampleTarget": "a lung disease.",
-          "exampleMeaning": "폐질환 폐병."
+          "example_en": "Smoking damages your lungs.",
+          "example_ko": "흡연은 폐를 손상시킨다.",
+          "exampleTarget": "Smoking damages your lungs.",
+          "exampleMeaning": "흡연은 폐를 손상시킨다."
         },
         {
           "id": "en_16023",
@@ -97259,7 +97259,7 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n5",
-          "meaning": "명수",
+          "meaning": "구체적으로 / 특히",
           "pronunciation": "[스프이스프이크어르이]",
           "pron": "[스프이스프이크어르이]",
           "phonetic": "[스프이스프이크어르이]",
@@ -97293,14 +97293,14 @@
           "level": "C1",
           "unitId": "unit_160",
           "nodeId": "en_u160_n5",
-          "meaning": "바다거북",
+          "meaning": "거북",
           "pronunciation": "[트어르트르]",
           "pron": "[트어르트르]",
           "phonetic": "[트어르트르]",
-          "example_en": "He told Laura to remain calm but at that point the catamaran turtled turning upside down and dragging the girl under.",
-          "example_ko": "그가 로라에게 침착하게 있으라고 말했는데 바로 그 순간에 뗏목이 전복되며 거꾸로 뒤집혀 로라가 아래로 끌려들어갔다.",
-          "exampleTarget": "He told Laura to remain calm but at that point the catamaran turtled turning upside down and dragging the girl under.",
-          "exampleMeaning": "그가 로라에게 침착하게 있으라고 말했는데 바로 그 순간에 뗏목이 전복되며 거꾸로 뒤집혀 로라가 아래로 끌려들어갔다."
+          "example_en": "A sea turtle swam past our boat.",
+          "example_ko": "바다거북 한 마리가 우리 배 옆을 헤엄쳐 지나갔다.",
+          "exampleTarget": "A sea turtle swam past our boat.",
+          "exampleMeaning": "바다거북 한 마리가 우리 배 옆을 헤엄쳐 지나갔다."
         },
         {
           "id": "en_16026",
@@ -97365,10 +97365,10 @@
           "pronunciation": "[아이드느트어프이]",
           "pron": "[아이드느트어프이]",
           "phonetic": "[아이드느트어프이]",
-          "example_en": "identify handwriting.",
-          "example_ko": "필적을 감정하다.",
-          "exampleTarget": "identify handwriting.",
-          "exampleMeaning": "필적을 감정하다."
+          "example_en": "The witness identified the thief.",
+          "example_ko": "목격자는 그 도둑을 지목했다.",
+          "exampleTarget": "The witness identified the thief.",
+          "exampleMeaning": "목격자는 그 도둑을 지목했다."
         },
         {
           "id": "en_16030",
@@ -97494,14 +97494,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "닫다",
+          "meaning": "가장 가까운",
           "pronunciation": "[크르오즈]",
           "pron": "[크르오즈]",
           "phonetic": "[크르오즈]",
-          "example_en": "close an umbrella.",
-          "example_ko": "우산을 접다.",
-          "exampleTarget": "close an umbrella.",
-          "exampleMeaning": "우산을 접다."
+          "example_en": "This is the closest shop to our house.",
+          "example_ko": "이것은 우리 집에서 가장 가까운 가게다.",
+          "exampleTarget": "This is the closest shop to our house.",
+          "exampleMeaning": "이것은 우리 집에서 가장 가까운 가게다."
         },
         {
           "id": "en_16102",
@@ -97511,14 +97511,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "공동",
+          "meaning": "조합 / 결합",
           "pronunciation": "[크아므브어느이쉬어느]",
           "pron": "[크아므브어느이쉬어느]",
           "phonetic": "[크아므브어느이쉬어느]",
-          "example_en": "make a good combination.",
-          "example_ko": "좋은 결합이 되다.",
-          "exampleTarget": "make a good combination.",
-          "exampleMeaning": "좋은 결합이 되다."
+          "example_en": "The combination of coffee and chocolate is great.",
+          "example_ko": "커피와 초콜릿의 조합은 훌륭하다.",
+          "exampleTarget": "The combination of coffee and chocolate is great.",
+          "exampleMeaning": "커피와 초콜릿의 조합은 훌륭하다."
         },
         {
           "id": "en_16103",
@@ -97549,9 +97549,9 @@
           "pronunciation": "[스에스]",
           "pron": "[스에스]",
           "phonetic": "[스에스]",
-          "example_en": "Seth submitted his final research paper ahead time.",
+          "example_en": "Seth submitted his final research paper ahead of time.",
           "example_ko": "세스는 마감 시간보다 앞서 최종 연구 보고서를 제출했습니다.",
-          "exampleTarget": "Seth submitted his final research paper ahead time.",
+          "exampleTarget": "Seth submitted his final research paper ahead of time.",
           "exampleMeaning": "세스는 마감 시간보다 앞서 최종 연구 보고서를 제출했습니다."
         },
         {
@@ -97562,7 +97562,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "게이브리얼 (인명)",
+          "meaning": "가브리엘 (인명)",
           "pronunciation": "[이브르이어르]",
           "pron": "[이브르이어르]",
           "phonetic": "[이브르이어르]",
@@ -97579,14 +97579,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "탐정",
+          "meaning": "형사들 / 탐정들",
           "pronunciation": "[드이트크트이브]",
           "pron": "[드이트크트이브]",
           "phonetic": "[드이트크트이브]",
-          "example_en": "a private detective.",
-          "example_ko": "사립 탐정.",
-          "exampleTarget": "a private detective.",
-          "exampleMeaning": "사립 탐정."
+          "example_en": "The detectives questioned three witnesses.",
+          "example_ko": "형사들이 목격자 세 명을 심문했다.",
+          "exampleTarget": "The detectives questioned three witnesses.",
+          "exampleMeaning": "형사들이 목격자 세 명을 심문했다."
         },
         {
           "id": "en_16107",
@@ -97596,7 +97596,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "n자",
+          "meaning": "~안에 (프랑스어·스페인어 전치사)",
           "pronunciation": "[에느]",
           "pron": "[에느]",
           "phonetic": "[에느]",
@@ -97617,10 +97617,10 @@
           "pronunciation": "[오르어느이즈드]",
           "pron": "[오르어느이즈드]",
           "phonetic": "[오르어느이즈드]",
-          "example_en": "highly organized.",
-          "example_ko": "잘 정리된.",
-          "exampleTarget": "highly organized.",
-          "exampleMeaning": "잘 정리된."
+          "example_en": "Her desk is always well organized.",
+          "example_ko": "그녀의 책상은 항상 잘 정리되어 있다.",
+          "exampleTarget": "Her desk is always well organized.",
+          "exampleMeaning": "그녀의 책상은 항상 잘 정리되어 있다."
         },
         {
           "id": "en_16109",
@@ -97647,14 +97647,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n1",
-          "meaning": "거트",
+          "meaning": "창자 / 직감",
           "pronunciation": "[어트]",
           "pron": "[어트]",
           "phonetic": "[어트]",
-          "example_en": "the large gut.",
-          "example_ko": "대장.",
-          "exampleTarget": "the large gut.",
-          "exampleMeaning": "대장."
+          "example_en": "He had the gut feeling that something was wrong.",
+          "example_ko": "그는 뭔가 잘못됐다는 직감이 들었다.",
+          "exampleTarget": "He had the gut feeling that something was wrong.",
+          "exampleMeaning": "그는 뭔가 잘못됐다는 직감이 들었다."
         },
         {
           "id": "en_16111",
@@ -97668,10 +97668,10 @@
           "pronunciation": "[스프르느드이드]",
           "pron": "[스프르느드이드]",
           "phonetic": "[스프르느드이드]",
-          "example_en": "a splendid mansion.",
-          "example_ko": "호화로운 저택.",
-          "exampleTarget": "a splendid mansion.",
-          "exampleMeaning": "호화로운 저택."
+          "example_en": "We had a splendid dinner together.",
+          "example_ko": "우리는 함께 근사한 저녁을 먹었다.",
+          "exampleTarget": "We had a splendid dinner together.",
+          "exampleMeaning": "우리는 함께 근사한 저녁을 먹었다."
         },
         {
           "id": "en_16112",
@@ -97715,7 +97715,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n2",
-          "meaning": "제성절의",
+          "meaning": "핼러윈",
           "pronunciation": "[흐애르오느]",
           "pron": "[흐애르오느]",
           "phonetic": "[흐애르오느]",
@@ -97766,14 +97766,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n2",
-          "meaning": "동료",
+          "meaning": "동료들",
           "pronunciation": "[크아므르애드]",
           "pron": "[크아므르애드]",
           "phonetic": "[크아므르애드]",
-          "example_en": "a comrade in arms.",
-          "example_ko": "전우.",
-          "exampleTarget": "a comrade in arms.",
-          "exampleMeaning": "전우."
+          "example_en": "His comrades carried him after the injury.",
+          "example_ko": "동료들이 그가 다친 뒤 그를 업었다.",
+          "exampleTarget": "His comrades carried him after the injury.",
+          "exampleMeaning": "동료들이 그가 다친 뒤 그를 업었다."
         },
         {
           "id": "en_16118",
@@ -97800,14 +97800,14 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n2",
-          "meaning": "발행인",
+          "meaning": "서랍",
           "pronunciation": "[drawer]",
           "pron": "[drawer]",
           "phonetic": "[drawer]",
-          "example_en": "a deep drawer.",
-          "example_ko": "안 길이가 긴 서랍.",
-          "exampleTarget": "a deep drawer.",
-          "exampleMeaning": "안 길이가 긴 서랍."
+          "example_en": "The scissors are in the kitchen drawer.",
+          "example_ko": "가위는 부엌 서랍에 있다.",
+          "exampleTarget": "The scissors are in the kitchen drawer.",
+          "exampleMeaning": "가위는 부엌 서랍에 있다."
         },
         {
           "id": "en_16120",
@@ -97838,9 +97838,9 @@
           "pronunciation": "[크아르스느]",
           "pron": "[크아르스느]",
           "phonetic": "[크아르스느]",
-          "example_en": "Carson bought fresh organic vegetables from farmers market.",
+          "example_en": "Carson bought fresh organic vegetables from the farmers' market.",
           "example_ko": "카슨은 농산물 직판장에서 신선한 유기농 채소를 샀습니다.",
-          "exampleTarget": "Carson bought fresh organic vegetables from farmers market.",
+          "exampleTarget": "Carson bought fresh organic vegetables from the farmers' market.",
           "exampleMeaning": "카슨은 농산물 직판장에서 신선한 유기농 채소를 샀습니다."
         },
         {
@@ -97868,7 +97868,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n5",
-          "meaning": "덧대는",
+          "meaning": "베개",
           "pronunciation": "[프르오]",
           "pron": "[프르오]",
           "phonetic": "[프르오]",
@@ -97885,7 +97885,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n5",
-          "meaning": "금형",
+          "meaning": "트로이 (지명)",
           "pronunciation": "[트르오이]",
           "pron": "[트르오이]",
           "phonetic": "[트르오이]",
@@ -97906,10 +97906,10 @@
           "pronunciation": "[에이스]",
           "pron": "[에이스]",
           "phonetic": "[에이스]",
-          "example_en": "the ace of hearts.",
-          "example_ko": "하트의 에이스.",
-          "exampleTarget": "the ace of hearts.",
-          "exampleMeaning": "하트의 에이스."
+          "example_en": "She played the ace of hearts.",
+          "example_ko": "그녀는 하트 에이스를 냈다.",
+          "exampleTarget": "She played the ace of hearts.",
+          "exampleMeaning": "그녀는 하트 에이스를 냈다."
         },
         {
           "id": "en_16126",
@@ -97936,7 +97936,7 @@
           "level": "C1",
           "unitId": "unit_161",
           "nodeId": "en_u161_n5",
-          "meaning": "찬씨",
+          "meaning": "찬 (성씨)",
           "pronunciation": "[chan]",
           "pron": "[chan]",
           "phonetic": "[chan]",
@@ -97957,10 +97957,10 @@
           "pronunciation": "[흐애므]",
           "pron": "[흐애므]",
           "phonetic": "[흐애므]",
-          "example_en": "ham and eggs.",
-          "example_ko": "햄에그.",
-          "exampleTarget": "ham and eggs.",
-          "exampleMeaning": "햄에그."
+          "example_en": "I had a ham sandwich for lunch.",
+          "example_ko": "나는 점심으로 햄 샌드위치를 먹었다.",
+          "exampleTarget": "I had a ham sandwich for lunch.",
+          "exampleMeaning": "나는 점심으로 햄 샌드위치를 먹었다."
         },
         {
           "id": "en_16129",
@@ -97974,10 +97974,10 @@
           "pronunciation": "[애르어크스이]",
           "pron": "[애르어크스이]",
           "phonetic": "[애르어크스이]",
-          "example_en": "a galaxy of movie stars.",
-          "example_ko": "기라성 같은 영화 스타들의 모임.",
-          "exampleTarget": "a galaxy of movie stars.",
-          "exampleMeaning": "기라성 같은 영화 스타들의 모임."
+          "example_en": "Our galaxy has billions of stars.",
+          "example_ko": "우리 은하에는 수십억 개의 별이 있다.",
+          "exampleTarget": "Our galaxy has billions of stars.",
+          "exampleMeaning": "우리 은하에는 수십억 개의 별이 있다."
         },
         {
           "id": "en_16130",
@@ -98108,9 +98108,9 @@
           "pron": "[스이브애스츠어느]",
           "phonetic": "[스이브애스츠어느]",
           "example_en": "Sebastian scored top marks on his calculus exam.",
-          "example_ko": "세바스티안은 미적분학 시험에서 최고 점수를 받았습니다.",
+          "example_ko": "세바스찬은 미적분학 시험에서 최고 점수를 받았습니다.",
           "exampleTarget": "Sebastian scored top marks on his calculus exam.",
-          "exampleMeaning": "세바스티안은 미적분학 시험에서 최고 점수를 받았습니다."
+          "exampleMeaning": "세바스찬은 미적분학 시험에서 최고 점수를 받았습니다."
         },
         {
           "id": "en_16202",
@@ -98124,9 +98124,9 @@
           "pronunciation": "[즈어르이]",
           "pron": "[즈어르이]",
           "phonetic": "[즈어르이]",
-          "example_en": "She keeps precious silver jewelry inside velvet box.",
+          "example_en": "She keeps precious silver jewelry inside a velvet box.",
           "example_ko": "그녀는 귀중한 은 장신구를 벨벳 상자 안에 보관합니다.",
-          "exampleTarget": "She keeps precious silver jewelry inside velvet box.",
+          "exampleTarget": "She keeps precious silver jewelry inside a velvet box.",
           "exampleMeaning": "그녀는 귀중한 은 장신구를 벨벳 상자 안에 보관합니다."
         },
         {
@@ -98141,10 +98141,10 @@
           "pronunciation": "[르어이즈]",
           "pron": "[르어이즈]",
           "phonetic": "[르어이즈]",
-          "example_en": "several pieces of luggage.",
-          "example_ko": "몇 개의 수화물.",
-          "exampleTarget": "several pieces of luggage.",
-          "exampleMeaning": "몇 개의 수화물."
+          "example_en": "Our luggage arrived two hours late.",
+          "example_ko": "우리 수화물은 두 시간 늦게 도착했다.",
+          "exampleTarget": "Our luggage arrived two hours late.",
+          "exampleMeaning": "우리 수화물은 두 시간 늦게 도착했다."
         },
         {
           "id": "en_16204",
@@ -98154,14 +98154,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n1",
-          "meaning": "몸차림시키다",
+          "meaning": "신랑 / 손질하다",
           "pronunciation": "[르우므]",
           "pron": "[르우므]",
           "phonetic": "[르우므]",
-          "example_en": "the bride and groom.",
-          "example_ko": "신랑 신부.",
-          "exampleTarget": "the bride and groom.",
-          "exampleMeaning": "신랑 신부."
+          "example_en": "The bride and groom danced all evening.",
+          "example_ko": "신랑과 신부는 밤새 춤을 추었다.",
+          "exampleTarget": "The bride and groom danced all evening.",
+          "exampleMeaning": "신랑과 신부는 밤새 춤을 추었다."
         },
         {
           "id": "en_16205",
@@ -98175,10 +98175,10 @@
           "pronunciation": "[우프스]",
           "pron": "[우프스]",
           "phonetic": "[우프스]",
-          "example_en": "Oops I dropped my favorite mug on floor.",
-          "example_ko": "이런 내가 가장 좋아하는 머그잔을 바닥에 떨어뜨렸네요.",
-          "exampleTarget": "Oops I dropped my favorite mug on floor.",
-          "exampleMeaning": "이런 내가 가장 좋아하는 머그잔을 바닥에 떨어뜨렸네요."
+          "example_en": "Oops, I dropped my favorite mug on the floor.",
+          "example_ko": "이런, 내가 가장 좋아하는 머그잔을 바닥에 떨어뜨렸네요.",
+          "exampleTarget": "Oops, I dropped my favorite mug on the floor.",
+          "exampleMeaning": "이런, 내가 가장 좋아하는 머그잔을 바닥에 떨어뜨렸네요."
         },
         {
           "id": "en_16206",
@@ -98205,14 +98205,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n1",
-          "meaning": "결연",
+          "meaning": "동맹 / 연합",
           "pronunciation": "[어르이어느스]",
           "pron": "[어르이어느스]",
           "phonetic": "[어르이어느스]",
-          "example_en": "arrange an alliance.",
-          "example_ko": "결연을 성립시키다.",
-          "exampleTarget": "arrange an alliance.",
-          "exampleMeaning": "결연을 성립시키다."
+          "example_en": "The two countries formed an alliance.",
+          "example_ko": "그 두 나라는 동맹을 맺었다.",
+          "exampleTarget": "The two countries formed an alliance.",
+          "exampleMeaning": "그 두 나라는 동맹을 맺었다."
         },
         {
           "id": "en_16208",
@@ -98222,14 +98222,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n1",
-          "meaning": "동료",
+          "meaning": "친구들",
           "pronunciation": "[브어드이]",
           "pron": "[브어드이]",
           "phonetic": "[브어드이]",
-          "example_en": "a bosom buddy.",
-          "example_ko": "막역한 친구.",
-          "exampleTarget": "a bosom buddy.",
-          "exampleMeaning": "막역한 친구."
+          "example_en": "He went fishing with his buddies.",
+          "example_ko": "그는 친구들과 낚시를 갔다.",
+          "exampleTarget": "He went fishing with his buddies.",
+          "exampleMeaning": "그는 친구들과 낚시를 갔다."
         },
         {
           "id": "en_16209",
@@ -98243,10 +98243,10 @@
           "pronunciation": "[크르우드이으]",
           "pron": "[크르우드이으]",
           "phonetic": "[크르우드이으]",
-          "example_en": "food clothing and shelter.",
-          "example_ko": "의식주.",
-          "exampleTarget": "food clothing and shelter.",
-          "exampleMeaning": "의식주."
+          "example_en": "Warm clothing is necessary in winter.",
+          "example_ko": "겨울에는 따뜻한 옷이 필요하다.",
+          "exampleTarget": "Warm clothing is necessary in winter.",
+          "exampleMeaning": "겨울에는 따뜻한 옷이 필요하다."
         },
         {
           "id": "en_16210",
@@ -98256,14 +98256,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n1",
-          "meaning": "거부된 / 부인된",
+          "meaning": "부인했다 / 거부된",
           "pronunciation": "[드이느이]",
           "pron": "[드이느이]",
           "phonetic": "[드이느이]",
-          "example_en": "deny a charge.",
-          "example_ko": "비난받을 일이 없다고 말하다.",
-          "exampleTarget": "deny a charge.",
-          "exampleMeaning": "비난받을 일이 없다고 말하다."
+          "example_en": "He denied taking the money.",
+          "example_ko": "그는 돈을 가져갔다는 것을 부인했다.",
+          "exampleTarget": "He denied taking the money.",
+          "exampleMeaning": "그는 돈을 가져갔다는 것을 부인했다."
         },
         {
           "id": "en_16211",
@@ -98290,14 +98290,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n2",
-          "meaning": "관계대명사",
+          "meaning": "친척 / 상대적인",
           "pronunciation": "[르어트이브]",
           "pron": "[르어트이브]",
           "phonetic": "[르어트이브]",
-          "example_en": "a near relative.",
-          "example_ko": "근친자.",
-          "exampleTarget": "a near relative.",
-          "exampleMeaning": "근친자."
+          "example_en": "A relative is visiting us this week.",
+          "example_ko": "이번 주에 친척이 우리를 방문한다.",
+          "exampleTarget": "A relative is visiting us this week.",
+          "exampleMeaning": "이번 주에 친척이 우리를 방문한다."
         },
         {
           "id": "en_16213",
@@ -98328,10 +98328,10 @@
           "pronunciation": "[드오]",
           "pron": "[드오]",
           "phonetic": "[드오]",
-          "example_en": "throw ones dough around.",
-          "example_ko": "돈을 낭비하다.",
-          "exampleTarget": "throw ones dough around.",
-          "exampleMeaning": "돈을 낭비하다."
+          "example_en": "She is kneading the dough for bread.",
+          "example_ko": "그녀는 빵 반죽을 치대고 있다.",
+          "exampleTarget": "She is kneading the dough for bread.",
+          "exampleMeaning": "그녀는 빵 반죽을 치대고 있다."
         },
         {
           "id": "en_16215",
@@ -98362,9 +98362,9 @@
           "pronunciation": "[크르이스트느어]",
           "pron": "[크르이스트느어]",
           "phonetic": "[크르이스트느어]",
-          "example_en": "Christina showed her beautiful landscape paintings at gallery.",
+          "example_en": "Christina showed her beautiful landscape paintings at a gallery.",
           "example_ko": "크리스티나는 미술관에서 아름다운 풍경화를 선보였습니다.",
-          "exampleTarget": "Christina showed her beautiful landscape paintings at gallery.",
+          "exampleTarget": "Christina showed her beautiful landscape paintings at a gallery.",
           "exampleMeaning": "크리스티나는 미술관에서 아름다운 풍경화를 선보였습니다."
         },
         {
@@ -98375,14 +98375,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n2",
-          "meaning": "자연",
+          "meaning": "신체적으로 / 물리적으로",
           "pronunciation": "[프즈이크어르이]",
           "pron": "[프즈이크어르이]",
           "phonetic": "[프즈이크어르이]",
           "example_en": "Its physically impossible to travel faster than the speed of light.",
-          "example_ko": "빛의 속도보다 더 빨리 간다는 것은 자연법칙상 불가능한 일이다.",
+          "example_ko": "빛의 속도보다 더 빨리 가는 것은 물리적으로 불가능하다.",
           "exampleTarget": "Its physically impossible to travel faster than the speed of light.",
-          "exampleMeaning": "빛의 속도보다 더 빨리 간다는 것은 자연법칙상 불가능한 일이다."
+          "exampleMeaning": "빛의 속도보다 더 빨리 가는 것은 물리적으로 불가능하다."
         },
         {
           "id": "en_16218",
@@ -98413,9 +98413,9 @@
           "pronunciation": "[스어므애느스어]",
           "pron": "[스어므애느스어]",
           "phonetic": "[스어므애느스어]",
-          "example_en": "Samantha works as a pediatric nurse at hospital.",
+          "example_en": "Samantha works as a pediatric nurse at the hospital.",
           "example_ko": "사만다는 병원에서 소아과 간호사로 근무합니다.",
-          "exampleTarget": "Samantha works as a pediatric nurse at hospital.",
+          "exampleTarget": "Samantha works as a pediatric nurse at the hospital.",
           "exampleMeaning": "사만다는 병원에서 소아과 간호사로 근무합니다."
         },
         {
@@ -98426,14 +98426,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n2",
-          "meaning": "신성하다",
+          "meaning": "영적인 / 정신적인",
           "pronunciation": "[스프르이츠우어르]",
           "pron": "[스프르이츠우어르]",
           "phonetic": "[스프르이츠우어르]",
-          "example_en": "ones spiritual presence.",
-          "example_ko": "정신적 존재.",
-          "exampleTarget": "ones spiritual presence.",
-          "exampleMeaning": "정신적 존재."
+          "example_en": "Music is a spiritual experience for him.",
+          "example_ko": "음악은 그에게 영적인 경험이다.",
+          "exampleTarget": "Music is a spiritual experience for him.",
+          "exampleMeaning": "음악은 그에게 영적인 경험이다."
         },
         {
           "id": "en_16221",
@@ -98443,7 +98443,7 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "폐하",
+          "meaning": "폐하 / 아버지 (고어)",
           "pronunciation": "[스아이어르]",
           "pron": "[스아이어르]",
           "phonetic": "[스아이어르]",
@@ -98464,10 +98464,10 @@
           "pronunciation": "[르오르이으]",
           "pron": "[르오르이으]",
           "phonetic": "[르오르이으]",
-          "example_en": "roaring applause.",
-          "example_ko": "떠나갈 듯한 갈채.",
-          "exampleTarget": "roaring applause.",
-          "exampleMeaning": "떠나갈 듯한 갈채."
+          "example_en": "The lion was roaring in the distance.",
+          "example_ko": "멀리서 사자가 으르렁거리고 있었다.",
+          "exampleTarget": "The lion was roaring in the distance.",
+          "exampleMeaning": "멀리서 사자가 으르렁거리고 있었다."
         },
         {
           "id": "en_16223",
@@ -98481,10 +98481,10 @@
           "pronunciation": "[스트애브]",
           "pron": "[스트애브]",
           "phonetic": "[스트애브]",
-          "example_en": "stab a person to death.",
-          "example_ko": "남을 찔러 죽이다.",
-          "exampleTarget": "stab a person to death.",
-          "exampleMeaning": "남을 찔러 죽이다."
+          "example_en": "He tried to stab the man with a knife.",
+          "example_ko": "그는 칼로 그 남자를 찌르려 했다.",
+          "exampleTarget": "He tried to stab the man with a knife.",
+          "exampleMeaning": "그는 칼로 그 남자를 찌르려 했다."
         },
         {
           "id": "en_16224",
@@ -98494,14 +98494,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "인치들",
+          "meaning": "인치",
           "pronunciation": "[이느츠]",
           "pron": "[이느츠]",
           "phonetic": "[이느츠]",
-          "example_en": "an inch of rain1.",
-          "example_ko": "수 인치의 강우량.",
-          "exampleTarget": "an inch of rain1.",
-          "exampleMeaning": "수 인치의 강우량."
+          "example_en": "The insect is only an inch long.",
+          "example_ko": "그 곤충은 길이가 1인치밖에 안 된다.",
+          "exampleTarget": "The insect is only an inch long.",
+          "exampleMeaning": "그 곤충은 길이가 1인치밖에 안 된다."
         },
         {
           "id": "en_16225",
@@ -98511,14 +98511,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "하인",
+          "meaning": "하인들",
           "pronunciation": "[스어르브어느트]",
           "pron": "[스어르브어느트]",
           "phonetic": "[스어르브어느트]",
-          "example_en": "a domestic servant.",
-          "example_ko": "하인.",
-          "exampleTarget": "a domestic servant.",
-          "exampleMeaning": "하인."
+          "example_en": "The servants prepared the dining room.",
+          "example_ko": "하인들이 식당을 준비했다.",
+          "exampleTarget": "The servants prepared the dining room.",
+          "exampleMeaning": "하인들이 식당을 준비했다."
         },
         {
           "id": "en_16226",
@@ -98532,10 +98532,10 @@
           "pronunciation": "[unexpected]",
           "pron": "[unexpected]",
           "phonetic": "[unexpected]",
-          "example_en": "an unexpected victory.",
-          "example_ko": "뜻밖의 승리.",
-          "exampleTarget": "an unexpected victory.",
-          "exampleMeaning": "뜻밖의 승리."
+          "example_en": "The visit was completely unexpected.",
+          "example_ko": "그 방문은 전혀 예상치 못한 것이었다.",
+          "exampleTarget": "The visit was completely unexpected.",
+          "exampleMeaning": "그 방문은 전혀 예상치 못한 것이었다."
         },
         {
           "id": "en_16227",
@@ -98545,14 +98545,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "내도",
+          "meaning": "도착",
           "pronunciation": "[어르이브어르]",
           "pron": "[어르이브어르]",
           "phonetic": "[어르이브어르]",
-          "example_en": "safe arrival.",
-          "example_ko": "안착.",
-          "exampleTarget": "safe arrival.",
-          "exampleMeaning": "안착."
+          "example_en": "We waited for the arrival of the train.",
+          "example_ko": "우리는 기차 도착을 기다렸다.",
+          "exampleTarget": "We waited for the arrival of the train.",
+          "exampleMeaning": "우리는 기차 도착을 기다렸다."
         },
         {
           "id": "en_16228",
@@ -98566,10 +98566,10 @@
           "pronunciation": "[흐우므프어르]",
           "pron": "[흐우므프어르]",
           "phonetic": "[흐우므프어르]",
-          "example_en": "A little boy whimpered with cold.",
-          "example_ko": "작은 사내아이가 추워서 훌쩍훌쩍 울고 있었다.",
-          "exampleTarget": "A little boy whimpered with cold.",
-          "exampleMeaning": "작은 사내아이가 추워서 훌쩍훌쩍 울고 있었다."
+          "example_en": "The puppy was whimpering under the table.",
+          "example_ko": "강아지가 탁자 밑에서 훌쩍이고 있었다.",
+          "exampleTarget": "The puppy was whimpering under the table.",
+          "exampleMeaning": "강아지가 탁자 밑에서 훌쩍이고 있었다."
         },
         {
           "id": "en_16229",
@@ -98579,14 +98579,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "냄새를",
+          "meaning": "악취 / 악취가 나다",
           "pronunciation": "[스트이으크]",
           "pron": "[스트이으크]",
           "phonetic": "[스트이으크]",
-          "example_en": "a dirty refrigerator that stinks.",
-          "example_ko": "악취 나는 더러운 냉장고.",
-          "exampleTarget": "a dirty refrigerator that stinks.",
-          "exampleMeaning": "악취 나는 더러운 냉장고."
+          "example_en": "The garbage began to stink in the sun.",
+          "example_ko": "쓰레기가 햇볕에 악취를 풍기기 시작했다.",
+          "exampleTarget": "The garbage began to stink in the sun.",
+          "exampleMeaning": "쓰레기가 햇볕에 악취를 풍기기 시작했다."
         },
         {
           "id": "en_16230",
@@ -98596,14 +98596,14 @@
           "level": "C1",
           "unitId": "unit_162",
           "nodeId": "en_u162_n5",
-          "meaning": "전서비둘기",
+          "meaning": "홈런 / 호메로스",
           "pronunciation": "[흐우므어르]",
           "pron": "[흐우므어르]",
           "phonetic": "[흐우므어르]",
           "example_en": "The slugger hit a dramatic ninth inning homer.",
-          "example_ko": "그 강타자는 극적인 구회말 홈런을 쳐냈습니다.",
+          "example_ko": "그 강타자는 9회말에 극적인 홈런을 쳤다.",
           "exampleTarget": "The slugger hit a dramatic ninth inning homer.",
-          "exampleMeaning": "그 강타자는 극적인 구회말 홈런을 쳐냈습니다."
+          "exampleMeaning": "그 강타자는 9회말에 극적인 홈런을 쳤다."
         }
       ],
       "nodes": [
@@ -98750,10 +98750,10 @@
           "pronunciation": "[쉬이르드]",
           "pron": "[쉬이르드]",
           "phonetic": "[쉬이르드]",
-          "example_en": "both sides of the shield.",
-          "example_ko": "방패의 양면.",
-          "exampleTarget": "both sides of the shield.",
-          "exampleMeaning": "방패의 양면."
+          "example_en": "The knight raised his shield.",
+          "example_ko": "기사가 방패를 들어 올렸다.",
+          "exampleTarget": "The knight raised his shield.",
+          "exampleMeaning": "기사가 방패를 들어 올렸다."
         },
         {
           "id": "en_16304",
@@ -98763,7 +98763,7 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n1",
-          "meaning": "포수",
+          "meaning": "슈터 / 사수",
           "pronunciation": "[쉬트어르]",
           "pron": "[쉬트어르]",
           "phonetic": "[쉬트어르]",
@@ -98780,14 +98780,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n1",
-          "meaning": "낭송",
+          "meaning": "리허설 / 연습",
           "pronunciation": "[르이흐어르스어르]",
           "pron": "[르이흐어르스어르]",
           "phonetic": "[르이흐어르스어르]",
-          "example_en": "a concert rehearsal.",
-          "example_ko": "음악회의 연습.",
-          "exampleTarget": "a concert rehearsal.",
-          "exampleMeaning": "음악회의 연습."
+          "example_en": "The band has a rehearsal tonight.",
+          "example_ko": "그 밴드는 오늘 밤 리허설이 있다.",
+          "exampleTarget": "The band has a rehearsal tonight.",
+          "exampleMeaning": "그 밴드는 오늘 밤 리허설이 있다."
         },
         {
           "id": "en_16306",
@@ -98801,10 +98801,10 @@
           "pronunciation": "[드이스트어르브이으]",
           "pron": "[드이스트어르브이으]",
           "phonetic": "[드이스트어르브이으]",
-          "example_en": "a disturbing report.",
-          "example_ko": "사람을 불안하게 하는 보고.",
-          "exampleTarget": "a disturbing report.",
-          "exampleMeaning": "사람을 불안하게 하는 보고."
+          "example_en": "The news was very disturbing.",
+          "example_ko": "그 소식은 아주 충격적이었다.",
+          "exampleTarget": "The news was very disturbing.",
+          "exampleMeaning": "그 소식은 아주 충격적이었다."
         },
         {
           "id": "en_16307",
@@ -98814,14 +98814,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n1",
-          "meaning": "사이렌",
+          "meaning": "사이렌들",
           "pronunciation": "[스이어르어느]",
           "pron": "[스이어르어느]",
           "phonetic": "[스이어르어느]",
-          "example_en": "a siren song.",
-          "example_ko": "감미로운 유혹 저항할 수 없는 매력.",
-          "exampleTarget": "a siren song.",
-          "exampleMeaning": "감미로운 유혹 저항할 수 없는 매력."
+          "example_en": "The sirens woke everyone in the street.",
+          "example_ko": "사이렌 소리가 거리 사람들을 모두 깨웠다.",
+          "exampleTarget": "The sirens woke everyone in the street.",
+          "exampleMeaning": "사이렌 소리가 거리 사람들을 모두 깨웠다."
         },
         {
           "id": "en_16308",
@@ -98848,14 +98848,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n1",
-          "meaning": "먹이를",
+          "meaning": "미끼",
           "pronunciation": "[브에이트]",
           "pron": "[브에이트]",
           "phonetic": "[브에이트]",
-          "example_en": "a live bait.",
-          "example_ko": "산 미끼.",
-          "exampleTarget": "a live bait.",
-          "exampleMeaning": "산 미끼."
+          "example_en": "He used worms as bait for fishing.",
+          "example_ko": "그는 낚시 미끼로 지렁이를 썼다.",
+          "exampleTarget": "He used worms as bait for fishing.",
+          "exampleMeaning": "그는 낚시 미끼로 지렁이를 썼다."
         },
         {
           "id": "en_16310",
@@ -98865,7 +98865,7 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n1",
-          "meaning": "모르핀",
+          "meaning": "헤로인",
           "pronunciation": "[흐르오이느]",
           "pron": "[흐르오이느]",
           "phonetic": "[흐르오이느]",
@@ -98903,9 +98903,9 @@
           "pronunciation": "[르에크스]",
           "pron": "[르에크스]",
           "phonetic": "[르에크스]",
-          "example_en": "Rex is a friendly golden retriever living next.",
+          "example_en": "Rex is a friendly golden retriever living next door.",
           "example_ko": "렉스는 옆집에 사는 다정한 골든 리트리버입니다.",
-          "exampleTarget": "Rex is a friendly golden retriever living next.",
+          "exampleTarget": "Rex is a friendly golden retriever living next door.",
           "exampleMeaning": "렉스는 옆집에 사는 다정한 골든 리트리버입니다."
         },
         {
@@ -98920,9 +98920,9 @@
           "pronunciation": "[브아르느이]",
           "pron": "[브아르느이]",
           "phonetic": "[브아르느이]",
-          "example_en": "Barney ordered fresh black coffee at neighborhood cafe.",
+          "example_en": "Barney ordered fresh black coffee at the neighborhood café.",
           "example_ko": "바니는 동네 카페에서 신선한 블랙커피를 주문했습니다.",
-          "exampleTarget": "Barney ordered fresh black coffee at neighborhood cafe.",
+          "exampleTarget": "Barney ordered fresh black coffee at the neighborhood café.",
           "exampleMeaning": "바니는 동네 카페에서 신선한 블랙커피를 주문했습니다."
         },
         {
@@ -98933,14 +98933,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n2",
-          "meaning": "수다",
+          "meaning": "소문 / 수다",
           "pronunciation": "[아스어프]",
           "pron": "[아스어프]",
           "phonetic": "[아스어프]",
-          "example_en": "a bit of gossip.",
-          "example_ko": "짤막한 가십.",
-          "exampleTarget": "a bit of gossip.",
-          "exampleMeaning": "짤막한 가십."
+          "example_en": "She loves gossip about her neighbors.",
+          "example_ko": "그녀는 이웃에 대한 소문 듣기를 좋아한다.",
+          "exampleTarget": "She loves gossip about her neighbors.",
+          "exampleMeaning": "그녀는 이웃에 대한 소문 듣기를 좋아한다."
         },
         {
           "id": "en_16315",
@@ -98950,14 +98950,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n2",
-          "meaning": "스스로를",
+          "meaning": "겸손한",
           "pronunciation": "[흐어므브르]",
           "pron": "[흐어므브르]",
           "phonetic": "[흐어므브르]",
-          "example_en": "a humble attitude.",
-          "example_ko": "겸손한 태도.",
-          "exampleTarget": "a humble attitude.",
-          "exampleMeaning": "겸손한 태도."
+          "example_en": "He stayed humble despite his success.",
+          "example_ko": "그는 성공에도 불구하고 겸손했다.",
+          "exampleTarget": "He stayed humble despite his success.",
+          "exampleMeaning": "그는 성공에도 불구하고 겸손했다."
         },
         {
           "id": "en_16316",
@@ -98984,14 +98984,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n2",
-          "meaning": "닥치고",
+          "meaning": "위협하다",
           "pronunciation": "[스르트느]",
           "pron": "[스르트느]",
           "phonetic": "[스르트느]",
-          "example_en": "threaten dismissal.",
-          "example_ko": "해고하겠다고 위협하다.",
-          "exampleTarget": "threaten dismissal.",
-          "exampleMeaning": "해고하겠다고 위협하다."
+          "example_en": "He threatened to call the police.",
+          "example_ko": "그는 경찰에 신고하겠다고 위협했다.",
+          "exampleTarget": "He threatened to call the police.",
+          "exampleMeaning": "그는 경찰에 신고하겠다고 위협했다."
         },
         {
           "id": "en_16318",
@@ -99001,7 +99001,7 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n2",
-          "meaning": "｛프랑스어｝",
+          "meaning": "~와 (프랑스어 접속사)",
           "pronunciation": "[에트에]",
           "pron": "[에트에]",
           "phonetic": "[에트에]",
@@ -99018,14 +99018,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n2",
-          "meaning": "지고의",
+          "meaning": "최고의",
           "pronunciation": "[스어프르므]",
           "pron": "[스어프르므]",
           "phonetic": "[스어프르므]",
-          "example_en": "the supreme ruler.",
-          "example_ko": "최고 통치자.",
-          "exampleTarget": "the supreme ruler.",
-          "exampleMeaning": "최고 통치자."
+          "example_en": "The supreme court will decide the case.",
+          "example_ko": "대법원이 그 사건을 판결할 것이다.",
+          "exampleTarget": "The supreme court will decide the case.",
+          "exampleMeaning": "대법원이 그 사건을 판결할 것이다."
         },
         {
           "id": "en_16320",
@@ -99039,10 +99039,10 @@
           "pronunciation": "[브으오]",
           "pron": "[브으오]",
           "phonetic": "[브으오]",
-          "example_en": "Bingo! I got it!",
-          "example_ko": "해냈다 답을 알았어!",
-          "exampleTarget": "Bingo! I got it!",
-          "exampleMeaning": "해냈다 답을 알았어!"
+          "example_en": "Bingo! I found the answer!",
+          "example_ko": "빙고! 답을 찾았어!",
+          "exampleTarget": "Bingo! I found the answer!",
+          "exampleMeaning": "빙고! 답을 찾았어!"
         },
         {
           "id": "en_16321",
@@ -99069,14 +99069,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n5",
-          "meaning": "격앙",
+          "meaning": "흥분 / 기대",
           "pronunciation": "[이크스이트므어느트]",
           "pron": "[이크스이트므어느트]",
           "phonetic": "[이크스이트므어느트]",
-          "example_en": "excitement builds.",
-          "example_ko": "흥분이 고조되다.",
-          "exampleTarget": "excitement builds.",
-          "exampleMeaning": "흥분이 고조되다."
+          "example_en": "The children were full of excitement.",
+          "example_ko": "아이들은 흥분으로 가득 차 있었다.",
+          "exampleTarget": "The children were full of excitement.",
+          "exampleMeaning": "아이들은 흥분으로 가득 차 있었다."
         },
         {
           "id": "en_16323",
@@ -99091,9 +99091,9 @@
           "pron": "[에서]",
           "phonetic": "[에서]",
           "example_en": "Mankind can destroy itself now.",
-          "example_ko": "인류는 이제 스스로를 파괴할 수가 있다 .",
+          "example_ko": "인류는 이제 스스로를 파괴할 수 있다.",
           "exampleTarget": "Mankind can destroy itself now.",
-          "exampleMeaning": "인류는 이제 스스로를 파괴할 수가 있다 ."
+          "exampleMeaning": "인류는 이제 스스로를 파괴할 수 있다."
         },
         {
           "id": "en_16324",
@@ -99154,14 +99154,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n5",
-          "meaning": "죽이는",
+          "meaning": "죽이는 것 / 살인자들",
           "pronunciation": "[크르어르]",
           "pron": "[크르어르]",
           "phonetic": "[크르어르]",
-          "example_en": "Cold winter frost proves harsh killers of crops.",
-          "example_ko": "매서운 겨울 서리는 작물들을 혹독하게 죽이는 원인이 됩니다.",
-          "exampleTarget": "Cold winter frost proves harsh killers of crops.",
-          "exampleMeaning": "매서운 겨울 서리는 작물들을 혹독하게 죽이는 원인이 됩니다."
+          "example_en": "The killers were caught by the police.",
+          "example_ko": "그 살인자들은 경찰에 붙잡혔다.",
+          "exampleTarget": "The killers were caught by the police.",
+          "exampleMeaning": "그 살인자들은 경찰에 붙잡혔다."
         },
         {
           "id": "en_16328",
@@ -99205,14 +99205,14 @@
           "level": "C1",
           "unitId": "unit_163",
           "nodeId": "en_u163_n5",
-          "meaning": "충돌하다",
+          "meaning": "역겨운 / 반칙",
           "pronunciation": "[프아우르]",
           "pron": "[프아우르]",
           "phonetic": "[프아우르]",
-          "example_en": "a foul odor.",
-          "example_ko": "악취.",
-          "exampleTarget": "a foul odor.",
-          "exampleMeaning": "악취."
+          "example_en": "The referee called a foul.",
+          "example_ko": "심판이 반칙을 선언했다.",
+          "exampleTarget": "The referee called a foul.",
+          "exampleMeaning": "심판이 반칙을 선언했다."
         }
       ],
       "nodes": [
@@ -99321,14 +99321,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n1",
-          "meaning": "씨의",
+          "meaning": "혼수 상태",
           "pronunciation": "[크우므어]",
           "pron": "[크우므어]",
           "phonetic": "[크우므어]",
-          "example_en": "fall into a coma.",
-          "example_ko": "혼수 상태에 빠지다.",
-          "exampleTarget": "fall into a coma.",
-          "exampleMeaning": "혼수 상태에 빠지다."
+          "example_en": "The patient fell into a coma after the crash.",
+          "example_ko": "그 환자는 사고 후 혼수 상태에 빠졌다.",
+          "exampleTarget": "The patient fell into a coma after the crash.",
+          "exampleMeaning": "그 환자는 사고 후 혼수 상태에 빠졌다."
         },
         {
           "id": "en_16402",
@@ -99342,9 +99342,9 @@
           "pronunciation": "[르이이으]",
           "pron": "[르이이으]",
           "phonetic": "[르이이으]",
-          "example_en": "Workers were laying fresh bricks along garden path.",
+          "example_en": "Workers were laying fresh bricks along the garden path.",
           "example_ko": "작업자들은 정원 산책로를 따라 새 벽돌을 깔고 있었습니다.",
-          "exampleTarget": "Workers were laying fresh bricks along garden path.",
+          "exampleTarget": "Workers were laying fresh bricks along the garden path.",
           "exampleMeaning": "작업자들은 정원 산책로를 따라 새 벽돌을 깔고 있었습니다."
         },
         {
@@ -99359,10 +99359,10 @@
           "pronunciation": "[크오프이느]",
           "pron": "[크오프이느]",
           "phonetic": "[크오프이느]",
-          "example_en": "in ones coffin.",
-          "example_ko": "죽어서 매장되어.",
-          "exampleTarget": "in ones coffin.",
-          "exampleMeaning": "죽어서 매장되어."
+          "example_en": "They carried the coffin to the church.",
+          "example_ko": "그들은 관을 교회로 옮겼다.",
+          "exampleTarget": "They carried the coffin to the church.",
+          "exampleMeaning": "그들은 관을 교회로 옮겼다."
         },
         {
           "id": "en_16404",
@@ -99406,14 +99406,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n1",
-          "meaning": "더큰",
+          "meaning": "더 큰 (소리)",
           "pronunciation": "[르아우드]",
           "pron": "[르아우드]",
           "phonetic": "[르아우드]",
-          "example_en": "in a loud voice.",
-          "example_ko": "크게 잘 들리는 소리로.",
-          "exampleTarget": "in a loud voice.",
-          "exampleMeaning": "크게 잘 들리는 소리로."
+          "example_en": "Please speak louder, I can't hear you.",
+          "example_ko": "더 크게 말해 주세요, 안 들려요.",
+          "exampleTarget": "Please speak louder, I can't hear you.",
+          "exampleMeaning": "더 크게 말해 주세요, 안 들려요."
         },
         {
           "id": "en_16407",
@@ -99440,14 +99440,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n1",
-          "meaning": "선서하다",
+          "meaning": "선서 / 맹세",
           "pronunciation": "[오스]",
           "pron": "[오스]",
           "phonetic": "[오스]",
-          "example_en": "a false oath.",
-          "example_ko": "거짓 맹세.",
-          "exampleTarget": "a false oath.",
-          "exampleMeaning": "거짓 맹세."
+          "example_en": "The witness took an oath in court.",
+          "example_ko": "그 증인은 법정에서 선서했다.",
+          "exampleTarget": "The witness took an oath in court.",
+          "exampleMeaning": "그 증인은 법정에서 선서했다."
         },
         {
           "id": "en_16409",
@@ -99461,10 +99461,10 @@
           "pronunciation": "[므아브]",
           "pron": "[므아브]",
           "phonetic": "[므아브]",
-          "example_en": "mob psychology.",
-          "example_ko": "군중 심리.",
-          "exampleTarget": "mob psychology.",
-          "exampleMeaning": "군중 심리."
+          "example_en": "An angry mob gathered outside the building.",
+          "example_ko": "화난 군중이 건물 밖에 모여들었다.",
+          "exampleTarget": "An angry mob gathered outside the building.",
+          "exampleMeaning": "화난 군중이 건물 밖에 모여들었다."
         },
         {
           "id": "en_16410",
@@ -99474,14 +99474,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n1",
-          "meaning": "상해",
+          "meaning": "부상들",
           "pronunciation": "[느즈어르이]",
           "pron": "[느즈어르이]",
           "phonetic": "[느즈어르이]",
-          "example_en": "internal injuries.",
-          "example_ko": "내상.",
-          "exampleTarget": "internal injuries.",
-          "exampleMeaning": "내상."
+          "example_en": "He suffered serious injuries in the accident.",
+          "example_ko": "그는 그 사고로 심각한 부상을 입었다.",
+          "exampleTarget": "He suffered serious injuries in the accident.",
+          "exampleMeaning": "그는 그 사고로 심각한 부상을 입었다."
         },
         {
           "id": "en_16411",
@@ -99512,10 +99512,10 @@
           "pronunciation": "[오트아프스이]",
           "pron": "[오트아프스이]",
           "phonetic": "[오트아프스이]",
-          "example_en": "carry out an autopsy.",
-          "example_ko": "부검을 실시하다.",
-          "exampleTarget": "carry out an autopsy.",
-          "exampleMeaning": "부검을 실시하다."
+          "example_en": "The doctor carried out an autopsy.",
+          "example_ko": "의사가 부검을 실시했다.",
+          "exampleTarget": "The doctor carried out an autopsy.",
+          "exampleMeaning": "의사가 부검을 실시했다."
         },
         {
           "id": "en_16413",
@@ -99525,7 +99525,7 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n2",
-          "meaning": "가벼운",
+          "meaning": "공연 / 일자리",
           "pronunciation": "[이]",
           "pron": "[이]",
           "phonetic": "[이]",
@@ -99559,7 +99559,7 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n2",
-          "meaning": "보라",
+          "meaning": "이봐 / 보라 (감탄)",
           "pronunciation": "[르오]",
           "pron": "[르오]",
           "phonetic": "[르오]",
@@ -99576,14 +99576,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n2",
-          "meaning": "보조",
+          "meaning": "도움 / 원조",
           "pronunciation": "[어스트어느스]",
           "pron": "[어스트어느스]",
           "phonetic": "[어스트어느스]",
-          "example_en": "technical assistance.",
-          "example_ko": "기술 원조.",
-          "exampleTarget": "technical assistance.",
-          "exampleMeaning": "기술 원조."
+          "example_en": "She offered assistance to the old man.",
+          "example_ko": "그녀는 그 노인에게 도움을 제안했다.",
+          "exampleTarget": "She offered assistance to the old man.",
+          "exampleMeaning": "그녀는 그 노인에게 도움을 제안했다."
         },
         {
           "id": "en_16417",
@@ -99593,14 +99593,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n2",
-          "meaning": "독무대",
+          "meaning": "독주 / 단독",
           "pronunciation": "[스우르오발음에주의]",
           "pron": "[스우르오발음에주의]",
           "phonetic": "[스우르오발음에주의]",
-          "example_en": "a piano solo.",
-          "example_ko": "피아노 독주.",
-          "exampleTarget": "a piano solo.",
-          "exampleMeaning": "피아노 독주."
+          "example_en": "She played a piano solo at the concert.",
+          "example_ko": "그녀는 콘서트에서 피아노 독주를 했다.",
+          "exampleTarget": "She played a piano solo at the concert.",
+          "exampleMeaning": "그녀는 콘서트에서 피아노 독주를 했다."
         },
         {
           "id": "en_16418",
@@ -99627,7 +99627,7 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n2",
-          "meaning": "어딘가딴곳에",
+          "meaning": "다른 곳에",
           "pronunciation": "[르스흐우에어르]",
           "pron": "[르스흐우에어르]",
           "phonetic": "[르스흐우에어르]",
@@ -99665,10 +99665,10 @@
           "pronunciation": "[르어브어르]",
           "pron": "[르어브어르]",
           "phonetic": "[르어브어르]",
-          "example_en": "rubber boots.",
-          "example_ko": "고무 장화.",
-          "exampleTarget": "rubber boots.",
-          "exampleMeaning": "고무 장화."
+          "example_en": "The ball is made of rubber.",
+          "example_ko": "그 공은 고무로 만들어졌다.",
+          "exampleTarget": "The ball is made of rubber.",
+          "exampleMeaning": "그 공은 고무로 만들어졌다."
         },
         {
           "id": "en_16422",
@@ -99712,14 +99712,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n5",
-          "meaning": "요원",
+          "meaning": "직원 / 인사",
           "pronunciation": "[프어르스어느르]",
           "pron": "[프어르스어느르]",
           "phonetic": "[프어르스어느르]",
-          "example_en": "medical personnel.",
-          "example_ko": "의료 직원.",
-          "exampleTarget": "medical personnel.",
-          "exampleMeaning": "의료 직원."
+          "example_en": "The personnel office is on the second floor.",
+          "example_ko": "인사과는 2층에 있다.",
+          "exampleTarget": "The personnel office is on the second floor.",
+          "exampleMeaning": "인사과는 2층에 있다."
         },
         {
           "id": "en_16425",
@@ -99729,14 +99729,14 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n5",
-          "meaning": "고문",
+          "meaning": "상담사 / 고문",
           "pronunciation": "[크우느스어르어르오느이르와발음이같음]",
           "pron": "[크우느스어르어르오느이르와발음이같음]",
           "phonetic": "[크우느스어르어르오느이르와발음이같음]",
-          "example_en": "a juridical counselor.",
-          "example_ko": "법률 고문.",
-          "exampleTarget": "a juridical counselor.",
-          "exampleMeaning": "법률 고문."
+          "example_en": "The school counselor helped her choose a career.",
+          "example_ko": "진로 상담 선생님이 그녀의 진로 선택을 도왔다.",
+          "exampleTarget": "The school counselor helped her choose a career.",
+          "exampleMeaning": "진로 상담 선생님이 그녀의 진로 선택을 도왔다."
         },
         {
           "id": "en_16426",
@@ -99746,7 +99746,7 @@
           "level": "C1",
           "unitId": "unit_164",
           "nodeId": "en_u164_n5",
-          "meaning": "알렌",
+          "meaning": "앨런 (인명)",
           "pronunciation": "[애르어느]",
           "pron": "[애르어느]",
           "phonetic": "[애르어느]",
@@ -99801,10 +99801,10 @@
           "pronunciation": "[프르우트이으]",
           "pron": "[프르우트이으]",
           "phonetic": "[프르우트이으]",
-          "example_en": "a floating pier.",
-          "example_ko": "부잔교.",
-          "exampleTarget": "a floating pier.",
-          "exampleMeaning": "부잔교."
+          "example_en": "Leaves are floating on the water.",
+          "example_ko": "나뭇잎이 물 위에 떠 있다.",
+          "exampleTarget": "Leaves are floating on the water.",
+          "exampleMeaning": "나뭇잎이 물 위에 떠 있다."
         },
         {
           "id": "en_16430",
@@ -99930,14 +99930,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n1",
-          "meaning": "교환수",
+          "meaning": "운영자 / 기사",
           "pronunciation": "[아프어르이트어르]",
           "pron": "[아프어르이트어르]",
           "phonetic": "[아프어르이트어르]",
-          "example_en": "a cinema operator.",
-          "example_ko": "영사 기사.",
-          "exampleTarget": "a cinema operator.",
-          "exampleMeaning": "영사 기사."
+          "example_en": "The machine operator stopped the line.",
+          "example_ko": "기계 조작원이 라인을 멈췄다.",
+          "exampleTarget": "The machine operator stopped the line.",
+          "exampleMeaning": "기계 조작원이 라인을 멈췄다."
         },
         {
           "id": "en_16502",
@@ -99947,7 +99947,7 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n1",
-          "meaning": "싱씨",
+          "meaning": "싱 (성씨)",
           "pronunciation": "[singh]",
           "pron": "[singh]",
           "phonetic": "[singh]",
@@ -99969,9 +99969,9 @@
           "pron": "[르어느]",
           "phonetic": "[르어느]",
           "example_en": "Leon joined our company as a new designer.",
-          "example_ko": "레온은 신입 디자이너로 우리 회사에 입사했습니다.",
+          "example_ko": "리언은 신입 디자이너로 우리 회사에 입사했습니다.",
           "exampleTarget": "Leon joined our company as a new designer.",
-          "exampleMeaning": "레온은 신입 디자이너로 우리 회사에 입사했습니다."
+          "exampleMeaning": "리언은 신입 디자이너로 우리 회사에 입사했습니다."
         },
         {
           "id": "en_16504",
@@ -99998,14 +99998,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n1",
-          "meaning": "동쪽",
+          "meaning": "동쪽의",
           "pronunciation": "[스트어르느]",
           "pron": "[스트어르느]",
           "phonetic": "[스트어르느]",
-          "example_en": "the Eastern States.",
-          "example_ko": "미국 동부의 여러 주.",
-          "exampleTarget": "the Eastern States.",
-          "exampleMeaning": "미국 동부의 여러 주."
+          "example_en": "They live in the eastern part of the country.",
+          "example_ko": "그들은 나라 동부에 산다.",
+          "exampleTarget": "They live in the eastern part of the country.",
+          "exampleMeaning": "그들은 나라 동부에 산다."
         },
         {
           "id": "en_16506",
@@ -100019,10 +100019,10 @@
           "pronunciation": "[에이]",
           "pron": "[에이]",
           "phonetic": "[에이]",
-          "example_en": "Ay I completely forgot to bring my wallet today.",
-          "example_ko": "아아 내가 오늘 지갑을 챙겨오는 것을 깜빡했네요.",
-          "exampleTarget": "Ay I completely forgot to bring my wallet today.",
-          "exampleMeaning": "아아 내가 오늘 지갑을 챙겨오는 것을 깜빡했네요."
+          "example_en": "Ay, I completely forgot to bring my wallet today.",
+          "example_ko": "아아, 오늘 지갑을 챙겨오는 것을 깜빡했네요.",
+          "exampleTarget": "Ay, I completely forgot to bring my wallet today.",
+          "exampleMeaning": "아아, 오늘 지갑을 챙겨오는 것을 깜빡했네요."
         },
         {
           "id": "en_16507",
@@ -100036,10 +100036,10 @@
           "pronunciation": "[르이므이느이으]",
           "pron": "[르이므이느이으]",
           "phonetic": "[르이므이느이으]",
-          "example_en": "remaining problems.",
-          "example_ko": "남겨진 문제.",
-          "exampleTarget": "remaining problems.",
-          "exampleMeaning": "남겨진 문제."
+          "example_en": "The remaining questions were easy.",
+          "example_ko": "남은 질문들은 쉬웠다.",
+          "exampleTarget": "The remaining questions were easy.",
+          "exampleMeaning": "남은 질문들은 쉬웠다."
         },
         {
           "id": "en_16508",
@@ -100083,7 +100083,7 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n1",
-          "meaning": "예",
+          "meaning": "시 (음계)",
           "pronunciation": "[스이]",
           "pron": "[스이]",
           "phonetic": "[스이]",
@@ -100100,14 +100100,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n2",
-          "meaning": "십이월",
+          "meaning": "12월",
           "pronunciation": "[드이스므브어르]",
           "pron": "[드이스므브어르]",
           "phonetic": "[드이스므브어르]",
           "example_en": "Our family usually travels somewhere warm in December.",
-          "example_ko": "우리 가족은 보통 십이월에 따뜻한 곳으로 여행을 갑니다.",
+          "example_ko": "우리 가족은 보통 12월에 따뜻한 곳으로 여행을 간다.",
           "exampleTarget": "Our family usually travels somewhere warm in December.",
-          "exampleMeaning": "우리 가족은 보통 십이월에 따뜻한 곳으로 여행을 갑니다."
+          "exampleMeaning": "우리 가족은 보통 12월에 따뜻한 곳으로 여행을 간다."
         },
         {
           "id": "en_16512",
@@ -100121,10 +100121,10 @@
           "pronunciation": "[어느아느어므어스]",
           "pron": "[어느아느어므어스]",
           "phonetic": "[어느아느어므어스]",
-          "example_en": "an anonymous letter.",
-          "example_ko": "익명의 편지.",
-          "exampleTarget": "an anonymous letter.",
-          "exampleMeaning": "익명의 편지."
+          "example_en": "She received an anonymous letter.",
+          "example_ko": "그녀는 익명의 편지를 받았다.",
+          "exampleTarget": "She received an anonymous letter.",
+          "exampleMeaning": "그녀는 익명의 편지를 받았다."
         },
         {
           "id": "en_16513",
@@ -100134,14 +100134,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n2",
-          "meaning": "최고",
+          "meaning": "가장 나이 든 / 가장 오래된",
           "pronunciation": "[오르드]",
           "pron": "[오르드]",
           "phonetic": "[오르드]",
-          "example_en": "an old man.",
-          "example_ko": "노인.",
-          "exampleTarget": "an old man.",
-          "exampleMeaning": "노인."
+          "example_en": "This is the oldest building in the city.",
+          "example_ko": "이것은 도시에서 가장 오래된 건물이다.",
+          "exampleTarget": "This is the oldest building in the city.",
+          "exampleMeaning": "이것은 도시에서 가장 오래된 건물이다."
         },
         {
           "id": "en_16514",
@@ -100155,10 +100155,10 @@
           "pronunciation": "[스이크스]",
           "pron": "[스이크스]",
           "phonetic": "[스이크스]",
-          "example_en": "a sixth chord6.",
-          "example_ko": "여섯 번째로.",
-          "exampleTarget": "a sixth chord6.",
-          "exampleMeaning": "여섯 번째로."
+          "example_en": "This is the sixth time we have met.",
+          "example_ko": "우리가 만난 것은 이번이 여섯 번째다.",
+          "exampleTarget": "This is the sixth time we have met.",
+          "exampleMeaning": "우리가 만난 것은 이번이 여섯 번째다."
         },
         {
           "id": "en_16515",
@@ -100172,10 +100172,10 @@
           "pronunciation": "[르어르]",
           "pron": "[르어르]",
           "phonetic": "[르어르]",
-          "example_en": "a grave error.",
-          "example_ko": "심각한 오류.",
-          "exampleTarget": "a grave error.",
-          "exampleMeaning": "심각한 오류."
+          "example_en": "There is an error in this report.",
+          "example_ko": "이 보고서에 오류가 있다.",
+          "exampleTarget": "There is an error in this report.",
+          "exampleMeaning": "이 보고서에 오류가 있다."
         },
         {
           "id": "en_16516",
@@ -100270,14 +100270,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "장학사",
+          "meaning": "방문객",
           "pronunciation": "[브즈이트어르]",
           "pron": "[브즈이트어르]",
           "phonetic": "[브즈이트어르]",
-          "example_en": "visitors at a hotel.",
-          "example_ko": "호텔의 숙박객.",
-          "exampleTarget": "visitors at a hotel.",
-          "exampleMeaning": "호텔의 숙박객."
+          "example_en": "A visitor is waiting for you at the door.",
+          "example_ko": "문 앞에서 방문객이 당신을 기다리고 있다.",
+          "exampleTarget": "A visitor is waiting for you at the door.",
+          "exampleMeaning": "문 앞에서 방문객이 당신을 기다리고 있다."
         },
         {
           "id": "en_16522",
@@ -100291,10 +100291,10 @@
           "pronunciation": "[르]",
           "pron": "[르]",
           "phonetic": "[르]",
-          "example_en": "start giggling at a persons joke.",
-          "example_ko": "남의 농담에 낄낄 웃기 시작하다.",
-          "exampleTarget": "start giggling at a persons joke.",
-          "exampleMeaning": "남의 농담에 낄낄 웃기 시작하다."
+          "example_en": "The girls were giggling in the back row.",
+          "example_ko": "소녀들이 뒷줄에서 낄낄거리고 있었다.",
+          "exampleTarget": "The girls were giggling in the back row.",
+          "exampleMeaning": "소녀들이 뒷줄에서 낄낄거리고 있었다."
         },
         {
           "id": "en_16523",
@@ -100304,14 +100304,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "게이즈",
+          "meaning": "이런 / 세상에 (감탄)",
           "pronunciation": "[즈이즈]",
           "pron": "[즈이즈]",
           "phonetic": "[즈이즈]",
-          "example_en": "Geez you really scared me with that loud noise.",
-          "example_ko": "이런 그 큰 소리로 나를 정말 깜짝 놀라게 했네요.",
-          "exampleTarget": "Geez you really scared me with that loud noise.",
-          "exampleMeaning": "이런 그 큰 소리로 나를 정말 깜짝 놀라게 했네요."
+          "example_en": "Geez, you really scared me with that loud noise.",
+          "example_ko": "이런, 그 큰 소리로 나를 정말 깜짝 놀라게 했네요.",
+          "exampleTarget": "Geez, you really scared me with that loud noise.",
+          "exampleMeaning": "이런, 그 큰 소리로 나를 정말 깜짝 놀라게 했네요."
         },
         {
           "id": "en_16524",
@@ -100321,14 +100321,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "인치",
+          "meaning": "인치들",
           "pronunciation": "[이느츠]",
           "pron": "[이느츠]",
           "phonetic": "[이느츠]",
-          "example_en": "an inch of rain1.",
-          "example_ko": "1인치의 강우량.",
-          "exampleTarget": "an inch of rain1.",
-          "exampleMeaning": "1인치의 강우량."
+          "example_en": "The table is thirty inches wide.",
+          "example_ko": "그 탁자는 폭이 30인치다.",
+          "exampleTarget": "The table is thirty inches wide.",
+          "exampleMeaning": "그 탁자는 폭이 30인치다."
         },
         {
           "id": "en_16525",
@@ -100338,14 +100338,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "구속영장",
+          "meaning": "헌신 / 약속",
           "pronunciation": "[크어므트므어느트]",
           "pron": "[크어므트므어느트]",
           "phonetic": "[크어므트므어느트]",
-          "example_en": "fulfill ones commitments.",
-          "example_ko": "약속을 수행하다.",
-          "exampleTarget": "fulfill ones commitments.",
-          "exampleMeaning": "약속을 수행하다."
+          "example_en": "He kept his commitment to help us.",
+          "example_ko": "그는 우리를 돕겠다는 약속을 지켰다.",
+          "exampleTarget": "He kept his commitment to help us.",
+          "exampleMeaning": "그는 우리를 돕겠다는 약속을 지켰다."
         },
         {
           "id": "en_16526",
@@ -100372,14 +100372,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "비참",
+          "meaning": "비참 / 고통",
           "pronunciation": "[므즈어르이]",
           "pron": "[므즈어르이]",
           "phonetic": "[므즈어르이]",
-          "example_en": "live in misery.",
-          "example_ko": "비참한 생활을 하다.",
-          "exampleTarget": "live in misery.",
-          "exampleMeaning": "비참한 생활을 하다."
+          "example_en": "The war brought years of misery.",
+          "example_ko": "그 전쟁은 수년간의 비참함을 가져왔다.",
+          "exampleTarget": "The war brought years of misery.",
+          "exampleMeaning": "그 전쟁은 수년간의 비참함을 가져왔다."
         },
         {
           "id": "en_16528",
@@ -100389,14 +100389,14 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "도둑질",
+          "meaning": "절도",
           "pronunciation": "[스에프트]",
           "pron": "[스에프트]",
           "phonetic": "[스에프트]",
-          "example_en": "commit a theft.",
-          "example_ko": "도둑질하다.",
-          "exampleTarget": "commit a theft.",
-          "exampleMeaning": "도둑질하다."
+          "example_en": "He was arrested for theft.",
+          "example_ko": "그는 절도로 체포되었다.",
+          "exampleTarget": "He was arrested for theft.",
+          "exampleMeaning": "그는 절도로 체포되었다."
         },
         {
           "id": "en_16529",
@@ -100406,7 +100406,7 @@
           "level": "C1",
           "unitId": "unit_165",
           "nodeId": "en_u165_n5",
-          "meaning": "꿰메",
+          "meaning": "꿰매다 / 제기랄 (감탄)",
           "pronunciation": "[드아르느]",
           "pron": "[드아르느]",
           "phonetic": "[드아르느]",
@@ -100539,14 +100539,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n1",
-          "meaning": "참되다",
+          "meaning": "충실한 / 충직한",
           "pronunciation": "[프이스프어르]",
           "pron": "[프이스프어르]",
           "phonetic": "[프이스프어르]",
-          "example_en": "a faithful wife.",
-          "example_ko": "정숙한 아내.",
-          "exampleTarget": "a faithful wife.",
-          "exampleMeaning": "정숙한 아내."
+          "example_en": "A dog is a faithful friend.",
+          "example_ko": "개는 충직한 친구다.",
+          "exampleTarget": "A dog is a faithful friend.",
+          "exampleMeaning": "개는 충직한 친구다."
         },
         {
           "id": "en_16602",
@@ -100573,14 +100573,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n1",
-          "meaning": "견직물",
+          "meaning": "비단",
           "pronunciation": "[스이르크]",
           "pron": "[스이르크]",
           "phonetic": "[스이르크]",
-          "example_en": "raw silk.",
-          "example_ko": "생사.",
-          "exampleTarget": "raw silk.",
-          "exampleMeaning": "생사."
+          "example_en": "The dress is made of silk.",
+          "example_ko": "그 드레스는 비단으로 만들어졌다.",
+          "exampleTarget": "The dress is made of silk.",
+          "exampleMeaning": "그 드레스는 비단으로 만들어졌다."
         },
         {
           "id": "en_16604",
@@ -100641,14 +100641,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n1",
-          "meaning": "트게하다",
+          "meaning": "남자 / 녀석 (영국 구어)",
           "pronunciation": "[츠애프]",
           "pron": "[츠애프]",
           "phonetic": "[츠애프]",
-          "example_en": "a tough chap.",
-          "example_ko": "억센 녀석.",
-          "exampleTarget": "a tough chap.",
-          "exampleMeaning": "억센 녀석."
+          "example_en": "He is a friendly old chap.",
+          "example_ko": "그는 다정한 노신사다.",
+          "exampleTarget": "He is a friendly old chap.",
+          "exampleMeaning": "그는 다정한 노신사다."
         },
         {
           "id": "en_16608",
@@ -100675,14 +100675,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n1",
-          "meaning": "상등병",
+          "meaning": "상병 / 육체의",
           "pronunciation": "[크오르프어르어르]",
           "pron": "[크오르프어르어르]",
           "phonetic": "[크오르프어르어르]",
-          "example_en": "corporal infirmities.",
-          "example_ko": "육체적 결함.",
-          "exampleTarget": "corporal infirmities.",
-          "exampleMeaning": "육체적 결함."
+          "example_en": "The corporal gave the order.",
+          "example_ko": "그 상병이 명령을 내렸다.",
+          "exampleTarget": "The corporal gave the order.",
+          "exampleMeaning": "그 상병이 명령을 내렸다."
         },
         {
           "id": "en_16610",
@@ -100696,10 +100696,10 @@
           "pronunciation": "[르어르이즈]",
           "pron": "[르어르이즈]",
           "phonetic": "[르어르이즈]",
-          "example_en": "realize ones errors.",
-          "example_ko": "자기의 실패를 깨닫다.",
-          "exampleTarget": "realize ones errors.",
-          "exampleMeaning": "자기의 실패를 깨닫다."
+          "example_en": "She realised her mistake at once.",
+          "example_ko": "그녀는 즉시 자신의 실수를 깨달았다.",
+          "exampleTarget": "She realised her mistake at once.",
+          "exampleMeaning": "그녀는 즉시 자신의 실수를 깨달았다."
         },
         {
           "id": "en_16611",
@@ -100709,7 +100709,7 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n2",
-          "meaning": "델연산자",
+          "meaning": "삭제 (delete) / 델",
           "pronunciation": "[드에르]",
           "pron": "[드에르]",
           "phonetic": "[드에르]",
@@ -100726,14 +100726,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n2",
-          "meaning": "고소",
+          "meaning": "랩 음악 / 톡톡 치다",
           "pronunciation": "[르애프]",
           "pron": "[르애프]",
           "phonetic": "[르애프]",
-          "example_en": "rap a person on the shoulder.",
-          "example_ko": "남의 어깨를 톡톡 치다.",
-          "exampleTarget": "rap a person on the shoulder.",
-          "exampleMeaning": "남의 어깨를 톡톡 치다."
+          "example_en": "He likes listening to rap music.",
+          "example_ko": "그는 랩 음악 듣기를 좋아한다.",
+          "exampleTarget": "He likes listening to rap music.",
+          "exampleMeaning": "그는 랩 음악 듣기를 좋아한다."
         },
         {
           "id": "en_16613",
@@ -100747,10 +100747,10 @@
           "pronunciation": "[흐우프르이스]",
           "pron": "[흐우프르이스]",
           "phonetic": "[흐우프르이스]",
-          "example_en": "a hopeless illness.",
-          "example_ko": "불치의 병.",
-          "exampleTarget": "a hopeless illness.",
-          "exampleMeaning": "불치의 병."
+          "example_en": "The situation is not hopeless.",
+          "example_ko": "상황이 절망적이지는 않다.",
+          "exampleTarget": "The situation is not hopeless.",
+          "exampleMeaning": "상황이 절망적이지는 않다."
         },
         {
           "id": "en_16614",
@@ -100760,7 +100760,7 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n2",
-          "meaning": "상서롭게",
+          "meaning": "다행히",
           "pronunciation": "[르어크이르이]",
           "pron": "[르어크이르이]",
           "phonetic": "[르어크이르이]",
@@ -100777,7 +100777,7 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n2",
-          "meaning": "다량",
+          "meaning": "톤 / 다량",
           "pronunciation": "[트어느]",
           "pron": "[트어느]",
           "phonetic": "[트어느]",
@@ -100811,14 +100811,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n2",
-          "meaning": "도포",
+          "meaning": "지원 / 신청서 / 적용",
           "pronunciation": "[애프르어크이쉬어느]",
           "pron": "[애프르어크이쉬어느]",
           "phonetic": "[애프르어크이쉬어느]",
-          "example_en": "the application of a theory to a case.",
-          "example_ko": "이론을 사례에 적용시키기.",
-          "exampleTarget": "the application of a theory to a case.",
-          "exampleMeaning": "이론을 사례에 적용시키기."
+          "example_en": "I sent my job application yesterday.",
+          "example_ko": "나는 어제 입사 지원서를 보냈다.",
+          "exampleTarget": "I sent my job application yesterday.",
+          "exampleMeaning": "나는 어제 입사 지원서를 보냈다."
         },
         {
           "id": "en_16618",
@@ -100832,10 +100832,10 @@
           "pronunciation": "[어흐므]",
           "pron": "[어흐므]",
           "phonetic": "[어흐므]",
-          "example_en": "Ahem may I have your attention for a moment.",
-          "example_ko": "에헴 잠시 여러분의 주목을 받을 수 있을까요.",
-          "exampleTarget": "Ahem may I have your attention for a moment.",
-          "exampleMeaning": "에헴 잠시 여러분의 주목을 받을 수 있을까요."
+          "example_en": "Ahem, may I have your attention for a moment?",
+          "example_ko": "에헴, 잠시 여러분의 주목을 받을 수 있을까요?",
+          "exampleTarget": "Ahem, may I have your attention for a moment?",
+          "exampleMeaning": "에헴, 잠시 여러분의 주목을 받을 수 있을까요?"
         },
         {
           "id": "en_16619",
@@ -100866,10 +100866,10 @@
           "pronunciation": "[aircraft]",
           "pron": "[aircraft]",
           "phonetic": "[aircraft]",
-          "example_en": "a private aircraft.",
-          "example_ko": "전용기.",
-          "exampleTarget": "a private aircraft.",
-          "exampleMeaning": "전용기."
+          "example_en": "The aircraft landed without problems.",
+          "example_ko": "그 항공기는 문제없이 착륙했다.",
+          "exampleTarget": "The aircraft landed without problems.",
+          "exampleMeaning": "그 항공기는 문제없이 착륙했다."
         },
         {
           "id": "en_16621",
@@ -100883,10 +100883,10 @@
           "pronunciation": "[흐어느]",
           "pron": "[흐어느]",
           "phonetic": "[흐어느]",
-          "example_en": "Can you help me with this box hon?",
-          "example_ko": "여보 이 상자 옮기는 것 좀 도와줄래요?",
-          "exampleTarget": "Can you help me with this box hon?",
-          "exampleMeaning": "여보 이 상자 옮기는 것 좀 도와줄래요?"
+          "example_en": "Can you help me with this box, hon?",
+          "example_ko": "여보, 이 상자 옮기는 것 좀 도와줄래요?",
+          "exampleTarget": "Can you help me with this box, hon?",
+          "exampleMeaning": "여보, 이 상자 옮기는 것 좀 도와줄래요?"
         },
         {
           "id": "en_16622",
@@ -100896,14 +100896,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n5",
-          "meaning": "공격적",
+          "meaning": "공격적인",
           "pronunciation": "[어르스이브]",
           "pron": "[어르스이브]",
           "phonetic": "[어르스이브]",
-          "example_en": "aggressive acts against Afghanistan.",
-          "example_ko": "아프가니스탄에 대한 침략 행위.",
-          "exampleTarget": "aggressive acts against Afghanistan.",
-          "exampleMeaning": "아프가니스탄에 대한 침략 행위."
+          "example_en": "He became aggressive after the argument.",
+          "example_ko": "그는 논쟁 후에 공격적으로 변했다.",
+          "exampleTarget": "He became aggressive after the argument.",
+          "exampleMeaning": "그는 논쟁 후에 공격적으로 변했다."
         },
         {
           "id": "en_16623",
@@ -100917,10 +100917,10 @@
           "pronunciation": "[스이느프이크어느트]",
           "pron": "[스이느프이크어느트]",
           "phonetic": "[스이느프이크어느트]",
-          "example_en": "a significant date.",
-          "example_ko": "중요한 날.",
-          "exampleTarget": "a significant date.",
-          "exampleMeaning": "중요한 날."
+          "example_en": "This is a significant change in the plan.",
+          "example_ko": "이것은 계획의 중요한 변화다.",
+          "exampleTarget": "This is a significant change in the plan.",
+          "exampleMeaning": "이것은 계획의 중요한 변화다."
         },
         {
           "id": "en_16624",
@@ -100964,14 +100964,14 @@
           "level": "C1",
           "unitId": "unit_166",
           "nodeId": "en_u166_n5",
-          "meaning": "가구용의",
+          "meaning": "내각 / 수납장",
           "pronunciation": "[크애브어느이트]",
           "pron": "[크애브어느이트]",
           "phonetic": "[크애브어느이트]",
-          "example_en": "a single-party Cabinet.",
-          "example_ko": "단독 내각.",
-          "exampleTarget": "a single-party Cabinet.",
-          "exampleMeaning": "단독 내각."
+          "example_en": "The plates are in the kitchen cabinet.",
+          "example_ko": "접시들은 부엌 수납장에 있다.",
+          "exampleTarget": "The plates are in the kitchen cabinet.",
+          "exampleMeaning": "접시들은 부엌 수납장에 있다."
         },
         {
           "id": "en_16627",
@@ -101148,14 +101148,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "고난",
+          "meaning": "슬픔 / 비애",
           "pronunciation": "[스아르오]",
           "pron": "[스아르오]",
           "phonetic": "[스아르오]",
-          "example_en": "in deep sorrow.",
-          "example_ko": "깊은 슬픔에서.",
-          "exampleTarget": "in deep sorrow.",
-          "exampleMeaning": "깊은 슬픔에서."
+          "example_en": "She was filled with sorrow after the news.",
+          "example_ko": "그 소식 후에 그녀는 슬픔에 잠겼다.",
+          "exampleTarget": "She was filled with sorrow after the news.",
+          "exampleMeaning": "그 소식 후에 그녀는 슬픔에 잠겼다."
         },
         {
           "id": "en_16702",
@@ -101165,14 +101165,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "귀중품",
+          "meaning": "금고 / 아치형 천장",
           "pronunciation": "[브오르트]",
           "pron": "[브오르트]",
           "phonetic": "[브오르트]",
-          "example_en": "a barrel vault.",
-          "example_ko": "반원 천장.",
-          "exampleTarget": "a barrel vault.",
-          "exampleMeaning": "반원 천장."
+          "example_en": "The money is kept in a bank vault.",
+          "example_ko": "그 돈은 은행 금고에 보관되어 있다.",
+          "exampleTarget": "The money is kept in a bank vault.",
+          "exampleMeaning": "그 돈은 은행 금고에 보관되어 있다."
         },
         {
           "id": "en_16703",
@@ -101199,14 +101199,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "변사",
+          "meaning": "연사 / 스피커",
           "pronunciation": "[스프크어르]",
           "pron": "[스프크어르]",
           "phonetic": "[스프크어르]",
-          "example_en": "a good speaker.",
-          "example_ko": "웅변가.",
-          "exampleTarget": "a good speaker.",
-          "exampleMeaning": "웅변가."
+          "example_en": "The speaker talked for an hour.",
+          "example_ko": "연사는 한 시간 동안 이야기했다.",
+          "exampleTarget": "The speaker talked for an hour.",
+          "exampleMeaning": "연사는 한 시간 동안 이야기했다."
         },
         {
           "id": "en_16705",
@@ -101233,14 +101233,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "낭떠러지",
+          "meaning": "흉터",
           "pronunciation": "[스크아르]",
           "pron": "[스크아르]",
           "phonetic": "[스크아르]",
-          "example_en": "scar tissue.",
-          "example_ko": "흉터.",
-          "exampleTarget": "scar tissue.",
-          "exampleMeaning": "흉터."
+          "example_en": "He has a small scar on his arm.",
+          "example_ko": "그의 팔에는 작은 흉터가 있다.",
+          "exampleTarget": "He has a small scar on his arm.",
+          "exampleMeaning": "그의 팔에는 작은 흉터가 있다."
         },
         {
           "id": "en_16707",
@@ -101250,14 +101250,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "사본",
+          "meaning": "사본들",
           "pronunciation": "[크아프이]",
           "pron": "[크아프이]",
           "phonetic": "[크아프이]",
-          "example_en": "a copy from Picasso.",
-          "example_ko": "피카소의 모사.",
-          "exampleTarget": "a copy from Picasso.",
-          "exampleMeaning": "피카소의 모사."
+          "example_en": "Please make three copies of this page.",
+          "example_ko": "이 페이지를 세 장 복사해 주세요.",
+          "exampleTarget": "Please make three copies of this page.",
+          "exampleMeaning": "이 페이지를 세 장 복사해 주세요."
         },
         {
           "id": "en_16708",
@@ -101267,14 +101267,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "떠들게",
+          "meaning": "소란 / 야단",
           "pronunciation": "[프어스]",
           "pron": "[프어스]",
           "phonetic": "[프어스]",
-          "example_en": "get into a fuss.",
-          "example_ko": "안달복달하다.",
-          "exampleTarget": "get into a fuss.",
-          "exampleMeaning": "안달복달하다."
+          "example_en": "Don't make such a fuss about a small mistake.",
+          "example_ko": "작은 실수에 그렇게 야단법석 떨지 마라.",
+          "exampleTarget": "Don't make such a fuss about a small mistake.",
+          "exampleMeaning": "작은 실수에 그렇게 야단법석 떨지 마라."
         },
         {
           "id": "en_16709",
@@ -101301,14 +101301,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n1",
-          "meaning": "악취",
+          "meaning": "악취가 난다",
           "pronunciation": "[스트이으크]",
           "pron": "[스트이으크]",
           "phonetic": "[스트이으크]",
-          "example_en": "a dirty refrigerator that stinks.",
-          "example_ko": "악취 나는 더러운 냉장고.",
-          "exampleTarget": "a dirty refrigerator that stinks.",
-          "exampleMeaning": "악취 나는 더러운 냉장고."
+          "example_en": "This garbage really stinks.",
+          "example_ko": "이 쓰레기는 정말 악취가 난다.",
+          "exampleTarget": "This garbage really stinks.",
+          "exampleMeaning": "이 쓰레기는 정말 악취가 난다."
         },
         {
           "id": "en_16711",
@@ -101318,7 +101318,7 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n2",
-          "meaning": "아프리카",
+          "meaning": "아프리카의",
           "pronunciation": "[애프르이크어느]",
           "pron": "[애프르이크어느]",
           "phonetic": "[애프르이크어느]",
@@ -101335,14 +101335,14 @@
           "level": "C1",
           "unitId": "unit_167",
           "nodeId": "en_u167_n2",
-          "meaning": "채비",
+          "meaning": "준비 / 배치",
           "pronunciation": "[어르이느즈므어느트]",
           "pron": "[어르이느즈므어느트]",
           "phonetic": "[어르이느즈므어느트]",
-          "example_en": "flower arrangement.",
-          "example_ko": "꽃꽂이.",
-          "exampleTarget": "flower arrangement.",
-          "exampleMeaning": "꽃꽂이."
+          "example_en": "She made all the travel arrangements.",
+          "example_ko": "그녀가 모든 여행 준비를 했다.",
+          "exampleTarget": "She made all the travel arrangements.",
+          "exampleMeaning": "그녀가 모든 여행 준비를 했다."
         },
         {
           "id": "en_16713",
@@ -101407,10 +101407,10 @@
           "pronunciation": "[어트애크]",
           "pron": "[어트애크]",
           "phonetic": "[어트애크]",
-          "example_en": "attack a city.",
-          "example_ko": "도시를 공격하다.",
-          "exampleTarget": "attack a city.",
-          "exampleMeaning": "도시를 공격하다."
+          "example_en": "The soldiers are attacking the bridge.",
+          "example_ko": "군인들이 그 다리를 공격하고 있다.",
+          "exampleTarget": "The soldiers are attacking the bridge.",
+          "exampleMeaning": "군인들이 그 다리를 공격하고 있다."
         },
         {
           "id": "en_16717",

@@ -53,4 +53,40 @@ const latinNameLeft = words
   .map(w => `${w.rank}:${w.word}`);
 assert.deepStrictEqual(latinNameLeft, [], `한국어 해석에 영문 이름이 남아 있습니다: ${JSON.stringify(latinNameLeft.slice(0, 10))}`);
 
-console.log(`✅ [English Data Clean Test Passed] ${words.length} words, ${data_en.units.length} units, 0 broken examples, 0 name-meaning leftovers.`);
+// 4. 소문자로 시작하는 조각 예문 0건 (사전 조각문 잔여 방지)
+const lowerStart = words
+  .filter(w => /^[a-z]/.test((w.example_en || '').trim()))
+  .map(w => `${w.rank}:${w.word} = ${w.example_en}`);
+assert.deepStrictEqual(lowerStart, [], `소문자로 시작하는 예문이 남아 있습니다: ${JSON.stringify(lowerStart.slice(0, 10))}`);
+
+// 5. 아포스트로피가 빠진 축약형 0건 (didnt, dont, Its ...)
+const NO_APOSTROPHE = /\b(didnt|dont|doesnt|isnt|cant|wont|couldnt|wouldnt|shouldnt|wasnt|werent|havent|hasnt|hadnt|mustnt|arent|aint|theres|theyre|youre|weve|theyve|youve|shes|hes|thats|whats|Im|Ive)\b/;
+const contractionLeft = words
+  .filter(w => NO_APOSTROPHE.test(w.example_en || ''))
+  .map(w => `${w.rank}:${w.word} = ${w.example_en}`);
+assert.deepStrictEqual(contractionLeft, [], `아포스트로피가 빠진 축약형이 남아 있습니다: ${JSON.stringify(contractionLeft.slice(0, 10))}`);
+
+// 6. 사전식 뜻 오매핑 잔여 0건 (표제어와 어긋난 뜻)
+const BAD_MEANINGS = {
+  said: ['전기하다'], saw: ['톱'], outside: ['뒤집어서'], finally: ['궁극'], daddy: ['최연장자'],
+  lucky: ['소경'], phone: ['단음'], came: ['납으로'], thought: ['도출'], sir: ['각위']
+};
+const wrongMeaning = [];
+Object.entries(BAD_MEANINGS).forEach(([word, badList]) => {
+  if (!badList.length) return;
+  words.filter(w => w.word === word).forEach(w => {
+    const meaning = (w.meaning || '').trim();
+    badList.forEach(bad => {
+      if (meaning === bad) wrongMeaning.push(`${w.rank}:${w.word} = ${meaning}`);
+    });
+  });
+});
+assert.deepStrictEqual(wrongMeaning, [], `사전식 뜻 오매핑이 남아 있습니다: ${JSON.stringify(wrongMeaning)}`);
+
+// 7. 예문 최소 길이 (2단어 이상) — 한 단어짜리 조각 방지
+const tooShort = words
+  .filter(w => (w.example_en || '').trim().split(/\s+/).filter(Boolean).length < 2)
+  .map(w => `${w.rank}:${w.word} = ${w.example_en}`);
+assert.deepStrictEqual(tooShort, [], `한 단어짜리 예문이 남아 있습니다: ${JSON.stringify(tooShort.slice(0, 10))}`);
+
+console.log(`✅ [English Data Clean Test Passed] ${words.length} words, ${data_en.units.length} units, 0 broken examples, 0 fragment examples, 0 name/meaning leftovers.`);
